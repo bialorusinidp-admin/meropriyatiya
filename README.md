@@ -43,6 +43,7 @@
 - Helsińska Fundacja Praw Człowieka — новости hfhr.pl/aktualnosci: робот открывает свежие статьи и берёт из них будущие даты вебинаров, встреч, конференций
 - Fundusz Obywatelski — новости funduszobywatelski.pl и страница Zlot obrońców praw człowieka
 - Viora Network — главная и «Działania» на viora-network.pl (календаря у них пока нет; робот возьмёт объявление, если на сайте появится дата встречи)
+- Fundacja dla Migrantów „Dobry Start” — новости fds.org.pl/aktualnosci
 
 - Polskie Forum Migracyjne — календарь событий Centrum Wielokulturowego
 - Centrum Praw Kobiet — календарь Akademii Mocy Kobiet

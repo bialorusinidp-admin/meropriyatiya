@@ -181,6 +181,22 @@
     "миграция",
     "поддержка"
    ]
+  },
+  {
+   "id": "fds",
+   "org": "other",
+   "type": "news_dates",
+   "pages": [
+    "https://fds.org.pl/aktualnosci/"
+   ],
+   "link_re": "fds\\.org\\.pl/(bez-kategorii|blog|aktualnosci)/[^/?#]+/?$",
+   "max": 8,
+   "host": "Fundacja dla Migrantów „Dobry Start”",
+   "place_default": "ul. Bracka 18/63, Warszawa",
+   "tags": [
+    "миграция",
+    "поддержка"
+   ]
   }
  ]
 }
