@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:06+01:00",
+ "updated": "2026-11-30T14:12+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 10",
@@ -12,7 +12,8 @@
   "ngo-fundusze": "ok: 18",
   "hfpc": "ok: 0",
   "fundusz-obywatelski": "ok: 2",
-  "viora": "ok: 0"
+  "viora": "ok: 0",
+  "fds": "ok: 0"
  },
  "events": [
   {
