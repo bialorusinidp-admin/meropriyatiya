@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T14:12+01:00",
+ "updated": "2026-11-30T16:22+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 10",
   "rpo-patronaty": "ok: 11",
   "rpo-news": "ok: 6",
   "batory": "ok: 12",
-  "ngo-pl": "ok: 37",
+  "ngo-pl": "ok: 38",
   "ngo-praca": "ok: 45",
   "irc": "ok: 14",
   "ngo-fundusze": "ok: 18",
@@ -813,24 +813,6 @@
    ],
    "url": "https://ogloszenia.ngo.pl/552957-specjalista-ds-wsparcia-procesu-edukacyjnego-k-m.html",
    "note": "Akademia Leona Koźmińskiego jest samodzielną, niezależną finansowo uczelnią wyższą o pełnych prawach akademickich, założoną w 1993 roku i zlokalizowaną w sercu Europy. Oferta uczelni obejmuje różnorodne programy studiów…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-20-podinspektor-ds-kancelarii",
-   "org": "other",
-   "title": "Podinspektor ds. Kancelarii",
-   "start": "2026-11-20",
-   "end": "2026-12-04",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Ośrodek Pomocy Społecznej Dzielnicy Włochy m",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/552851-podinspektor-ds-kancelarii-552851.html",
-   "note": "Ośrodek Pomocy Społecznej Dzielnicy Włochy m.st. Warszawy ogłasza nabór na stanowisko Podinspektora ds. Kancelarii. Oferta do zapoznania dostępna na stronie Ośrodka pod adresem: Podinspektor ds.",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1710,6 +1692,24 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-praca-2026-11-30-szukamy-koordynatora-wolontari",
+   "org": "other",
+   "title": "Szukamy Koordynatora wolontariatu & HR - Fundacja \"Maraton Warszawski",
+   "start": "2026-11-30",
+   "end": "2026-12-14",
+   "time": "",
+   "place": "Варшава",
+   "host": "Fundacja \"Maraton Warszawski Warszawa 30 listopada 2026 15",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/553952-szukamy-koordynatora-wolontariatu-hr-fundacja-maraton-warszawski.html",
+   "note": "Fundacja „Maraton Warszawski” to lider rynku biegowego w Polsce, organizator największych wydarzeń sportowych w kraju (m.in. Maratonu i Półmaratonu Warszawskiego, Biegu Niepodległości) oraz twórca projektów o zasięgu…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
    "id": "ngo-praca-2026-11-30-rekrutujemy-do-pracy-w-biurze-",
    "org": "other",
    "title": "Rekrutujemy do pracy w Biurze Kontroli NIW-CRSO - dołącz do naszego zespołu!",
@@ -1723,6 +1723,42 @@
    ],
    "url": "https://ogloszenia.ngo.pl/553901-rekrutujemy-do-pracy-w-biurze-kontroli-niw-crso-dolacz-do-naszego-zespolu.html",
    "note": "Dyrektor Narodowego Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego ogłasza nabór na stanowisko: specjalistka/specjalista/starsza specjalistka/starszy specjalista/główna specjalistka/główny…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-11-30-asystent-ka-programu-przyjazna",
+   "org": "other",
+   "title": "Asystent/-ka Programu Przyjazna Szkoła",
+   "start": "2026-11-30",
+   "end": "2026-12-07",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Centrum Edukacji Obywatelskiej",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/553944-asystent-ka-programu-przyjazna-szkola.html",
+   "note": "pełen etat/ UoP/ hybrydowo. Nazwa stanowiska: Asystent/-ka Programu Przyjazna Szkoła Wymiar: pełen etat/ UoP/ hybrydowo Wynagrodzenie: 4 806 – 5 700 brutto Umowa na okres próbny 2 miesiące, potem na czas określony do 31…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-11-30-specjalista-tka-do-tworzenia-m",
+   "org": "other",
+   "title": "Specjalista/-tka do tworzenia materiałów i metod edukacyjnych w obszarze kompetencji cyfrowych",
+   "start": "2026-11-30",
+   "end": "2026-12-31",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja AgeHub",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/553917-specjalista-tka-do-tworzenia-materialow-i-metod-edukacyjnych-w-obszarze-kompetencji-cyfrowych.html",
+   "note": "Fundacja AgeHub poszukuje Specjalisty/-tki do tworzenia materiałów i metod edukacyjnych w obszarze kompetencji cyfrowych.",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1836,9 +1872,9 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-11-30-małe-granty-2026",
+   "id": "ngo-fundusze-2026-11-30-nabór-wniosków-w-ramach-priory",
    "org": "other",
-   "title": "Małe granty 2026",
+   "title": "Nabór wniosków w ramach Priorytetu 1b „Dotacje na wkład własny” PROO",
    "start": "2026-11-30",
    "end": "",
    "time": "",
@@ -1847,16 +1883,16 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/523040-male-granty-2026.html",
-   "note": "бюджет 40 tys. PLN",
+   "url": "https://fundusze.ngo.pl/523981-nabor-wnioskow-w-ramach-priorytetu-1b-dotacje-na-wklad-wlasny-proo.html",
+   "note": "бюджет 2,4 mln PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-11-30-ii-nabór-ofert-w-trybie-art-19",
+   "id": "ngo-fundusze-2026-11-30-konkurs-fepz-działanie-6-17-in",
    "org": "other",
-   "title": "II Nabór ofert w trybie art. 19a - w zakresie ochrony i promocji zdrowia",
+   "title": "Konkurs FEPZ: Działanie 6.17 Integracja społeczno-ekonomiczna obywateli państw trzecich w regionie",
    "start": "2026-11-30",
    "end": "",
    "time": "",
@@ -1865,16 +1901,70 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/549420-ii-nabor-ofert-w-trybie-art-19a-w-zakresie-ochrony-i-promocji-zdrowia.html",
-   "note": "бюджет 20 tys. PLN",
+   "url": "https://fundusze.ngo.pl/550788-konkurs-fepz-dzialanie-6-17-integracja-spoleczno-ekonomiczna-obywateli-panstw-trzecich-w-regionie-550788.html",
+   "note": "бюджет 13,157 mln PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-11-30-organizowanie-i-świadczenie-us",
+   "id": "ngo-fundusze-2026-11-30-konkurs-fekp-działanie-08-24-u",
    "org": "other",
-   "title": "Organizowanie i świadczenie usług opiekuńczych w miejscu zamieszkania, z wyłączeniem usług specjalistycznych i specjalistycznych usług...",
+   "title": "Konkurs FEKP: Działanie 08.24 Usługi społeczne i zdrowotne",
+   "start": "2026-11-30",
+   "end": "",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/551199-konkurs-fekp-dzialanie-08-24-uslugi-spoleczne-i-zdrowotne-551199.html",
+   "note": "бюджет 13,381 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-11-30-prowadzenie-poradnictwa-prawne",
+   "org": "other",
+   "title": "Prowadzenie poradnictwa prawnego i wsparcia psychologicznego dla osób zagrożonych dyskryminacją lub jej doświadczających",
+   "start": "2026-11-30",
+   "end": "2026-12-22",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/553943-prowadzenie-poradnictwa-prawnego-i-wsparcia-psychologicznego-dla-osob-zagrozonych-dyskryminacja-lub-jej-doswiadczajacych-553943.html",
+   "note": "бюджет 350 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-11-30-organizacja-imprez-sportowo-re",
+   "org": "other",
+   "title": "Organizacja imprez sportowo-rekreacyjnych - realizacja w terminie styczeń - lipiec 2027 r. (Działanie I -...",
+   "start": "2026-11-30",
+   "end": "2026-12-22",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/553529-kopia-organizacja-imprez-sportowo-rekreacyjnych-realizacja-w-terminie-styczen-lipiec-2026-r-dzialanie-i-organizacja-imprez-sportowo-rekreacyjnych-dla-ktorych-wnioskowana-kwota-dofinansowania-nie-przek.html",
+   "note": "бюджет 470 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-11-30-udzielanie-schronienia-w-schro",
+   "org": "other",
+   "title": "Udzielanie schronienia w schroniskach dla bezdomnych mężczyzn i bezdomnych kobiet, zapewnienie posiłku oraz niezbędnego ubrania...",
    "start": "2026-11-30",
    "end": "2026-12-21",
    "time": "",
@@ -1883,70 +1973,16 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/553899-organizowanie-i-swiadczenie-uslug-opiekunczych-w-miejscu-zamieszkania-z-wylaczeniem-uslug-specjalistycznych-i-specjalistycznych-uslug-opiekunczych-dla-osob-z-zaburzeniami-psychicznymi-553899.html",
-   "note": "бюджет 5,5 mln PLN",
+   "url": "https://fundusze.ngo.pl/553905-udzielanie-schronienia-w-schroniskach-dla-bezdomnych-mezczyzn-i-bezdomnych-kobiet-zapewnienie-posilku-oraz-niezbednego-ubrania-osobom-tego-pozbawionym-553905.html",
+   "note": "бюджет 2,879 mln PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-11-30-prowadzenie-i-zapewnienie-w-ro",
+   "id": "ngo-fundusze-2026-11-30-miejski-program-akceleracyjny-",
    "org": "other",
-   "title": "Prowadzenie i zapewnienie w roku 2027 miejsc całodobowych okresowego pobytu w ośrodku wsparcia o zasięgu...",
-   "start": "2026-11-30",
-   "end": "2026-12-21",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/553902-prowadzenie-i-zapewnienie-w-roku-2027-miejsc-calodobowych-okresowego-pobytu-w-osrodku-wsparcia-o-zasiegu-gminnym-dla-co-najmniej-22-osob.html",
-   "note": "бюджет 2,16 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-11-30-konkursu-ofert-na-powierzenie-",
-   "org": "other",
-   "title": "Konkursu ofert na powierzenie wykonania zadania publicznego Gminy Bytów w 2027 r. z zakresu Prowadzenie...",
-   "start": "2026-11-30",
-   "end": "2026-12-23",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/553686-konkursu-ofert-na-powierzenie-wykonania-zadania-publicznego-gminy-bytow-w-2027-r-z-zakresu-prowadzenie-placowki-wsparcia-dziennego-w-formie-opiekunczej-w-bytowie-w-ramach-realizacji-gminnego-programu-.html",
-   "note": "бюджет 110,7 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-11-30-szkolenie-i-współzawodnictwo-s",
-   "org": "other",
-   "title": "Szkolenie i współzawodnictwo sportowe dzieci i młodzieży",
-   "start": "2026-11-30",
-   "end": "2026-12-30",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/553895-szkolenie-i-wspolzawodnictwo-sportowe-dzieci-i-mlodziezy-553895.html",
-   "note": "бюджет 25 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-11-30-konkurs-ofert-na-wykonanie-zad",
-   "org": "other",
-   "title": "Konkurs ofert na wykonanie zadań publicznych Gminy Bytów w 2027 r. z zakresu kultury i...",
+   "title": "Miejski program akceleracyjny Warsaw Booster",
    "start": "2026-11-30",
    "end": "2026-12-28",
    "time": "",
@@ -1955,8 +1991,44 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/553260-konkurs-ofert-na-wykonanie-zadan-publicznych-gminy-bytow-w-2027-r-z-zakresu-kultury-i-sztuki.html",
-   "note": "бюджет 84 tys. PLN",
+   "url": "https://fundusze.ngo.pl/552540-miejski-program-akceleracyjny-warsaw-booster-552540.html",
+   "note": "бюджет 3 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-11-30-otwarty-konkurs-ofert-na-powie",
+   "org": "other",
+   "title": "Otwarty konkurs ofert na powierzenie realizacji w 2027 roku zadania publicznego w zakresie działalności na...",
+   "start": "2026-11-30",
+   "end": "2026-12-21",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/553873-otwarty-konkurs-ofert-na-powierzenie-realizacji-w-2027-roku-zadania-publicznego-w-zakresie-dzialalnosci-na-rzecz-osob-w-wieku-emerytalnym-pod-nazwa-prowadzenie-osrodka-wsparcia-dziennego-domu-senior-w.html",
+   "note": "бюджет 530 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-11-30-realizacja-programu-osłonowego",
+   "org": "other",
+   "title": "Realizacja programu osłonowego pn.: „Świetlica dla osób bezdomnych\"",
+   "start": "2026-11-30",
+   "end": "2026-12-21",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/553903-realizacja-programu-oslonowego-pn-swietlica-dla-osob-bezdomnych-553903.html",
+   "note": "бюджет 59,934 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -2428,6 +2500,25 @@
    ],
    "url": "https://wydarzenia.ngo.pl/552935-scwo-szkolenie-sztuka-pisania-budzetu-cz-finansowa-oferty-z-wykorzystaniem-planera-ii-termin.html",
    "note": "Stołeczne Centrum Wspierania Organizacji Pozarządowych zaprasza na bezpłatne szkolenie Sztuka pisania budżetu – jak zaplanować część finansową oferty na realizację zadania publicznego m.st. Warszawy z wykorzystaniem…",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
+   "id": "ngo-pl-2026-12-08-tworzenie-dokumentów-dostępnyc",
+   "org": "ngopl",
+   "title": "„Tworzenie dokumentów dostępnych cyfrowo”. Zapraszamy na webinar!",
+   "start": "2026-12-08",
+   "end": "",
+   "time": "16:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/553929-tworzenie-dokumentow-dostepnych-cyfrowo-zapraszamy-na-webinar.html",
+   "note": "Czym jest struktura nagłówków? Co to są teksty alternatywne? Jaki stosować font, a jaką interlinię? I w ogóle po co i dla kogo to wszystko? Polskie Forum Osób z Niepełnosprawnościami zaprasza na bezpłatny webinar pt.",
    "ok": true,
    "source": "ngo-pl"
   },
@@ -2927,6 +3018,12 @@
   {
    "date": "30 ноября",
    "iso": "2026-11-30",
+   "title": "Współpraca MON z Palantir. Wyjaśnienia resortu obrony",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-mon-wspolpraca-palantir-odpowiedz"
+  },
+  {
+   "date": "30 ноября",
+   "iso": "2026-11-30",
    "title": "1 grudnia - Uroczystość wręczenia Nagrody RPO im. Pawła Włodkowica. Laureatem Andrzej Poczobut",
    "url": "https://bip.brpo.gov.pl/pl/content/1-grudnia-uroczystosc-wreczenia-nagrody-rpo-im-pawla-wlodkowica-laureatem-andrzej-poczobut"
   },
@@ -2947,12 +3044,6 @@
    "iso": "2026-11-27",
    "title": "Co z pierwszą pomocą psychologiczną na miejscu wypadku? Odpowiedź MSWiA",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-mswia-pierwsza-pomoc-psychologiczna-miejsce-wypadku-odpowiedz"
-  },
-  {
-   "date": "27 ноября",
-   "iso": "2026-11-27",
-   "title": "RPO Sylwia Gregorczyk-Abram na konferencji o wyzwaniach ochrony przed dyskryminacją",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-konferencja-ochrona-przed-dyskryminacja-gorzow"
   }
  ]
 }
