@@ -545,8 +545,127 @@ def ad_ngo_funds(src):
     return out
 
 
+NEWS_EVENT_RE = re.compile(
+    r"wydarzeni|spotkani|konferencj|webinar|warsztat|szkoleni|debat|pokaz|projekcj|festiwal|zlot|panel|"
+    r"seminari|zaprasza|rejestracj|zapisy|zapisz|gala|wernisa|dyskusj|premier|wykład|kurs|"
+    r"вебінар|вебинар|зустріч|встреч|семінар|семинар|захід|мероприят", re.I)
+DEADLINE_RE = re.compile(r"zgłosze|wniosk|nabór|nabor|termin|aplikacj|deadline", re.I)
+NEWS_SKIP_HEAD = re.compile(r"^(data|дата|platforma|платформа|rejestracja|реєстрація|регистрация|miejsce|місце|godzina)\b", re.I)
+
+
+def _news_dates(text, ref):
+    """Все даты в тексте (польские/украинские/русские месяцы, с годом или без) -> [(date, date|None, match)]."""
+    out = []
+    for md in TG_DATE_RE.finditer(text):
+        mon = MONTHS_ALL[md[3].lower()]
+        year = int(md[4]) if md[4] else ref.year
+        try:
+            d1 = dt.date(year, mon, int(md[1]))
+            if not md[4] and d1 < ref - dt.timedelta(days=60):
+                d1 = d1.replace(year=year + 1)
+            d2 = d1.replace(day=int(md[2])) if md[2] else None
+        except ValueError:
+            continue
+        out.append((d1, d2, md))
+    return out
+
+
+def ad_news_dates(src):
+    """Новости организации без календаря: открываем свежие статьи из списка (pages + link_re, плюс urls)
+    и берём из них будущие даты рядом со словами «spotkanie», «webinar», «konferencja», «zaprasza»…
+    Несколько дат в пределах недели — одно событие (с end); даты дальше друг от друга — отдельные события
+    с заголовком блока, где стоит дата (например, цикл вебинаров)."""
+    links, loaded = [], 0
+    for page in src.get("pages", []):
+        try:
+            soup = BeautifulSoup(get(page).text, "html.parser")
+            loaded += 1
+        except Exception as e:
+            log(f"   {page}: {e}")
+            continue
+        for a in (soup.find("main") or soup).find_all("a", href=True):
+            u = requests.compat.urljoin(page, a["href"]).split("#")[0]
+            if re.search(src["link_re"], u) and u not in links:
+                links.append(u)
+    if src.get("pages") and not loaded:
+        raise RuntimeError("список новостей не открылся")
+    links = list(src.get("urls", [])) + [u for u in links[: src.get("max", 10)] if u not in src.get("urls", [])]
+    out = []
+    for u in links:
+        try:
+            soup = BeautifulSoup(get(u).text, "html.parser")
+        except Exception as e:
+            log(f"   {u}: {e}")
+            continue
+        for bad in soup(["script", "style", "nav", "header", "footer", "noscript", "form"]):
+            bad.decompose()
+        og = soup.find("meta", property="og:title")
+        root = soup.find("main") or soup.find("article") or soup.body or soup
+        h = root.find(["h1", "h2"])
+        title = clean(h.get_text(" ")) if h else clean(og["content"]) if og and og.get("content") else ""
+        title = re.split(r"\s+\|\s+", title)[0][:160]
+        if not title:
+            continue
+        full = clean(root.get_text(" "))
+        low = full.lower()
+        online = bool(re.search(r"online|zoom|ms teams|\bteams\b|webinar|вебінар|вебинар|transmisj", low))
+        found, heading = {}, ""
+        for el in root.find_all(["h1", "h2", "h3", "h4", "h5", "p", "li", "td", "div"]):
+            if el.name == "div" and el.find(["p", "li", "h1", "h2", "h3", "h4", "h5", "div", "td"]):
+                continue  # div берём, только если в нём нет других блоков
+            if el.name == "li" and el.find("p"):
+                continue
+            txt = clean(el.get_text(" "))
+            if not txt:
+                continue
+            if el.name in ("h2", "h3", "h4", "h5") and len(txt) < 170 and not NEWS_SKIP_HEAD.match(txt) \
+                    and not TG_DATE_RE.match(txt):
+                heading = re.sub(r"^\d{1,2}\.\d{1,2}\.?\s*\|\s*", "", txt)
+            for d1, d2, md in _news_dates(txt, TODAY):
+                if not (TODAY <= d1 <= KEEP_TO) or d1 in found:
+                    continue
+                before = txt[max(0, md.start() - 12): md.start()].lower()
+                if re.search(r"\bdo\s*$|\bдо\s*$", before) and DEADLINE_RE.search(txt):
+                    continue  # срок подачи заявок, а не мероприятие
+                ctx = txt[max(0, md.start() - 250): md.end() + 250] + " " + heading + " " + title
+                if not NEWS_EVENT_RE.search(ctx):
+                    continue
+                at = full.find(md.group(0))
+                tm = TIME_RE.search(txt[md.end(): md.end() + 80]) or TIME_RE.search(txt) or \
+                    (TIME_RE.search(full[at: at + 160]) if at >= 0 else None)
+                found[d1] = (d2, f"{int(tm[1]):02d}:{tm[2]}" if tm else "", heading)
+        if not found:
+            continue
+        days = sorted(found)
+        tags = list(src.get("tags", [])) + (["онлайн"] if online else []) + \
+            (["бесплатно"] if re.search(r"bezpłatn|wstęp wolny|безкоштовн|бесплатн", low) else [])
+        addr = re.search(r"\bul\.\s*[A-ZŁŚŻŹĆŃÓ][\wąćęłńóśźż .-]{2,40}?\s\d+[a-z]?(?:/\d+)?", full)
+        if addr:
+            place = addr.group(0) + (", Warszawa" if "warszaw" in low else "")
+        elif online:
+            place = "Онлайн"
+        else:
+            place = src.get("place_default", "Место уточните по ссылке")
+        sub = {**src, "tags": tags}
+        note = full[len(title):][:400] if full.startswith(title) else full[:400]
+        if (days[-1] - days[0]).days <= 7:
+            end = max([days[-1]] + [found[d][0] for d in days if found[d][0]])
+            ev = make_event(sub, title, days[0], found[days[0]][1], end, place, u, note)
+            if ev:
+                out.append(ev)
+        else:
+            for d in days[:6]:
+                d2, t, head = found[d]
+                ttl = f"{title} — {head}" if head and head.lower() not in title.lower() else title
+                ev = make_event(sub, ttl[:200], d, t, d2, place, u, note)
+                if ev:
+                    out.append(ev)
+    return out
+
+
 ADAPTERS = {"tribe": ad_tribe, "ics": ad_ics, "jsonld_list": ad_jsonld_list,
-            "rpo_patronaty": ad_rpo_patronaty, "rpo_news": ad_rpo_news, "ngo_pl": ad_ngo_pl, "ngo_jobs": ad_ngo_jobs, "telegram": ad_telegram, "ngo_funds": ad_ngo_funds}
+            "rpo_patronaty": ad_rpo_patronaty, "rpo_news": ad_rpo_news, "ngo_pl": ad_ngo_pl, "ngo_jobs": ad_ngo_jobs, "telegram": ad_telegram, "ngo_funds": ad_ngo_funds,
+            "news_dates": ad_news_dates}
 
 
 # ---------- сборка ----------

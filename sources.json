@@ -1,5 +1,5 @@
 {
- "_how": "Откуда робот собирает мероприятия. type: tribe (WordPress + The Events Calendar), ics (ссылка на календарь .ics), jsonld_list (страница-список, link_re — какие ссылки считать событиями). org — id вкладки в приложении. disabled: true — временно выключить источник. ngo_pl — список szkoleń i wydarzeń с ngo.pl для Варшавы (max_days: длинные курсы дольше стольких дней пропускаются). replaces_ids — старые ручные записи, которые убираются, когда источник сработал. ngo_jobs — вакансии с ogloszenia.ngo.pl (вкладка «Вакансии»). telegram — публичный Telegram-канал (channel — имя из ссылки t.me/…): берутся посты, где есть дата будущего события. ngo_funds — открытые конкурсы грантов с fundusze.ngo.pl (locations — какие регионы оставлять; зарубежные (zagraniczny) остаются всегда).",
+ "_how": "Откуда робот собирает мероприятия. type: tribe (WordPress + The Events Calendar), ics (ссылка на календарь .ics), jsonld_list (страница-список, link_re — какие ссылки считать событиями). org — id вкладки в приложении. disabled: true — временно выключить источник. ngo_pl — список szkoleń i wydarzeń с ngo.pl для Варшавы (max_days: длинные курсы дольше стольких дней пропускаются). replaces_ids — старые ручные записи, которые убираются, когда источник сработал. ngo_jobs — вакансии с ogloszenia.ngo.pl (вкладка «Вакансии»). telegram — публичный Telegram-канал (channel — имя из ссылки t.me/…): берутся посты, где есть дата будущего события. ngo_funds — открытые конкурсы грантов с fundusze.ngo.pl (locations — какие регионы оставлять; зарубежные (zagraniczny) остаются всегда). news_dates — новости организации без календаря (pages — страница списка новостей, link_re — какие ссылки считать статьями, max — сколько свежих статей открывать, urls — отдельные страницы, которые проверять всегда): робот берёт будущие даты рядом со словами «spotkanie», «webinar», «konferencja», «zaprasza» и т. п.",
  "sources": [
   {
    "id": "pfm",
@@ -132,6 +132,54 @@
     "Cała Polska",
     "Warszawa",
     "mazowieckie"
+   ]
+  },
+  {
+   "id": "hfpc",
+   "org": "hfpc",
+   "type": "news_dates",
+   "pages": [
+    "https://hfhr.pl/aktualnosci"
+   ],
+   "link_re": "hfhr\\.pl/aktualnosci/[^/?#]+$",
+   "max": 12,
+   "host": "Helsińska Fundacja Praw Człowieka",
+   "place_default": "Место уточните по ссылке",
+   "tags": [
+    "права человека"
+   ]
+  },
+  {
+   "id": "fundusz-obywatelski",
+   "org": "other",
+   "type": "news_dates",
+   "pages": [
+    "https://www.funduszobywatelski.pl/"
+   ],
+   "link_re": "funduszobywatelski\\.pl/[a-z0-9-]{25,}/?$",
+   "urls": [
+    "https://www.funduszobywatelski.pl/zlot2026/"
+   ],
+   "max": 10,
+   "host": "Fundusz Obywatelski im. Ludwiki i Henryka Wujców",
+   "place_default": "Место уточните по ссылке",
+   "tags": [
+    "права человека"
+   ]
+  },
+  {
+   "id": "viora",
+   "org": "other",
+   "type": "news_dates",
+   "urls": [
+    "https://viora-network.pl/",
+    "https://viora-network.pl/dzialania/"
+   ],
+   "host": "Viora Network",
+   "place_default": "Варшава",
+   "tags": [
+    "миграция",
+    "поддержка"
    ]
   }
  ]

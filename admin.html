@@ -236,7 +236,7 @@ $('list').addEventListener('click',function(ev){var a=ev.target.getAttribute('da
      .catch(function(err){show($('form-msg'),'err',errText(err));renderList()})}});
 
 // --- статус робота ---
-var NAMES={pfm:'Polskie Forum Migracyjne',cpk:'Centrum Praw Kobiet','rpo-patronaty':'RPO — патронаты','rpo-news':'RPO — новости',batory:'Fundacja Batorego','ngo-pl':'ngo.pl — события','ngo-praca':'ngo.pl — вакансии',irc:'IRC — Telegram','ngo-fundusze':'ngo.pl — гранты'};
+var NAMES={pfm:'Polskie Forum Migracyjne',cpk:'Centrum Praw Kobiet','rpo-patronaty':'RPO — патронаты','rpo-news':'RPO — новости',batory:'Fundacja Batorego','ngo-pl':'ngo.pl — события','ngo-praca':'ngo.pl — вакансии',irc:'IRC — Telegram','ngo-fundusze':'ngo.pl — гранты',hfpc:'Хельсинский фонд — новости','fundusz-obywatelski':'Fundusz Obywatelski',viora:'Viora Network'};
 function loadBot(){fetch('events.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
   var d=new Date(j.updated);$('bot-upd').textContent=isNaN(d)?'':'Последний сбор: '+d.getDate()+' '+MON[d.getMonth()]+', '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+'. Всего событий: '+(j.events||[]).length+'.';
   var st=j.status||{};$('bot').innerHTML=Object.keys(st).length?Object.keys(st).map(function(k){var good=/^ok/.test(st[k]);
