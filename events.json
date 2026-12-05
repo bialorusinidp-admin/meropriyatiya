@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T06:11+01:00",
+ "updated": "2026-12-05T14:17+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 8",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
   "batory": "ok: 11",
-  "ngo-pl": "ok: 31",
+  "ngo-pl": "ok: 30",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
   "ngo-fundusze": "ok: 17",
@@ -468,26 +468,6 @@
    "source": "batory"
   },
   {
-   "id": "irc-2026-11-17-онлайн",
-   "org": "irc",
-   "title": "онлайн",
-   "start": "2026-11-17",
-   "end": "",
-   "time": "13:00",
-   "place": "Онлайн",
-   "host": "International Rescue Committee Polska",
-   "tags": [
-    "миграция",
-    "поддержка",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://t.me/IRCPoland/724",
-   "note": "Job Cafe онлайн вівторок, 17 листопада 13:00–17:00 онлайн, Microsoft Teams Публічні інституції: яка підтримка доступна для іноземців і як нею скористатися Агенції працевлаштування: особливості співпраці, як потрапити до…",
-   "ok": true,
-   "source": "irc"
-  },
-  {
    "id": "irc-2026-11-17-ринок-прац-зм-ню-ться-а-разом-",
    "org": "irc",
    "title": "Ринок праці змінюється, а разом із ним і способи пошуку роботи. Сьогодні важливо не лише правильно відгукуватися на вака",
@@ -692,24 +672,6 @@
    "source": "manual"
   },
   {
-   "id": "ngo-praca-2026-11-20-koordynator-koordynatorka-ds-k",
-   "org": "other",
-   "title": "Koordynator / Koordynatorka ds. kadr i płac",
-   "start": "2026-11-20",
-   "end": "2026-12-04",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/552952-koordynator-koordynatorka-ds-kadr-i-plac.html",
-   "note": "Zakres obowiązków: * Kompleksowe prowadzenie dokumentacji pracowniczej, w tym przygotowywanie umów, aneksów, świadectw pracy oraz innych dokumentów związanych z zatrudnieniem; * Zakładanie oraz prowadzenie akt osobowych…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "pfm-glos-1124",
    "org": "pfm",
    "title": "Zabierz głos — курс гражданского участия",
@@ -825,60 +787,6 @@
    "source": "irc"
   },
   {
-   "id": "ngo-praca-2026-11-26-dołącz-do-mów-do-mnie-toktumi-",
-   "org": "other",
-   "title": "Dołącz do MÓW DO MNIE - #TokTuMi i prowadź zajęcia online w temacie psychoedukacji! 🚀",
-   "start": "2026-11-26",
-   "end": "2026-12-27",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Fundacja Mentalnie Równi tworzymy ogólnopolski program edukacyjno-profilaktycz",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/543489-dolacz-do-mow-do-mnie-toktumi-i-prowadz-zajecia-online-w-temacie-psychoedukacji.html",
-   "note": "Jako Fundacja Mentalnie Równi tworzymy ogólnopolski program edukacyjno-profilaktyczny „MÓW DO MNIE – #TokTuMi”. Szukamy osób z fantastyczną energią, uśmiechem od ucha do ucha i otwartą głową, które potrafią porwać…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-26-ekspert-kluczowy-ekspertka-klu",
-   "org": "other",
-   "title": "Ekspert kluczowy/ Ekspertka kluczowa ds. metodologii badań i analiz ilościowych",
-   "start": "2026-11-26",
-   "end": "2026-12-27",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553671-ekspert-kluczowy-ekspertka-kluczowa-ds-metodologii-badan-i-analiz-ilosciowych-553671.html",
-   "note": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy (IBE PIB) jest placówką badawczą prowadzącą interdyscyplinarne badania naukowe oraz projekty wdrożeniowe dotyczące funkcjonowania i efektywności systemu edukacji…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-26-specjalista-specjalistka-ds-za",
-   "org": "other",
-   "title": "Specjalista/ Specjalistka ds. zamówień publicznych",
-   "start": "2026-11-26",
-   "end": "2026-12-10",
-   "time": "",
-   "place": "Варшава",
-   "host": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553651-specjalista-specjalistka-ds-zamowien-publicznych-553651.html",
-   "note": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy (IBE PIB) jest placówką badawczą prowadzącą interdyscyplinarne badania naukowe oraz projekty wdrożeniowe dotyczące funkcjonowania i efektywności systemu edukacji…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "irc-2026-11-26-що-робить-ваша-дитина-в-нтерне",
    "org": "irc",
    "title": "Що робить ваша дитина в інтернеті і чому онлайн-світ такий привабливий для неї? 🤔",
@@ -917,119 +825,11 @@
    "source": "manual"
   },
   {
-   "id": "ngo-praca-2026-11-27-specjalista-ds-administracyjny",
-   "org": "other",
-   "title": "Specjalista ds. administracyjnych RCK – Warszawa",
-   "start": "2026-11-27",
-   "end": "2026-12-04",
-   "time": "",
-   "place": "Варшава",
-   "host": "Związek Głuchych Zarząd Główny w Warszawie",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553593-specjalista-ds-administracyjnych-rck-warszawa-553593.html",
-   "note": "Miejsce pracy: Warszawa Okres zatrudnienia: 12.2026–12.2027 Wymiar czasu pracy: 1 etat Polski Związek Głuchych Zarząd Główny w Warszawie, w związku z realizacją projektu „Centrum Komunikacji dla Osób z…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-27-inspektor-inspektorka-ds-admin",
-   "org": "other",
-   "title": "Inspektor / inspektorka ds. administracyjnych (praca w obszarze zamówień publicznych)",
-   "start": "2026-11-27",
-   "end": "2026-12-11",
-   "time": "",
-   "place": "Варшава",
-   "host": "Dom Pomocy Społecznej im",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553804-inspektor-inspektorka-ds-administracyjnych-praca-w-obszarze-zamowien-publicznych.html",
-   "note": "Konkurs na stanowisko: inspektor / inspektorka ds. administracyjnych, starszy inspektor / starsza inspektorka ds. administracyjnych (PRACA W OBSZARZE ZAMÓWIEŃ PUBLICZNYCH) 1. Nazwa i adres jednostki: Dom Pomocy…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-27-pomoc-kuchenna-w-ognisku-praga",
-   "org": "other",
-   "title": "Pomoc kuchenna w Ognisku “Praga” (k/m)",
-   "start": "2026-11-27",
-   "end": "2026-12-04",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553730-pomoc-kuchenna-w-ognisku-praga-k-m.html",
-   "note": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie poszukuje Pomoc kuchenna w Ognisku “Praga” (k/m) ul.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-27-psycholog-k-m-do-ogniska-okęci",
-   "org": "other",
-   "title": "Psycholog (k/m) do Ogniska “Okęcie”",
-   "start": "2026-11-27",
-   "end": "2026-12-04",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553728-psycholog-k-m-do-ogniska-okecie.html",
-   "note": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie ogłasza nabór na stanowisko: PSYCHOLOG (k/m) – 1 etat do Ogniska „Okęcie”, ul.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-27-poszukujemy-partnera-do-współp",
-   "org": "other",
-   "title": "Poszukujemy partnera do współpracy przy pozyskiwaniu i rozliczaniu dotacji",
-   "start": "2026-11-27",
-   "end": "2026-12-11",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553722-poszukujemy-partnera-do-wspolpracy-przy-pozyskiwaniu-i-rozliczaniu-dotacji.html",
-   "note": "Jesteśmy Stowarzyszeniem, które od 30 lat działa na rzecz osób z niepełnosprawnościami. Prowadzimy dwa domy pomocy społecznej oraz dziewięć placówek pobytu dziennego na terenie Mazowsza. Obejmujemy opieka i wsparciem…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-11-27-zatrudnimy-samodzielną-księgow",
-   "org": "other",
-   "title": "Zatrudnimy samodzielną księgową/samodzielnego księgowego",
-   "start": "2026-11-27",
-   "end": "2026-12-18",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Stowarzyszenie Wschodnioeuropejskie Centrum Demokratyczne nawiąże współpracę z samod",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553715-zatrudnimy-samodzielna-ksiegowa-samodzielnego-ksiegowego.html",
-   "note": "Stowarzyszenie Wschodnioeuropejskie Centrum Demokratyczne nawiąże współpracę z samodzielną księgową / samodzielnym księgowym Wschodnioeuropejskie Centrum Demokratyczne, niezależna organizacja pozarządowa, od 2001 roku…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "ngo-pl-2026-11-28-chcesz-wyjechać-na-wolontariat",
    "org": "ngopl",
    "title": "Chcesz wyjechać na wolontariat do Afryki? Zacznij od szkolenia!",
    "start": "2026-11-28",
-   "end": "2027-06-13",
+   "end": "",
    "time": "10:00",
    "place": "Онлайн",
    "host": "ngo.pl",
@@ -1040,26 +840,7 @@
    "url": "https://wydarzenia.ngo.pl/551556-chcesz-wyjechac-na-wolontariat-do-afryki-zacznij-od-szkolenia.html",
    "note": "Chcesz pomagać dzieciom w Afryce i zdobyć doświadczenie, które zmienia perspektywę? Fundacja Dzieci Afryki zaprasza na szkolenie przygotowujące do wolontariatu misyjnego. Przed Tobą 80 godzin wiedzy, praktyki i spotkań…",
    "ok": true,
-   "source": "ngo-pl",
-   "kind": "course"
-  },
-  {
-   "id": "ngo-praca-2026-11-29-konserwator-w-ośrodku-wsparcia",
-   "org": "other",
-   "title": "Konserwator w Ośrodku Wsparcia dla Seniorów",
-   "start": "2026-11-29",
-   "end": "2026-12-13",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553824-konserwator-w-osrodku-wsparcia-dla-seniorow.html",
-   "note": "Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Bemowo m. st. Warszawy, ul. Pełczyńskiego 26 , 01-471 Warszawa ogłasza nabór na wolne stanowisko Konserwator (1 etat) w Ośrodku Wsparcia dla Seniorów w Ośrodku Pomocy…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
+   "source": "ngo-pl"
   },
   {
    "id": "batory-2026-11-30-wręczenie-nagrody-im-beaty-paw",
@@ -1657,258 +1438,166 @@
    "source": "manual"
   },
   {
-   "id": "ngo-pl-2026-12-04-nowe-przepisy-o-mobbingu-od-5-",
-   "org": "ngopl",
-   "title": "Nowe przepisy o mobbingu od 5.11.2026 – szkolenie online z gotową procedurą",
-   "start": "2026-12-04",
-   "end": "2026-12-14",
-   "time": "12:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн"
-   ],
-   "url": "https://wydarzenia.ngo.pl/551449-nowe-przepisy-o-mobbingu-od-5-11-2026-szkolenie-online-dla-pracodawcow.html",
-   "note": "Od 5 listopada 2026 r. obowiązują nowe przepisy o mobbingu. Pracodawcy muszą nie tylko reagować na zgłoszenia, ale też systematycznie przeciwdziałać mobbingowi i dyskryminacji, a NGO zatrudniające co najmniej 10 osób –…",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-pl-2026-12-04-scwo-seminarium-charytatywne-l",
-   "org": "scwo",
-   "title": "SCWO: Seminarium „Charytatywne loterie fantowe i inne imprezy”",
-   "start": "2026-12-04",
-   "end": "",
-   "time": "",
-   "place": "Онлайн",
-   "host": "SCWO",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/552672-scwo-seminarium-charytatywne-loterie-fantowe-i-inne-imprezy.html",
-   "note": "Stołeczne Centrum Wspierania Organizacji Pozarządowych zaprasza na bezpłatne seminarium „Charytatywne loterie fantowe i inne imprezy”. Na spotkaniu porozmawiamy o prawnych i praktycznych aspektach pozyskiwania środków…",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-pl-2026-12-04-człowiek-mądry-jest-bezpieczny",
-   "org": "ngopl",
-   "title": "Człowiek mądry jest bezpieczny – Nowatorskie narzędzia dydaktyczne i wychowawcze",
-   "start": "2026-12-04",
-   "end": "",
-   "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн"
-   ],
-   "url": "https://wydarzenia.ngo.pl/552732-czlowiek-madry-jest-bezpieczny-nowatorskie-narzedzia-dydaktyczne-i-wychowawcze.html",
-   "note": "Towarzystwo Edukacji Otwartej i Instytut Tutoringu Szkolnego zapraszają na wydarzenie podczas którego chcemy się podzielić naszym ponad 30 letnim doświadczeniem w tworzeniu nowoczesnego, przyjaznego środowiska…",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-pl-2026-12-04-pkd-2025-aktualizacja-krs-i-do",
-   "org": "ngopl",
-   "title": "PKD 2025 – aktualizacja KRS i dokumentów NGO",
-   "start": "2026-12-04",
-   "end": "2026-12-14",
-   "time": "11:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/552069-pkd-2025-aktualizacja-ceidg-krs-i-dokumentow.html",
-   "note": "Bezpłatny webinar dla fundacji i stowarzyszeń prowadzących działalność gospodarczą. Okres przejściowy PKD 2025 kończy się 31 grudnia 2026 r.",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-04-ii-edycja-programu-grantowego-",
+   "id": "ngo-praca-2026-12-04-menedżer-ka-ds-rekrutacji-na-u",
    "org": "other",
-   "title": "II edycja programu grantowego „Adaptacja Klimatyczna dla Północnej Polski”",
+   "title": "Menedżer/ka ds. rekrutacji na uczelniach",
    "start": "2026-12-04",
-   "end": "2027-01-08",
+   "end": "2026-12-18",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Вся Польша / удалённо",
+   "host": "",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/551686-ii-edycja-programu-grantowego-adaptacja-klimatyczna-dla-polnocnej-polski.html",
-   "note": "бюджет 4 mln PLN",
+   "url": "https://ogloszenia.ngo.pl/554424-menedzer-ka-ds-rekrutacji-na-uczelniach.html",
+   "note": "W Fundacji Teach for Poland marzymy o Polsce, w której o sukcesie dziecka decyduje ono samo, a nie miejsce urodzenia. Wierzymy, że taką Polskę budują ludzie, a nie same reformy.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-nowefio-2027-priorytety-2-4-zł",
+   "id": "ngo-praca-2026-12-04-koordynator-ka-ds-selekcji-kan",
    "org": "other",
-   "title": "NOWEFIO 2027 – Priorytety 2-4: złóż wniosek i wzmocnij swoją organizację. Trwa nabór!",
+   "title": "Koordynator/ka ds. selekcji kandydatów – projekt styczeń-maj 2027",
    "start": "2026-12-04",
-   "end": "2026-12-16",
+   "end": "2026-12-18",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Вся Польша / удалённо",
+   "host": "",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/552270-nowefio-2027-priorytety-2-4-zloz-wniosek-i-wzmocnij-swoja-organizacje.html",
-   "note": "",
+   "url": "https://ogloszenia.ngo.pl/554416-koordynator-ka-ds-selekcji-kandydatow-projekt-styczen-maj-2027.html",
+   "note": "W Fundacji Teach for Poland marzymy o Polsce, w której o sukcesie dziecka decyduje ono samo, a nie miejsce urodzenia. Wierzymy, że taką Polskę budują ludzie, a nie same reformy.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-konkurs-proo-2027-priorytet-1a",
+   "id": "ngo-praca-2026-12-04-rekrutujemy-na-stanowisko-ds-o",
    "org": "other",
-   "title": "Konkurs PROO 2027 - Priorytet 1a",
+   "title": "Rekrutujemy na stanowisko ds. organizacji pożytku publicznego w NIW-CRSO - dołącz do naszego zespołu",
    "start": "2026-12-04",
-   "end": "2026-12-16",
+   "end": "2026-12-18",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Вся Польша / удалённо",
+   "host": "Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/552346-konkurs-proo-2027-priorytet-1a.html",
-   "note": "бюджет 45,08 mln PLN",
+   "url": "https://ogloszenia.ngo.pl/554385-rekrutujemy-na-stanowisko-ds-organizacji-pozytku-publicznego-w-niw-crso-dolacz-do-naszego-zespolu-554385.html",
+   "note": "Dyrektor Narodowego Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego ogłasza nabór na stanowisko: główna specjalistka/główny specjalista/starsza specjalistka/starszy…",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-ruszył-nabór-do-konkursu-współ",
+   "id": "ngo-praca-2026-12-04-nauczyciel-ka-fizyki-w-turkuso",
    "org": "other",
-   "title": "Ruszył nabór do konkursu „WSPÓŁdziałamy!” – 155 000 zł na inicjatywy osób uchodźczych w Polsce",
+   "title": "Nauczyciel/ka fizyki w Turkusowej Wieży",
    "start": "2026-12-04",
-   "end": "2026-12-14",
+   "end": "2026-12-11",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Варшава",
+   "host": "",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/551725-ruszyl-nabor-do-konkursu-wspoldzialamy-155-000-zl-na-inicjatywy-osob-uchodzczych-w-polsce-551725.html",
-   "note": "бюджет 155 tys. PLN",
+   "url": "https://ogloszenia.ngo.pl/554432-nauczyciel-ka-fizyki-w-turkusowej-wiezy.html",
+   "note": "Stacjonarna podstawówka Turkusowa Wieża zaprasza do współpracy w ramach prowadzenia autorskich zajęć z fizyki. Jesteśmy placówką edukacyjną mieszczącą się na warszawskich Bielanach.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-otwarty-konkurs-ofert-na-wspar",
+   "id": "ngo-praca-2026-12-04-osoba-ds-projektów-i-analiz",
    "org": "other",
-   "title": "Otwarty konkurs ofert na wsparcie realizacji zadania z zakresu ustawy o pomocy społecznej, dotyczącego prowadzenia...",
+   "title": "Osoba ds. Projektów i Analiz",
    "start": "2026-12-04",
-   "end": "",
+   "end": "2026-12-18",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Варшава",
+   "host": "",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/552103-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadania-z-zakresu-ustawy-o-pomocy-spolecznej-dotyczacego-prowadzenia-osrodka-interwencji-kryzysowej-na-terenie-powiatu-kepinskiego-w-2027-roku.html",
-   "note": "бюджет 60 tys. PLN",
+   "url": "https://ogloszenia.ngo.pl/554426-osoba-ds-projektow-i-analiz.html",
+   "note": "📌 Wynagrodzenie całkowite brutto: 6.600 – 7.500 / mies.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-do-80-000-zł-dla-organizacji-p",
+   "id": "ngo-praca-2026-12-04-asystent-asystentka-kierownika",
    "org": "other",
-   "title": "Do 80 000 zł dla organizacji pozarządowych. Trwa nabór w Europejskiej Inicjatywie Społecznej dla Subregionu...",
+   "title": "Asystent / asystentka kierownika Biura ds. Dostępności (obsługa sekretariatu)",
    "start": "2026-12-04",
-   "end": "",
+   "end": "2026-12-11",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Варшава",
+   "host": "",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/551410-do-80-000-zl-dla-organizacji-pozarzadowych-trwa-nabor-w-europejskiej-inicjatywie-spolecznej-dla-subregionu-poludniowego-i-brzeskiego.html",
-   "note": "бюджет 1,402 mln PLN",
+   "url": "https://ogloszenia.ngo.pl/554420-asystent-asystentka-kierownika-biura-ds-dostepnosci-obsluga-sekretariatu.html",
+   "note": "Stanowisko: Asystent / asystentka kierownika Biura ds. Dostępności (obsługa sekretariatu) Pracodawca: Uniwersytet Warszawski, Biuro ds. Dostępności, adres biura], [Warszawa, ul.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-rehabilitacja-społeczna-osób-z",
+   "id": "ngo-praca-2026-12-04-osoba-ds-finansowych",
    "org": "other",
-   "title": "Rehabilitacja społeczna osób z niepełnosprawnościami_ 2027",
+   "title": "Osoba ds. Finansowych",
    "start": "2026-12-04",
-   "end": "2026-12-31",
+   "end": "2026-12-18",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Варшава",
+   "host": "",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/553861-rehabilitacja-spoleczna-osob-z-niepelnosprawnosciami-2027.html",
-   "note": "бюджет 150 tys. PLN",
+   "url": "https://ogloszenia.ngo.pl/554418-osoba-ds-finansowych.html",
+   "note": "📌 Wynagrodzenie całkowite brutto: 7.000 – 7.500 / mies.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-wspieranie-i-upowszechnianie-k",
+   "id": "ngo-praca-2026-12-04-pracownik-socjalny-w-ops-żolib",
    "org": "other",
-   "title": "Wspieranie i upowszechnianie kultury fizycznej",
+   "title": "Pracownik socjalny w OPS Żoliborz",
    "start": "2026-12-04",
-   "end": "2026-12-31",
+   "end": "2026-12-18",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Варшава",
+   "host": "",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/554171-wspieranie-i-upowszechnianie-kultury-fizycznej-554171.html",
-   "note": "бюджет 310 tys. PLN",
+   "url": "https://ogloszenia.ngo.pl/554393-pracownik-socjalny-w-ops-zoliborz-554393.html",
+   "note": "Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Żoliborz m.st. Warszawy ul.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-04-kultura-sztuka-ochrona-dóbr-ku",
+   "id": "ngo-praca-2026-12-04-specjalista-pracy-z-rodziną",
    "org": "other",
-   "title": "Kultura, sztuka, ochrona dóbr kultury i dziedzictwa narodowego",
+   "title": "Specjalista pracy z rodziną",
    "start": "2026-12-04",
-   "end": "2026-12-31",
+   "end": "2026-12-18",
    "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
+   "place": "Вся Польша / удалённо",
+   "host": "Ośrodek Pomocy Społecznej Dzielnicy Włochy",
    "tags": [
-    "грант"
+    "вакансия"
    ],
-   "url": "https://fundusze.ngo.pl/554172-kultura-sztuka-ochrona-dobr-kultury-i-dziedzictwa-narodowego-554172.html",
-   "note": "бюджет 60 tys. PLN",
+   "url": "https://ogloszenia.ngo.pl/554392-specjalista-pracy-z-rodzina-554392.html",
+   "note": "Ośrodek Pomocy Społecznej Dzielnicy Włochy poszukuje Specjalisty pracy z rodziną.",
    "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-04-prowadzenie-na-terenie-gminy-k",
-   "org": "other",
-   "title": "Prowadzenie na terenie Gminy Krzeszowice ośrodka wsparcia – klubu samopomocy dla osób starszych w okresie...",
-   "start": "2026-12-04",
-   "end": "2026-12-28",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/554310-prowadzenie-na-terenie-gminy-krzeszowice-osrodka-wsparcia-klubu-samopomocy-dla-osob-starszych-w-okresie-od-1-stycznia-2027-r-do-31-grudnia-2027-r.html",
-   "note": "бюджет 60 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
    "id": "ngo-pl-2026-12-05-akademia-e-wolontariatu-fundac",
@@ -1930,22 +1619,238 @@
    "kind": "course"
   },
   {
-   "id": "ngo-pl-2026-12-05-magia-szamanizmu-uzdrawiająca-",
-   "org": "ngopl",
-   "title": "Magia szamanizmu. Uzdrawiająca moc Szamańskiej Podróży. Szamańskie odzyskiwanie mocy",
+   "id": "ngo-praca-2026-12-05-konsultant-ds-współpracy-ze-śr",
+   "org": "other",
+   "title": "Konsultant ds. współpracy ze środowiskiem lokalnym (K/M) - OPS Włochy, Warszawa",
+   "start": "2026-12-05",
+   "end": "2026-12-19",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Ośrodek Pomocy Społecznej Dzielnicy Włochy m",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/554444-konsultant-ds-wspolpracy-ze-srodowiskiem-lokalnym-k-m-ops-wlochy-warszawa.html",
+   "note": "Ośrodek Pomocy Społecznej Dzielnicy Włochy m.st. Warszawy poszukuje osoby na stanowisko Konsultanta ds. współpracy ze środowiskiem lokalnym w ramach projektu „Włochowska Moc Rodzin”, współfinansowanego ze środków EFS+.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-05-koordynator-ka-programu-młodzi",
+   "org": "other",
+   "title": "Koordynator/ka programu Młodzi Głosują",
+   "start": "2026-12-05",
+   "end": "2026-12-26",
+   "time": "",
+   "place": "Варшава",
+   "host": "Centrum Edukacji Obywatelskiej",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/554442-koordynator-ka-programu-mlodzi-glosuja.html",
+   "note": "5000 – 6600 brutto, w zależności od doświadczenia · pełen etat (UoP). Wymiar: pełen etat (UoP) Wynagrodzenie: 5000 – 6600 brutto, w zależności od doświadczenia Umowa: UoP na okres próbny 2 miesiące, potem na czas…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-ii-edycja-programu-grantowego-",
+   "org": "other",
+   "title": "II edycja programu grantowego „Adaptacja Klimatyczna dla Północnej Polski”",
+   "start": "2026-12-05",
+   "end": "2027-01-08",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/551686-ii-edycja-programu-grantowego-adaptacja-klimatyczna-dla-polnocnej-polski.html",
+   "note": "бюджет 4 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-nowefio-2027-priorytety-2-4-zł",
+   "org": "other",
+   "title": "NOWEFIO 2027 – Priorytety 2-4: złóż wniosek i wzmocnij swoją organizację. Trwa nabór!",
+   "start": "2026-12-05",
+   "end": "2026-12-16",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/552270-nowefio-2027-priorytety-2-4-zloz-wniosek-i-wzmocnij-swoja-organizacje.html",
+   "note": "",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-konkurs-proo-2027-priorytet-1a",
+   "org": "other",
+   "title": "Konkurs PROO 2027 - Priorytet 1a",
+   "start": "2026-12-05",
+   "end": "2026-12-16",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/552346-konkurs-proo-2027-priorytet-1a.html",
+   "note": "бюджет 45,08 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-ruszył-nabór-do-konkursu-współ",
+   "org": "other",
+   "title": "Ruszył nabór do konkursu „WSPÓŁdziałamy!” – 155 000 zł na inicjatywy osób uchodźczych w Polsce",
+   "start": "2026-12-05",
+   "end": "2026-12-14",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/551725-ruszyl-nabor-do-konkursu-wspoldzialamy-155-000-zl-na-inicjatywy-osob-uchodzczych-w-polsce-551725.html",
+   "note": "бюджет 155 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-otwarty-konkurs-ofert-nr-36-20",
+   "org": "other",
+   "title": "Otwarty konkurs ofert nr 36/2027 na powierzenie realizacji zadań Miasta Poznania w obszarze \"Przeciwdziałanie uzależnieniom...",
    "start": "2026-12-05",
    "end": "2026-12-06",
-   "time": "10:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
    "tags": [
-    "НКО",
-    "онлайн"
+    "грант"
    ],
-   "url": "https://wydarzenia.ngo.pl/542391-magia-szamanizmu-uzdrawiajaca-moc-szamanskiej-podrozy-szamanskie-odzyskiwanie-mocy-542391.html",
-   "note": "Zapraszamy Państwa na spotkanie z niezwykłą nauczycielką – Współczesną Szamanką- Terapeutką, która stworzyła unikalny system wykorzystujący szamanizm w pracy terapeutycznej, autorką książki „Magia szamanizmu”.",
+   "url": "https://fundusze.ngo.pl/551847-otwarty-konkurs-ofert-nr-36-2027-na-powierzenie-realizacji-zadan-miasta-poznania-w-obszarze-przeciwdzialanie-uzaleznieniom-i-patologiom-spolecznym-w-latach-2027-i-2028-narkotyki.html",
+   "note": "бюджет 1 mln PLN",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-nabór-ofert-w-trybie-art-19a-u",
+   "org": "other",
+   "title": "Nabór ofert w trybie art. 19a ustawy o działalności pożytku publicznego i o wolontariacie w...",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/552750-nabor-ofert-w-trybie-art-19a-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie-w-obszarze-dzialalnosc-wspomagajaca-rozwoj-wspolnot-i-spolecznosci-lokalnych-na-realizacje-zadania-publicznego--552750.html",
+   "note": "бюджет 5 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-organizacja-programu-mikrogran",
+   "org": "other",
+   "title": "Organizacja Programu Mikrogranty w zakresie ścieżki dla organizacji pozarządowych i grup młodzieżowych",
+   "start": "2026-12-05",
+   "end": "2026-12-07",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/552241-organizacja-programu-mikrogranty-w-zakresie-sciezki-dla-organizacji-pozarzadowych-i-grup-mlodziezowych.html",
+   "note": "бюджет 3,05 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-konkurs-wniosków-polsko-litews",
+   "org": "other",
+   "title": "Konkurs wniosków Polsko-Litewskiego Funduszu Wymiany Młodzieży 2027",
+   "start": "2026-12-05",
+   "end": "2027-01-31",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554429-konkurs-wnioskow-polsko-litewskiego-funduszu-wymiany-mlodziezy-2027.html",
+   "note": "",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-prowadzenie-placówek-wsparcia-",
+   "org": "other",
+   "title": "Prowadzenie placówek wsparcia dziennego dla dzieci i młodzieży",
+   "start": "2026-12-05",
+   "end": "2026-12-28",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554398-prowadzenie-placowek-wsparcia-dziennego-dla-dzieci-i-mlodziezy-554398.html",
+   "note": "бюджет 853 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-ogłoszenie-nr-6-burmistrza-dzi",
+   "org": "other",
+   "title": "Ogłoszenie nr 6 Burmistrza Dzierżoniowa o konkursie na realizację zadania publicznego z zakresu pomocy społecznej...",
+   "start": "2026-12-05",
+   "end": "2026-12-27",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554408-ogloszenie-nr-6-burmistrza-dzierzoniowa-o-konkursie-na-realizacje-zadania-publicznego-z-zakresu-pomocy-spolecznej-w-tym-pomocy-rodzinom-i-osobom-w-trudnej-sytuacji-zyciowej-oraz-wyrownywania-szans-tyc-554408.html",
+   "note": "бюджет 180 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-05-wsparcie-realizacji-zadania-pu",
+   "org": "other",
+   "title": "Wsparcie realizacji zadania publicznego z obszaru wspierania i upowszechniania kultury fizycznej w 2027 r. -...",
+   "start": "2026-12-05",
+   "end": "2027-01-18",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554336-wsparcie-realizacji-zadania-publicznego-z-obszaru-wspierania-i-upowszechniania-kultury-fizycznej-w-2027-r-upowszechnianie-sportu-wsrod-osob-niepelnosprawnych.html",
+   "note": "бюджет 120 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
   },
   {
    "id": "cpk-2026-12-07-breath-design-4-tygodnie-do-do",
@@ -1963,23 +1868,6 @@
    "note": "Centrum Praw Kobiet po raz kolejny zaprasza na cykl praktycznych warsztatów oddechowych dla kobiet – cztery spotkania, podczas których krok po kroku nauczysz się oddychać w sposób wspierający zdrowie, spokój i naturalną…",
    "ok": true,
    "source": "cpk"
-  },
-  {
-   "id": "rpo-patronaty-2026-12-07-biuletyn-informacji-publicznej",
-   "org": "rpo",
-   "title": "Biuletyn Informacji Publicznej RPO",
-   "start": "2026-12-07",
-   "end": "2026-12-11",
-   "time": "",
-   "place": "Место уточните по ссылке",
-   "host": "Патронат RPO",
-   "tags": [
-    "права человека"
-   ],
-   "url": "https://bip.brpo.gov.pl/pl/content/patronaty-rpo-2026-program-cems-chance",
-   "note": "",
-   "ok": true,
-   "source": "rpo-patronaty"
   },
   {
    "id": "ngo-pl-2026-12-07-szkolenie-fimango-od-chaosu-do",
@@ -2127,6 +2015,42 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2026-12-09-ewaluacja-materiałów-dla-człon",
+   "org": "ngopl",
+   "title": "Ewaluacja materiałów dla członków komisji konkursowych w m.st. Warszawa",
+   "start": "2026-12-09",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554423-ewaluacja-materialow-dla-czlonkow-komisji-konkursowych-w-m-st-warszawa.html",
+   "note": "9 grudnia 2026 Spotkanie stacjonarne, warsztatowe dla osób, które uczestniczą w pracach komisji konkursowych w m. st. Warszawie.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
+   "id": "ngo-pl-2026-12-09-planujesz-złożyć-wniosek-w-kon",
+   "org": "ngopl",
+   "title": "Planujesz złożyć wniosek w konkursie PROO lub NOWEFIO 2027? Przygotuj się razem z nami!!",
+   "start": "2026-12-09",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн"
+   ],
+   "url": "https://wydarzenia.ngo.pl/551921-planujesz-zlozyc-wniosek-w-konkursie-proo-lub-nowefio-2027-przygotuj-sie-razem-z-nami.html",
+   "note": "Zapraszamy na spotkania pytań i odpowiedzi organizowane przez NIW-CRSO! Ostatnia sesja odbędzie się 9 grudnia 2026 r.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "ngo-pl-2026-12-09-jak-rozmawiać-o-klimacie-i-śro",
    "org": "ngopl",
    "title": "Jak rozmawiać o klimacie i środowisku, aby budować dialog?",
@@ -2142,25 +2066,6 @@
    ],
    "url": "https://wydarzenia.ngo.pl/554249-jak-rozmawiac-o-klimacie-i-srodowisku-aby-budowac-dialog.html",
    "note": "Jak rozmawiać o klimacie i środowisku, aby budować porozumienie zamiast konfliktów? Podczas bezpłatnych warsztatów online przyjrzymy się różnym narracjom klimatycznym, dyskursom opóźniania działań oraz sposobom…",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-pl-2026-12-09-webinar-piszesz-wniosek-do-pro",
-   "org": "ngopl",
-   "title": "Webinar: Piszesz wniosek do PROO lub NOWEFIO? Sprawdź, jakie wyposażenie możesz zaplanować!",
-   "start": "2026-12-09",
-   "end": "",
-   "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/553398-webinar-piszesz-wniosek-do-proo-lub-nowefio-sprawdz-jakie-wyposazenie-mozesz-zaplanowac.html",
-   "note": "Bezpłatny webinar dla NGO o możliwościach planowania wyposażenia promocyjnego i wystawienniczego w projektach PROO i NOWEFIO. Poznaj konkretne rozwiązania i dowiedz się, jak uwzględniać potrzeby organizacji w budżecie…",
    "ok": true,
    "source": "ngo-pl"
   },
@@ -2219,6 +2124,25 @@
    "source": "rpo-patronaty"
   },
   {
+   "id": "ngo-pl-2026-12-10-finanse-ngo-w-praktyce-rozlicz",
+   "org": "ngopl",
+   "title": "Finanse NGO w praktyce: rozliczanie projektów, wynagrodzeń, podopiecznych",
+   "start": "2026-12-10",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554430-finanse-ngo-w-praktyce-rozliczanie-projektow-wynagrodzen-podopiecznych.html",
+   "note": "Bezpłatne webinarium dla fundacji i stowarzyszeń. W ciągu godziny pokażemy na żywo, jak w panelu ABG rozliczać projekty, dzielić wynagrodzenia na projekty i prowadzić subkonta dla podopiecznych.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "ngo-pl-2026-12-10-szkolenie-fimango-uproszczona-",
    "org": "ngopl",
    "title": "Szkolenie Fimango: Uproszczona ewidencja przychodów i kosztów (UEPiK) dla KGW",
@@ -2256,12 +2180,31 @@
    "source": "ngo-pl"
   },
   {
+   "id": "irc-2026-12-10-вам-дуже-сподобався-цей-формат",
+   "org": "irc",
+   "title": "Вам дуже сподобався цей формат- тому повторюємо!",
+   "start": "2026-12-10",
+   "end": "",
+   "time": "17:00",
+   "place": "Онлайн",
+   "host": "International Rescue Committee Polska",
+   "tags": [
+    "миграция",
+    "поддержка",
+    "онлайн"
+   ],
+   "url": "https://t.me/IRCPoland/749",
+   "note": "Цього разу без лекцій та презентацій — тільки ваші запитання та відповіді експертів! Скільки разів під час пошуку роботи або оформлення документів у Польщі у вас виникали запитання, на які ви не могли знайти зрозумілої…",
+   "ok": true,
+   "source": "irc"
+  },
+  {
    "id": "ngo-pl-2026-12-11-fimango-pieniądze-w-ngo-planow",
    "org": "ngopl",
    "title": "Fimango: Pieniądze w NGO. Planowanie, kontrola, dobre praktyki, narzędzia dla zarządu, koordynatorów",
    "start": "2026-12-11",
    "end": "",
-   "time": "10:00",
+   "time": "",
    "place": "Онлайн",
    "host": "ngo.pl",
    "tags": [
@@ -2279,7 +2222,7 @@
    "org": "ngopl",
    "title": "KDS LAB: dodatkowy nabór dla Komisji Dialogu Społecznego – piątki 11 i 18 grudnia",
    "start": "2026-12-11",
-   "end": "",
+   "end": "2026-12-18",
    "time": "10:00",
    "place": "Онлайн",
    "host": "ngo.pl",
@@ -2383,21 +2326,20 @@
    "source": "rpo-patronaty"
   },
   {
-   "id": "ngo-pl-2026-12-14-jak-zacząć-z-dzieckiem-na-nart",
+   "id": "ngo-pl-2026-12-14-nowe-przepisy-o-mobbingu-od-5-",
    "org": "ngopl",
-   "title": "Jak zacząć z dzieckiem na nartach: bezpłatne warsztaty dla rodziców",
+   "title": "Nowe przepisy o mobbingu od 5.11.2026 – szkolenie online z gotową procedurą",
    "start": "2026-12-14",
    "end": "",
-   "time": "18:00",
+   "time": "09:00",
    "place": "Онлайн",
    "host": "ngo.pl",
    "tags": [
     "НКО",
-    "онлайн",
-    "бесплатно"
+    "онлайн"
    ],
-   "url": "https://wydarzenia.ngo.pl/553972-jak-zaczac-z-dzieckiem-na-nartach-bezplatne-warsztaty-dla-rodzicow-553972.html",
-   "note": "Bezpłatne warsztaty dla rodziców dzieci do 9 lat, które zaczynają jeździć na nartach: buty i narty z bliska, przygotowanie dziecka i pierwsze kroki na stoku. Poniedziałek 14.12.2026, 18:00–19:30, Ośrodek Górka…",
+   "url": "https://wydarzenia.ngo.pl/551449-nowe-przepisy-o-mobbingu-od-5-11-2026-szkolenie-online-dla-pracodawcow.html",
+   "note": "Od 5 listopada 2026 r. obowiązują nowe przepisy o mobbingu. Pracodawcy muszą nie tylko reagować na zgłoszenia, ale też systematycznie przeciwdziałać mobbingowi i dyskryminacji, a NGO zatrudniające co najmniej 10 osób –…",
    "ok": true,
    "source": "ngo-pl"
   },
@@ -2470,6 +2412,25 @@
    "note": "Centrum Praw Kobiet serdecznie zaprasza do udziału w warsztatach #AkademiaMocyKobiet „ AI dla Liderek. Pozwól technologii pracować na Twój rozwój.” Termin: 15 grudnia 2026 godz. 19:00-21:00 Koszt: 59 zł za 2 h warsztaty…",
    "ok": true,
    "source": "cpk"
+  },
+  {
+   "id": "ngo-pl-2026-12-15-alimenty-na-dziecko-w-polsce-o",
+   "org": "ngopl",
+   "title": "Alimenty na dziecko w Polsce. Od czego zacząć i gdzie szukać pomocy? - bezpłatny webinar",
+   "start": "2026-12-15",
+   "end": "",
+   "time": "10:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554414-alimenty-na-dziecko-w-polsce-od-czego-zaczac-i-gdzie-szukac-pomocy-bezplatny-webinar.html",
+   "note": "Jak ubiegać się o alimenty w Polsce i co zrobić, gdy mimo wyroku sądu pieniądze nie wpływają na konto? Fundacja ADRA Polska zaprasza rodziców z Polski i Ukrainy na bezpłatny webinar z prawniczką Hanną Kucharską.…",
+   "ok": true,
+   "source": "ngo-pl"
   },
   {
    "id": "ngo-pl-2026-12-15-mapa-ngo-bezpłatne-wsparcie-dl",
@@ -2616,6 +2577,25 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2027-01-16-vi-edycja-praktycznego-kursu-f",
+   "org": "ngopl",
+   "title": "VI edycja praktycznego kursu fundraisingu online - Szkoła & Akademia Hojności",
+   "start": "2027-01-16",
+   "end": "",
+   "time": "00:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554415-vi-edycja-praktycznego-kursu-fundraisingu-online-szkola-akademia-hojnosci.html",
+   "note": "Zbuduj system fundraisingowy dopasowany do Twojej organizacji i zacznij robić praktyczny fundraising. Jeśli w roku 2027 zamierzasz w końcu na poważnie zająć się fundraisingiem, to mamy dla Ciebie zaproszenie: dołącz do…",
+   "ok": true,
+   "source": "ngo-pl",
+   "kind": "course"
+  },
+  {
    "id": "rpo-patronaty-2027-01-29-biuletyn-informacji-publicznej",
    "org": "rpo",
    "title": "Biuletyn Informacji Publicznej RPO",
@@ -2631,24 +2611,6 @@
    "note": "",
    "ok": true,
    "source": "rpo-patronaty"
-  },
-  {
-   "id": "ngo-pl-2027-02-12-warsztat-zmysłowego-masażu-tan",
-   "org": "ngopl",
-   "title": "WARSZTAT ZMYSŁOWEGO MASAŻU TANTRYCZNEGO. Rytuał Kaszmirski - tylko dla par",
-   "start": "2027-02-12",
-   "end": "",
-   "time": "17:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн"
-   ],
-   "url": "https://wydarzenia.ngo.pl/554165-warsztat-zmyslowego-masazu-tantrycznego-rytual-kaszmirski-tylko-dla-par.html",
-   "note": "Podarujcie sobie na Walentynki coś, co zostanie z Wami na dłużej - czas, uważność i dotyk, do którego będziecie mogli wracać we własnym domu. Zapraszamy Was na trzy dni wspólnego odkrywania bliskości.",
-   "ok": true,
-   "source": "ngo-pl"
   },
   {
    "id": "rpo-patronaty-2027-04-10-biuletyn-informacji-publicznej",
@@ -2670,40 +2632,40 @@
  ],
  "rpo_news": [
   {
+   "date": "4 декабря",
+   "iso": "2026-12-04",
+   "title": "Spotkanie RPO z Komendantem Głównym Straży Granicznej",
+   "url": "https://bip.brpo.gov.pl/pl/content/spotkanie-rpo-z-komendantem-glownym-strazy-granicznej"
+  },
+  {
+   "date": "4 декабря",
+   "iso": "2026-12-04",
+   "title": "Raport RPO z działalności Krajowego Mechanizmu Prewencji Tortur w 2025 r.",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-raport-dzialalnosc-kmpt-2025"
+  },
+  {
+   "date": "4 декабря",
+   "iso": "2026-12-04",
+   "title": "Status UKR i praktyka kontroli granicznej. Wizytacja przedstawicieli RPO w Dorohusku",
+   "url": "https://bip.brpo.gov.pl/pl/content/wizytacja-przedstawicieli-rpo-w-dorohusku"
+  },
+  {
+   "date": "4 декабря",
+   "iso": "2026-12-04",
+   "title": "Spotkanie Biura Pełnomocnika Terenowego RPO ze studentami Wyższej Szkoły Straży Granicznej w Koszalinie",
+   "url": "https://bip.brpo.gov.pl/pl/content/spotkanie-ze-studentami-bpt-rpo"
+  },
+  {
+   "date": "4 декабря",
+   "iso": "2026-12-04",
+   "title": "Transkrypcja zagranicznych aktów małżeństw jednopłciowych. Odpowiedź MSWiA ws. jednolitych zasad dla urzędów",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-mswia-transkrypcja-zagranicznych-aktow-malzenstw-jednoplciowych-odpowiedz"
+  },
+  {
    "date": "3 декабря",
    "iso": "2026-12-03",
    "title": "Nie mogą wymienić białoruskiego prawa jazdy. RPO wraca do sprawy",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-wraca-do-sprawy-wymiany-bialoruskich-praw-jazdy"
-  },
-  {
-   "date": "3 декабря",
-   "iso": "2026-12-03",
-   "title": "RPO i Rzecznik Finansowy o współpracy na rzecz ochrony praw obywateli",
-   "url": "https://bip.brpo.gov.pl/pl/content/spotkanie-rpo-rzecznik-finansowy"
-  },
-  {
-   "date": "3 декабря",
-   "iso": "2026-12-03",
-   "title": "3 grudnia - Międzynarodowy Dzień Osób z Niepełnosprawnościami. 20 lat Konwencji o prawach osób z niepełnosprawnościami",
-   "url": "https://bip.brpo.gov.pl/pl/content/3-grudnia-miedzynarodowy-dzien-osob-z-niepelnosprawnosciami"
-  },
-  {
-   "date": "3 декабря",
-   "iso": "2026-12-03",
-   "title": "RPO Sylwia Gregorczyk-Abram na konferencji z okazji Dnia Osób z Niepełnosprawnościami w APS",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-konferencja-dzien-ozn-aps"
-  },
-  {
-   "date": "3 декабря",
-   "iso": "2026-12-03",
-   "title": "3 grudnia – przyjęcia interesantów w Białymstoku, Lublinie, Szczecinie i Wałbrzychu. W Bydgoszczy – 17 grudnia",
-   "url": "https://bip.brpo.gov.pl/pl/content/ppi-grudzien-26"
-  },
-  {
-   "date": "2 декабря",
-   "iso": "2026-12-02",
-   "title": "RPO Sylwia Gregorczyk-Abram spotkała się z organizacjami działającymi na rzecz praw osób LGBT+",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-spotkanie-z-ngo-lgbt"
   }
  ]
 }
