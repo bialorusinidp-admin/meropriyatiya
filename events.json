@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-11T21:48+01:00",
+ "updated": "2026-12-12T20:36+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 6",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
   "batory": "ok: 11",
-  "ngo-pl": "ok: 29",
+  "ngo-pl": "ok: 27",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
-  "ngo-fundusze": "ok: 15",
+  "ngo-fundusze": "ошибка, оставлено прошлых: 11",
   "hfpc": "ok: 0",
   "fundusz-obywatelski": "ok: 2",
   "viora": "ok: 0",
@@ -854,24 +854,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-02-wdrażasz-ai-w-firmach-lub-prow",
-   "org": "other",
-   "title": "Wdrażasz AI w firmach lub prowadzisz szkolenia z AI? Poznajmy się",
-   "start": "2026-12-02",
-   "end": "2027-01-02",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554208-wdrazasz-ai-w-firmach-lub-prowadzisz-szkolenia-z-ai-poznajmy-sie.html",
-   "note": "W Fundacji Girls Code Fun rozwijamy kompetencje cyfrowe dorosłych, młodzieży i dzieci. Coraz więcej naszych projektów dotyczy AI. Zależy nam, żeby uczestnicy potrafili korzystać z tych narzędzi w praktyce, oceniać ich…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "wtpc",
    "org": "city",
    "title": "Warszawski Tydzień Praw Człowieka",
@@ -1072,24 +1054,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-04-nauczyciel-ka-fizyki-w-turkuso",
-   "org": "other",
-   "title": "Nauczyciel/ka fizyki w Turkusowej Wieży",
-   "start": "2026-12-04",
-   "end": "2026-12-11",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554432-nauczyciel-ka-fizyki-w-turkusowej-wiezy.html",
-   "note": "Stacjonarna podstawówka Turkusowa Wieża zaprasza do współpracy w ramach prowadzenia autorskich zajęć z fizyki. Jesteśmy placówką edukacyjną mieszczącą się na warszawskich Bielanach.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "ngo-praca-2026-12-04-osoba-ds-projektów-i-analiz",
    "org": "other",
    "title": "Osoba ds. Projektów i Analiz",
@@ -1103,24 +1067,6 @@
    ],
    "url": "https://ogloszenia.ngo.pl/554426-osoba-ds-projektow-i-analiz.html",
    "note": "📌 Wynagrodzenie całkowite brutto: 6.600 – 7.500 / mies.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-04-asystent-asystentka-kierownika",
-   "org": "other",
-   "title": "Asystent / asystentka kierownika Biura ds. Dostępności (obsługa sekretariatu)",
-   "start": "2026-12-04",
-   "end": "2026-12-11",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554420-asystent-asystentka-kierownika-biura-ds-dostepnosci-obsluga-sekretariatu.html",
-   "note": "Stanowisko: Asystent / asystentka kierownika Biura ds. Dostępności (obsługa sekretariatu) Pracodawca: Uniwersytet Warszawski, Biuro ds. Dostępności, adres biura], [Warszawa, ul.",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1178,25 +1124,6 @@
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
-  },
-  {
-   "id": "ngo-pl-2026-12-05-akademia-e-wolontariatu-fundac",
-   "org": "ngopl",
-   "title": "Akademia E-wolontariatu Fundacji Poza Pudełkiem-razem dla edukacji (Druga edycja)",
-   "start": "2026-12-05",
-   "end": "2027-03-05",
-   "time": "00:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн"
-   ],
-   "url": "https://wydarzenia.ngo.pl/551510-akademia-e-wolontariatu-fundacji-poza-pudelkiem-razem-dla-edukacji-druga-edycja.html",
-   "note": "Masz 15–25 lat i chcesz zdobyć doświadczenie, rozwinąć umiejętności oraz zaangażować się w działania społeczne? Dołącz do II edycji Akademii e-wolontariatu Fundacji Poza Pudełkiem! Łączymy zdalny wolontariat z programem…",
-   "ok": true,
-   "source": "ngo-pl",
-   "kind": "course"
   },
   {
    "id": "ngo-praca-2026-12-05-konsultant-ds-współpracy-ze-śr",
@@ -1961,59 +1888,40 @@
    "source": "manual"
   },
   {
-   "id": "ngo-pl-2026-12-12-program-szkoleń-dla-otoczenia-",
-   "org": "ngopl",
-   "title": "Program szkoleń dla otoczenia osób z ZA, autyzmem, współfinansowany z PFRON- Blok 3 Grupa 6",
+   "id": "ngo-praca-2026-12-12-specjalista-specjalistka-ds-pł",
+   "org": "other",
+   "title": "Specjalista / specjalistka ds. płac w Wydziale Finansowo-Księgowym",
    "start": "2026-12-12",
-   "end": "2027-01-16",
-   "time": "09:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн"
-   ],
-   "url": "https://wydarzenia.ngo.pl/550416-program-szkolen-dla-otoczenia-osob-z-za-autyzmem-wspolfinansowany-z-pfron-blok-3-grupa-6-550416.html",
-   "note": "Celem 6 już edycji (2026/2027) naszego projektu jest dostosowanie i podniesienie kwalifikacji osób pracujących z dziećmi i młodzieżą z niepełnosprawnością (całościowe zaburzenia rozwoju- ZA, autyzm), tj.",
-   "ok": true,
-   "source": "ngo-pl",
-   "kind": "course"
-  },
-  {
-   "id": "ngo-pl-2026-12-12-odkryj-swój-głos-laboratorium-",
-   "org": "ngopl",
-   "title": "“ODKRYJ SWÓJ GŁOS” LABORATORIUM GŁOSU - warsztaty wokalne z Olgą Szwajgier",
-   "start": "2026-12-12",
-   "end": "2026-12-13",
-   "time": "11:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн"
-   ],
-   "url": "https://wydarzenia.ngo.pl/542394-odkryj-swoj-glos-laboratorium-glosu-warsztaty-wokalne-z-olga-szwajgier-542394.html",
-   "note": "Zapraszamy na warsztat wokalny z Olgą Szwajgier – jedną z największych sopranistek świata, ale równie uroczą kobietą, pełną radości życia i poczucia humoru, obdarzoną niezwykłą umiejętnością pracy z ludźmi. Zajęcia z…",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-pl-2026-12-12-poczucie-krzywdy-jak-odzyskać-",
-   "org": "ngopl",
-   "title": "Poczucie krzywdy – jak odzyskać wewnętrzną wolność?",
-   "start": "2026-12-12",
-   "end": "",
+   "end": "2026-12-26",
    "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "place": "Варшава",
+   "host": "Ośrodek Rozwoju Edukacji w Warszawie",
    "tags": [
-    "НКО",
-    "онлайн"
+    "вакансия"
    ],
-   "url": "https://wydarzenia.ngo.pl/553809-poczucie-krzywdy-jak-odzyskac-wewnetrzna-wolnosc-553809.html",
-   "note": "Poczucie krzywdy – jak odzyskać wewnętrzną wolność? Warsztat psychologiczno-rozwojowy",
+   "url": "https://ogloszenia.ngo.pl/554959-specjalista-specjalistka-ds-plac-w-wydziale-finansowo-ksiegowym.html",
+   "note": "Dyrektor Ośrodka Rozwoju Edukacji w Warszawie, Aleje Ujazdowskie 28, 00-478 Warszawa, poszukuje kandydata / kandydatki na stanowisko specjalisty / specjalistki ds. płac w Wydziale Finansowo-Księgowym.",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-12-ekspert-ekspertka-ds-chemii",
+   "org": "other",
+   "title": "Ekspert / ekspertka ds. chemii",
+   "start": "2026-12-12",
+   "end": "2026-12-26",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/554958-ekspert-ekspertka-ds-chemii.html",
+   "note": "Dyrektor Ośrodka Rozwoju Edukacji w Warszawie, Aleje Ujazdowskie 28, 00-478 Warszawa, poszukuje kandydata / kandydatki na stanowisko eksperta / ekspertki ds. chemii w projekcie „Odbiór zaawansowanych technologicznie…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
    "id": "cpk-2026-12-13-krąg-kobiet-13-grudnia-warszaw",
@@ -2088,8 +1996,8 @@
    "org": "ngopl",
    "title": "Nowe przepisy o mobbingu od 5.11.2026 – szkolenie online z gotową procedurą",
    "start": "2026-12-14",
-   "end": "",
-   "time": "",
+   "end": "2026-12-28",
+   "time": "09:00",
    "place": "Онлайн",
    "host": "ngo.pl",
    "tags": [
@@ -2142,8 +2050,8 @@
    "org": "ngopl",
    "title": "PKD 2025 – aktualizacja KRS i dokumentów NGO",
    "start": "2026-12-14",
-   "end": "",
-   "time": "",
+   "end": "2026-12-28",
+   "time": "10:30",
    "place": "Онлайн",
    "host": "ngo.pl",
    "tags": [
@@ -2153,6 +2061,25 @@
    ],
    "url": "https://wydarzenia.ngo.pl/552069-pkd-2025-aktualizacja-ceidg-krs-i-dokumentow.html",
    "note": "Bezpłatny webinar dla fundacji i stowarzyszeń prowadzących działalność gospodarczą. Okres przejściowy PKD 2025 kończy się 31 grudnia 2026 r.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
+   "id": "ngo-pl-2026-12-14-jak-zacząć-z-dzieckiem-na-nart",
+   "org": "ngopl",
+   "title": "Jak zacząć z dzieckiem na nartach: bezpłatne warsztaty dla rodziców",
+   "start": "2026-12-14",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/553972-jak-zaczac-z-dzieckiem-na-nartach-bezplatne-warsztaty-dla-rodzicow-553972.html",
+   "note": "Bezpłatne warsztaty dla rodziców dzieci do 9 lat, które zaczynają jeździć na nartach: buty i narty z bliska, przygotowanie dziecka i pierwsze kroki na stoku. Poniedziałek 14.12.2026, 18:00–19:30, Ośrodek Górka…",
    "ok": true,
    "source": "ngo-pl"
   },
@@ -2276,6 +2203,25 @@
    ],
    "url": "https://wydarzenia.ngo.pl/554679-webinarium-sztuka-bycia-razem-tworcze-inspiracje-dla-lokalnych-spolecznosci.html",
    "note": "W świetlicach, domach sąsiedzkich i miejscach wspólnych czasami bywa pusto, mimo bogatej oferty zajęć.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
+   "id": "ngo-pl-2026-12-15-alimenty-na-dziecko-w-polsce-o",
+   "org": "ngopl",
+   "title": "Alimenty na dziecko w Polsce. Od czego zacząć i gdzie szukać pomocy? - bezpłatny webinar",
+   "start": "2026-12-15",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554414-alimenty-na-dziecko-w-polsce-od-czego-zaczac-i-gdzie-szukac-pomocy-bezplatny-webinar.html",
+   "note": "Jak ubiegać się o alimenty w Polsce i co zrobić, gdy mimo wyroku sądu pieniądze nie wpływają na konto? Fundacja ADRA Polska zaprasza rodziców z Polski i Ukrainy na bezpłatny webinar z prawniczką Hanną Kucharską.…",
    "ok": true,
    "source": "ngo-pl"
   },
