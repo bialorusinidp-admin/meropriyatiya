@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-13T20:01+01:00",
+ "updated": "2026-12-14T21:47+01:00",
  "status": {
   "pfm": "ok: 0",
-  "cpk": "ok: 6",
+  "cpk": "ok: 5",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
   "batory": "ok: 11",
-  "ngo-pl": "ok: 27",
+  "ngo-pl": "ok: 26",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
-  "ngo-fundusze": "ok: 15",
+  "ngo-fundusze": "ok: 16",
   "hfpc": "ok: 0",
-  "fundusz-obywatelski": "ok: 2",
+  "fundusz-obywatelski": "ok: 1",
   "viora": "ok: 0",
   "fds": "ok: 0"
  },
@@ -485,24 +485,6 @@
    "note": "Символический протест против насилия над детьми, которым заканчивается кампания.",
    "ok": true,
    "source": "manual"
-  },
-  {
-   "id": "irc-2026-11-19-запрошу-мо-на-зустр-ч-nano-bus",
-   "org": "irc",
-   "title": "Запрошуємо на зустріч Nano Business Lab! 🎙",
-   "start": "2026-11-19",
-   "end": "",
-   "time": "19:30",
-   "place": "Варшава",
-   "host": "International Rescue Committee Polska",
-   "tags": [
-    "миграция",
-    "поддержка"
-   ],
-   "url": "https://t.me/IRCPoland/731",
-   "note": "За лаштунками кредитного рішення – що банк має знати про мікропідприємця? 19 листопада (четвер), 19:30 Venture Café, Chmielna 73, Варшава Marta Goś, Асоціація польських банків (Związek Banków Polskich) Реєстрація:…",
-   "ok": true,
-   "source": "irc"
   },
   {
    "id": "pfm-zus",
@@ -1708,23 +1690,6 @@
    "kind": "job"
   },
   {
-   "id": "cpk-2026-12-13-krąg-kobiet-13-grudnia-warszaw",
-   "org": "cpk",
-   "title": "Krąg Kobiet //13 grudnia//Warszawa",
-   "start": "2026-12-13",
-   "end": "",
-   "time": "16:00",
-   "place": "Варшава",
-   "host": "Centrum Praw Kobiet",
-   "tags": [
-    "поддержка"
-   ],
-   "url": "https://cpk.org.pl/wydarzenie/krag-kobiet-warszawa-20-09-26-2-2/",
-   "note": "Centrum Praw Kobiet serdecznie zaprasza do udziału w spotkaniach Kręgu Kobiet. Termin: 13 grudnia 2026 (niedziela ) w godz. 16.00-19:00 Miejsce: Warszawa, ul. Hoża 57/15 Spotkanie darmowe Zapisy:…",
-   "ok": true,
-   "source": "cpk"
-  },
-  {
    "id": "ngo-praca-2026-12-13-praca-z-rodzinami-praca-w-obsz",
    "org": "other",
    "title": "Praca z rodzinami/Praca w obszarze organizowania społeczności lokalnej - 2 stanowiska WARSZAWA",
@@ -1741,203 +1706,6 @@
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-fundusz-młodzieżowy-nabór-w-ra",
-   "org": "other",
-   "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-13",
-   "end": "2027-01-25",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/554935-fundusz-mlodziezowy-nabor-w-ramach-priorytetu-1.html",
-   "note": "бюджет 14 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-nowefio-2027-priorytety-2-4-zł",
-   "org": "other",
-   "title": "NOWEFIO 2027 – Priorytety 2-4: złóż wniosek i wzmocnij swoją organizację. Trwa nabór!",
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/552270-nowefio-2027-priorytety-2-4-zloz-wniosek-i-wzmocnij-swoja-organizacje.html",
-   "note": "",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-konkurs-proo-2027-priorytet-1a",
-   "org": "other",
-   "title": "Konkurs PROO 2027 - Priorytet 1a",
-   "start": "2026-12-13",
-   "end": "2026-12-16",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/552346-konkurs-proo-2027-priorytet-1a.html",
-   "note": "бюджет 45,08 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-przygotowanie-uruchomienie-i-p",
-   "org": "other",
-   "title": "Przygotowanie, uruchomienie i prowadzenie w lokalu Zleceniodawcy przy ul. Posłowickiej 98 w Kielcach, placówki wsparcia...",
-   "start": "2026-12-13",
-   "end": "",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/552903-przygotowanie-uruchomienie-i-prowadzenie-w-lokalu-zleceniodawcy-przy-ul-poslowickiej-98-w-kielcach-placowki-wsparcia-dziennego-dla-dzieci-i-mlodziezy-w-formie-opiekunczej.html",
-   "note": "бюджет 534,2 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-otwarty-konkurs-ofert-na-reali",
-   "org": "other",
-   "title": "Otwarty konkurs ofert na realizację w 2027 r. zadania publicznego w zakresie pomocy społecznej polegającego...",
-   "start": "2026-12-13",
-   "end": "2026-12-14",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/552928-otwarty-konkurs-ofert-na-realizacje-w-2027-r-zadania-publicznego-w-zakresie-pomocy-spolecznej-polegajacego-na-prowadzeniu-osrodka-wsparcia-dziennego-domu-senior-w-policach-552928.html",
-   "note": "бюджет 674,64 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-nabór-wniosków-o-dofinansowani",
-   "org": "other",
-   "title": "Nabór wniosków o dofinansowanie w programie EtnoPolska. Edycja 2027",
-   "start": "2026-12-13",
-   "end": "2027-01-12",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/554933-nabor-wnioskow-o-dofinansowanie-w-programie-etnopolska-edycja-2027.html",
-   "note": "бюджет 3 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-konkurs-na-dotacje-z-budżetu-m",
-   "org": "other",
-   "title": "Konkurs na dotacje z budżetu miasta na realizację zadań własnych gminy z zakresu przeciwdziałania patologiom...",
-   "start": "2026-12-13",
-   "end": "2027-01-04",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/554681-konkurs-na-dotacje-z-budzetu-miasta-na-realizacje-zadan-wlasnych-gminy-z-zakresu-przeciwdzialania-patologiom-spolecznym-i-profilaktyki-uzaleznien-w-2027-r.html",
-   "note": "бюджет 24 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-konkurs-felu-działanie-8-6-usł",
-   "org": "other",
-   "title": "Konkurs FELU: Działanie 8.6 Usługi zdrowotne",
-   "start": "2026-12-13",
-   "end": "2027-01-21",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/554926-konkurs-felu-dzialanie-8-6-uslugi-zdrowotne-554926.html",
-   "note": "бюджет 46,025 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-ogłoszenie-nr-vii-2026-oświata",
-   "org": "other",
-   "title": "Ogłoszenie nr VII/2026 - Oświata i wychowanie - Organizacja edukacji pozaszkolnej dla dzieci i młodzieży",
-   "start": "2026-12-13",
-   "end": "2027-01-01",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/554921-ogloszenie-nr-vii-2026-organizacja-edukacji-pozaszkolnej-dla-dzieci-i-mlodziezy.html",
-   "note": "бюджет 50 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-13-bwop-psp-2027-042-prowadzenie-",
-   "org": "other",
-   "title": "BWOP/PSP/2027/042 - Prowadzenie Centrum Wspierania Organizacji Pozarządowych w pierwszej połowie 2027 roku",
-   "start": "2026-12-13",
-   "end": "2027-01-04",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/554710-bwop-psp-2027-042-prowadzenie-centrum-wspierania-organizacji-pozarzadowych-w-pierwszej-polowie-2027-roku.html",
-   "note": "бюджет 150 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "fundusz-obywatelski-2026-12-13-zlot-obrończyń-i-obrońców-praw",
-   "org": "other",
-   "title": "Zlot obrończyń i obrońców praw człowieka",
-   "start": "2026-12-13",
-   "end": "",
-   "time": "",
-   "place": "ul. Zielna 37, Warszawa",
-   "host": "Fundusz Obywatelski im. Ludwiki i Henryka Wujców",
-   "tags": [
-    "права человека"
-   ],
-   "url": "https://www.funduszobywatelski.pl/zlot2026/",
-   "note": "zaproszenie i program Zlot obrończyń i obrońców praw człowieka '26 12-13 grudnia 2026 roku w Warszawie ZAPROSZENIE na Zlot obrończyń i obrońców praw człowieka ’26 Z apraszamy na Zlot obrończyń i obrońców praw człowieka…",
-   "ok": true,
-   "source": "fundusz-obywatelski"
   },
   {
    "id": "cpk-2026-12-14-breath-design-4-tygodnie-do-do",
@@ -2009,78 +1777,256 @@
    "source": "ngo-pl"
   },
   {
-   "id": "ngo-pl-2026-12-14-proo-i-nowefio-dodatkowa-sesja",
-   "org": "ngopl",
-   "title": "PROO i NOWEFIO: dodatkowa sesja pytań i odpowiedzi dla aplikujących o wsparcie",
+   "id": "ngo-praca-2026-12-14-osoba-z-uprawnieniami-radcy-pr",
+   "org": "other",
+   "title": "Osoba z uprawnieniami radcy prawnego",
+   "start": "2026-12-14",
+   "end": "2027-01-14",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555145-osoba-z-uprawnieniami-radcy-prawnego-555145.html",
+   "note": "📌 Wynagrodzenie całkowite brutto: 9.500 – 11.500 / mies. 🚩 Miejsce pracy: Warszawa 📣 Nr referencyjny: DP/GSPRP 🏛 Poziom stanowiska: Główna Specjalistka / Główny Specjalista ds.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-14-poszukujemy-trenerów",
+   "org": "other",
+   "title": "Poszukujemy trenerów",
+   "start": "2026-12-14",
+   "end": "2026-12-21",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555092-poszukujemy-trenerow-555092.html",
+   "note": "Fundacja poszukuje trenerów, szkoleniowców i prelegentów do prowadzenia wykładów, prelekcji, szkoleń oraz warsztatów w ramach projektów współfinansowanych ze środków Unii Europejskiej.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-fundusz-młodzieżowy-nabór-w-ra",
+   "org": "other",
+   "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
+   "start": "2026-12-14",
+   "end": "2027-01-25",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554935-fundusz-mlodziezowy-nabor-w-ramach-priorytetu-1.html",
+   "note": "бюджет 14 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-nowefio-2027-priorytety-2-4-zł",
+   "org": "other",
+   "title": "NOWEFIO 2027 – Priorytety 2-4: złóż wniosek i wzmocnij swoją organizację. Trwa nabór!",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/552270-nowefio-2027-priorytety-2-4-zloz-wniosek-i-wzmocnij-swoja-organizacje.html",
+   "note": "",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-konkurs-proo-2027-priorytet-1a",
+   "org": "other",
+   "title": "Konkurs PROO 2027 - Priorytet 1a",
+   "start": "2026-12-14",
+   "end": "2026-12-16",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/552346-konkurs-proo-2027-priorytet-1a.html",
+   "note": "бюджет 45,08 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-wspieranie-i-upowszechnianie-k",
+   "org": "other",
+   "title": "„Wspieranie i upowszechnianie kultury fizycznej – zajęcia sportowo-rekreacyjne, szkolenia sportowe” w 2027 r",
    "start": "2026-12-14",
    "end": "",
    "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
    "tags": [
-    "НКО",
-    "онлайн"
+    "грант"
    ],
-   "url": "https://wydarzenia.ngo.pl/554934-proo-i-nowefio-dodatkowa-sesja-pytan-i-odpowiedzi-dla-aplikujacych-o-wsparcie.html",
-   "note": "Jest bardzo duże zainteresowanie, będzie dodatkowa sesja pytań i odpowiedzi „na żywo”.",
+   "url": "https://fundusze.ngo.pl/553063-wspieranie-i-upowszechnianie-kultury-fizycznej-zajecia-sportowo-rekreacyjne-szkolenia-sportowe-w-2027-r.html",
+   "note": "бюджет 120 tys. PLN",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-fundusze",
+   "kind": "grant"
   },
   {
-   "id": "ngo-pl-2026-12-14-dwudniowe-szkolenie-podstawy-f",
-   "org": "ngopl",
-   "title": "Dwudniowe szkolenie - PODSTAWY FUNDRAISINGU",
+   "id": "ngo-fundusze-2026-12-14-szkolenie-sportowe-dzieci-i-mł",
+   "org": "other",
+   "title": "Szkolenie sportowe dzieci i młodzieży biorącej udział w ogólnopolskim współzawodnictwie sportowym",
    "start": "2026-12-14",
-   "end": "2026-12-15",
-   "time": "09:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "end": "",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
    "tags": [
-    "НКО",
-    "онлайн"
+    "грант"
    ],
-   "url": "https://wydarzenia.ngo.pl/554505-dwudniowe-szkolenie-podstawy-fundraisingu.html",
-   "note": "Dwudniowe szkolenie online. Efektywne pozyskiwanie środków dla Twojej organizacji stanie się łatwiejsze, gdy zdobędziesz cenne umiejętności od praktyków, którzy działają w fundraisingu na co dzień.",
+   "url": "https://fundusze.ngo.pl/553090-szkolenie-sportowe-dzieci-i-mlodziezy-bioracej-udzial-w-ogolnopolskim-wspolzawodnictwie-sportowym-553090.html",
+   "note": "бюджет 1,275 mln PLN",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-fundusze",
+   "kind": "grant"
   },
   {
-   "id": "ngo-pl-2026-12-14-pkd-2025-aktualizacja-krs-i-do",
-   "org": "ngopl",
-   "title": "PKD 2025 – aktualizacja KRS i dokumentów NGO",
+   "id": "ngo-fundusze-2026-12-14-organizacja-wypoczynku-zimoweg",
+   "org": "other",
+   "title": "„Organizacja wypoczynku zimowego w formie półkolonii na terenie gminy dla dzieci i młodzieży z terenu...",
+   "start": "2026-12-14",
+   "end": "",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/553060-organizacja-wypoczynku-zimowego-w-formie-polkolonii-na-terenie-gminy-dla-dzieci-i-mlodziezy-z-terenu-gminy-w-2027-r.html",
+   "note": "бюджет 30 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-programy-ministra-kultury-i-dz",
+   "org": "other",
+   "title": "Programy Ministra Kultury i Dziedzictwa Narodowego 2027",
+   "start": "2026-12-14",
+   "end": "2027-01-18",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555148-programy-ministra-kultury-i-dziedzictwa-narodowego-2027.html",
+   "note": "бюджет 624 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-użytkowanie-bazy-sportowej-na-",
+   "org": "other",
+   "title": "Użytkowanie bazy sportowej na potrzeby realizacji programu szkolenia sportowego i organizacji zawodów sportowych w poszczególnych...",
    "start": "2026-12-14",
    "end": "2026-12-28",
-   "time": "10:30",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
    "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
+    "грант"
    ],
-   "url": "https://wydarzenia.ngo.pl/552069-pkd-2025-aktualizacja-ceidg-krs-i-dokumentow.html",
-   "note": "Bezpłatny webinar dla fundacji i stowarzyszeń prowadzących działalność gospodarczą. Okres przejściowy PKD 2025 kończy się 31 grudnia 2026 r.",
+   "url": "https://fundusze.ngo.pl/554602-nabor-wnioskow-na-uzyskanie-dotacji-na-zadanie-wlasne-gminy-miejskiej-pabianice-w-zakresie-tworzenia-warunkow-sprzyjajacych-rozwojowi-sportu-w-2027-roku.html",
+   "note": "бюджет 400 tys. PLN",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-fundusze",
+   "kind": "grant"
   },
   {
-   "id": "ngo-pl-2026-12-14-jak-zacząć-z-dzieckiem-na-nart",
-   "org": "ngopl",
-   "title": "Jak zacząć z dzieckiem na nartach: bezpłatne warsztaty dla rodziców",
+   "id": "ngo-fundusze-2026-12-14-rozwój-drużynowego-i-indywidua",
+   "org": "other",
+   "title": "Rozwój drużynowego i indywidualnego sportu profesjonalnego (seniorskiego) - przygotowanie do udziału i udział klubów sportowych...",
    "start": "2026-12-14",
-   "end": "",
+   "end": "2026-12-29",
    "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
    "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
+    "грант"
    ],
-   "url": "https://wydarzenia.ngo.pl/553972-jak-zaczac-z-dzieckiem-na-nartach-bezplatne-warsztaty-dla-rodzicow-553972.html",
-   "note": "Bezpłatne warsztaty dla rodziców dzieci do 9 lat, które zaczynają jeździć na nartach: buty i narty z bliska, przygotowanie dziecka i pierwsze kroki na stoku. Poniedziałek 14.12.2026, 18:00–19:30, Ośrodek Górka…",
+   "url": "https://fundusze.ngo.pl/555127-rozwoj-druzynowego-i-indywidualnego-sportu-profesjonalnego-seniorskiego-przygotowanie-do-udzialu-i-udzial-klubow-sportowych-we-wspolzawodnictwie-sportowym-555127.html",
+   "note": "бюджет 650 tys. PLN",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-bwop-wea-2027-046-sterylizacja",
+   "org": "other",
+   "title": "BWOP/WEA/2027/046 Sterylizacja i kastracja oraz znakowanie kotów wolno żyjących w 2027 r",
+   "start": "2026-12-14",
+   "end": "2027-01-05",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555122-bwop-wea-2027-046-sterylizacja-i-kastracja-oraz-znakowanie-kotow-wolno-zyjacych-w-2027-r.html",
+   "note": "бюджет 50 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-nabór-wniosków-w-trybie-konkur",
+   "org": "other",
+   "title": "Nabór wniosków w trybie konkursowym z zakresu tworzenia warunków sprzyjających rozwojowi różnych dyscyplin sportu",
+   "start": "2026-12-14",
+   "end": "2027-01-05",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554908-nabor-wnioskow-w-trybie-konkursowym-z-zakresu-tworzenia-warunkow-sprzyjajacych-rozwojowi-roznych-dyscyplin-sportu.html",
+   "note": "бюджет 327,5 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-14-otwarty-konkurs-ofert-na-reali",
+   "org": "other",
+   "title": "Otwarty konkurs ofert na realizację zadań publicznych Miasta Gdańska w latach 2027-2029 - WRS -...",
+   "start": "2026-12-14",
+   "end": "2027-01-04",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554864-otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-miasta-gdanska-na-lata-2027-2029-wrs-regranting.html",
+   "note": "бюджет 7,11 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
   },
   {
    "id": "fundusz-obywatelski-2026-12-14-współdziałamy-ruszyła-5-edycja",
@@ -2164,7 +2110,7 @@
    "tags": [
     "права человека"
    ],
-   "url": "https://bip.brpo.gov.pl/pl/content/patronaty-rpo-2026-briefing-opieka-dlugoterminowa-w-polsce",
+   "url": "https://bip.brpo.gov.pl/pl/content/patronaty-rpo-2026-olimpiada-praw-czlowieka-i-obywatela",
    "note": "",
    "ok": true,
    "source": "rpo-patronaty"
@@ -2282,6 +2228,25 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2026-12-16-bezpłatne-webinarium-dotyczące",
+   "org": "ngopl",
+   "title": "Bezpłatne webinarium dotyczące konkursu regrantingowego „Wartości Unii” w ramach Programu CERV!",
+   "start": "2026-12-16",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555108-bezplatne-webinarium-dotyczace-konkursu-regrantingowego-wartosci-unii-w-ramach-programu-cerv.html",
+   "note": "Serdecznie zapraszamy do udziału w bezpłatnym webinarium informacyjnym poświęconym konkursowi regrantingowemu „Wartości Unii” (CERV-2026-CITIZENS-VALUES) w ramach Programu „Obywatele, Równość, Prawa i Wartości” (CERV).",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "ngo-pl-2026-12-16-questy-pomysł-na-angażującą-na",
    "org": "ngopl",
    "title": "Questy - Pomysł na angażującą naukę w terenie! Webinar dla nauczycieli i edukatorów!",
@@ -2296,25 +2261,6 @@
    ],
    "url": "https://wydarzenia.ngo.pl/554445-questy-pomysl-na-angazujaca-nauke-w-terenie-webinar-dla-nauczycieli-i-edukatorow.html",
    "note": "Questy to świetne narzędzie edukacyjne, które można wykorzystać na wiele sposobów. Pomagają przełamywać rutynę, wzmacniają zaangażowanie uczniów, rozwijają kreatywność, uczą współdziałania i pokazują, że nauka nie musi…",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-pl-2026-12-17-webinarium-fimango-praktyczne-",
-   "org": "ngopl",
-   "title": "Webinarium Fimango: „Praktyczne przygotowanie do otwartych konkursów ofert na rok 2027”",
-   "start": "2026-12-17",
-   "end": "",
-   "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/554617-webinarium-fimango-praktyczne-przygotowanie-do-otwartych-konkursow-ofert-na-rok-2027.html",
-   "note": "Fundacja Rozwoju Społeczeństwa Obywatelskiego zaprasza na bezpłatne szkolenie online„Praktyczne przygotowanie do otwartych konkursów ofert na rok 2027” w ramach programu Fimango - Zarządzanie finansami w organizacjach…",
    "ok": true,
    "source": "ngo-pl"
   },
@@ -2338,12 +2284,12 @@
    "source": "ngo-pl"
   },
   {
-   "id": "ngo-pl-2026-12-17-bezpłatne-warsztaty-online-dla",
+   "id": "ngo-pl-2026-12-17-webinarium-fimango-praktyczne-",
    "org": "ngopl",
-   "title": "Bezpłatne warsztaty online dla osób z sektora NGO",
+   "title": "Webinarium Fimango: „Praktyczne przygotowanie do otwartych konkursów ofert na rok 2027”",
    "start": "2026-12-17",
-   "end": "2026-12-18",
-   "time": "17:00",
+   "end": "",
+   "time": "",
    "place": "Онлайн",
    "host": "ngo.pl",
    "tags": [
@@ -2351,8 +2297,8 @@
     "онлайн",
     "бесплатно"
    ],
-   "url": "https://wydarzenia.ngo.pl/554849-bezplatne-warsztaty-online-dla-osob-z-sektora-ngo-554849.html",
-   "note": "Stowarzyszenie Wspierania w Rozwoju - Poza Horyzont i Breath & Way Academy zapraszają na bezpłatne warsztaty online „Oddech dla Lidera. Jak zatrzymać wyczerpanie i odnaleźć siebie?” To zaproszenie do zatrzymania się,…",
+   "url": "https://wydarzenia.ngo.pl/554617-webinarium-fimango-praktyczne-przygotowanie-do-otwartych-konkursow-ofert-na-rok-2027.html",
+   "note": "Fundacja Rozwoju Społeczeństwa Obywatelskiego zaprasza na bezpłatne szkolenie online„Praktyczne przygotowanie do otwartych konkursów ofert na rok 2027” w ramach programu Fimango - Zarządzanie finansami w organizacjach…",
    "ok": true,
    "source": "ngo-pl"
   },
@@ -2375,6 +2321,25 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2026-12-17-bezpłatne-warsztaty-online-dla",
+   "org": "ngopl",
+   "title": "Bezpłatne warsztaty online dla osób z sektora NGO",
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "time": "17:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554849-bezplatne-warsztaty-online-dla-osob-z-sektora-ngo-554849.html",
+   "note": "Stowarzyszenie Wspierania w Rozwoju - Poza Horyzont i Breath & Way Academy zapraszają na bezpłatne warsztaty online „Oddech dla Lidera. Jak zatrzymać wyczerpanie i odnaleźć siebie?” To zaproszenie do zatrzymania się,…",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "irc-2026-12-17-як-банк-насправд-дивиться-на-в",
    "org": "irc",
    "title": "Як банк насправді дивиться на ваш бізнес?",
@@ -2392,6 +2357,45 @@
    "note": "Хочете скористатися банківським фінансуванням, але не знаєте, з чого почати? Чому одні отримують кредит, а іншим відмовляють? Запрошуємо на зустріч Nano Business Lab «Кредит зсередини. Економіка у 2027 році та…",
    "ok": true,
    "source": "irc"
+  },
+  {
+   "id": "irc-2026-12-17-ноземець-на-ринку-прац-в-польщ",
+   "org": "irc",
+   "title": "Іноземець на ринку праці в Польщі: пошук роботи, практичні поради та юридична інформація",
+   "start": "2026-12-17",
+   "end": "",
+   "time": "17:00",
+   "place": "Онлайн",
+   "host": "International Rescue Committee Polska",
+   "tags": [
+    "миграция",
+    "поддержка",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://t.me/IRCPoland/754",
+   "note": "Шукаєте роботу в Польщі, але не знаєте, з чого почати? Надсилаєте CV, проте не отримуєте відповідей? Хочете краще розуміти свої права як іноземець? Запрошуємо на практичний вебінар від International Rescue Committee…",
+   "ok": true,
+   "source": "irc"
+  },
+  {
+   "id": "ngo-pl-2026-12-18-webinarium-fimango-praktyczne-",
+   "org": "ngopl",
+   "title": "Webinarium Fimango: „Praktyczne narzędzia AI w zarządzaniu finansami organizacji pozarządowej”",
+   "start": "2026-12-18",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555090-webinarium-fimango-praktyczne-narzedzia-ai-w-zarzadzaniu-finansami-organizacji-pozarzadowej.html",
+   "note": "Fundacja Rozwoju Społeczeństwa Obywatelskiego zaprasza na bezpłatne szkolenie online „Praktyczne narzędzia AI w zarządzaniu finansami organizacji pozarządowej” w ramach programu Fimango - Zarządzanie finansami w…",
+   "ok": true,
+   "source": "ngo-pl"
   },
   {
    "id": "cpk-2026-12-22-cotygodniowa-joga-8211-twoja-c",
@@ -2534,6 +2538,25 @@
    "kind": "course"
   },
   {
+   "id": "ngo-pl-2027-01-21-zrównoważony-rozwój-eko-wioski",
+   "org": "ngopl",
+   "title": "Zrównoważony rozwój, eko-wioski i Erasmus+ - co mają ze sobą wspólnego?",
+   "start": "2027-01-21",
+   "end": "",
+   "time": "18:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554181-zrownowazony-rozwoj-eko-wioski-i-erasmus-co-maja-ze-soba-wspolnego.html",
+   "note": "Bezpłatne spotkanie online podsumowujące projekt SAGE, poświęcone edukacji na rzecz zrównoważonego rozwoju, ramom GreenComp, praktykom ekowiosek i społeczności intencjonalnych oraz możliwościom programu Erasmus+ dla…",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "rpo-patronaty-2027-01-29-biuletyn-informacji-publicznej",
    "org": "rpo",
    "title": "Biuletyn Informacji Publicznej RPO",
@@ -2642,40 +2665,40 @@
  ],
  "rpo_news": [
   {
-   "date": "13 декабря",
-   "iso": "2026-12-13",
-   "title": "20 lat Konwencji o prawach osób z niepełnosprawnościami: prawa człowieka, niezależne życie i wyzwania na przyszłość",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-20-lat-kpon"
+   "date": "16 декабря",
+   "iso": "2026-12-16",
+   "title": "16 grudnia Biuro Pełnomocnika Terenowego RPO we Wrocławiu będzie zamknięte",
+   "url": "https://bip.brpo.gov.pl/pl/content/bpt-wroclaw-zamkniete-16-12-2026"
   },
   {
-   "date": "11 декабря",
-   "iso": "2026-12-11",
-   "title": "RPO: przepisy powinny chronić prawo sędziów powracających z sądów międzynarodowych",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-ms-sedzia-powrot-sad-miedzynarodowy"
+   "date": "14 декабря",
+   "iso": "2026-12-14",
+   "title": "Spotkanie RPO Sylwii Gregorczyk-Abram z naczelnym rabinem Polski Michaelem Schudrichem",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-naczelny-rabin-polski-spotkanie"
   },
   {
-   "date": "11 декабря",
-   "iso": "2026-12-11",
-   "title": "KRS wycofała wniosek do TK ws. wyroków Trybunału w Strasburgu. RPO wnosił o umorzenie postępowania",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-krs-wniosek-ekpc-etpc-sedziowie-stanowisko-tk-cofniecie"
+   "date": "14 декабря",
+   "iso": "2026-12-14",
+   "title": "RPO interweniuje ws. 800+ dla ukraińskich opiekunów osób z niepełnosprawnościami",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-interwencja-800plus-dla-ukrainskich-opiekunow-osob-z-niepelnosprawnosciami"
   },
   {
-   "date": "11 декабря",
-   "iso": "2026-12-11",
-   "title": "RPO wzięła udział w konferencji \"Łączą nas prawa człowieka. Wspólna odpowiedzialność, wspólne działania\" w KPRM",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-konferencja-kprm-miedzynarodowy-dzien-praw-czlowieka"
+   "date": "14 декабря",
+   "iso": "2026-12-14",
+   "title": "Prawo do leczenia a szczególne potrzeby pacjentów. Posiedzenie Komisji Ekspertów ds. Ochrony Zdrowia Psychicznego",
+   "url": "https://bip.brpo.gov.pl/pl/content/prawo-do-leczenia-szczegolne-potrzeby-pacjentow-posiedzenie-komisji-ekspertow-ds-ochrony"
   },
   {
-   "date": "11 декабря",
-   "iso": "2026-12-11",
-   "title": "Dwa takie same orzeczenia spadkowe. SN uwzględnił skargę nadzwyczajną RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/spadek-sad-podwojne-orzeczenia-skarga-nadzwyczajna-rpo-sn-postanowienie"
+   "date": "14 декабря",
+   "iso": "2026-12-14",
+   "title": "RPO i MEN o prawach uczniów i polityce młodzieżowej",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-pelnomocnik-men-spotkanie"
   },
   {
-   "date": "11 декабря",
-   "iso": "2026-12-11",
-   "title": "Przewlekłość postępowania pobytowego. Interwencja RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-postepowanie-pobytowe-interwencja"
+   "date": "14 декабря",
+   "iso": "2026-12-14",
+   "title": "RPO: Zasiłek pielęgnacyjny wymaga zmian. Wystąpienie do Ministerstwa Rodziny, Pracy i Polityki Społecznej",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-mrpips-potrzeba-zmian-zasilek-pielegnacyjny"
   }
  ]
 }
