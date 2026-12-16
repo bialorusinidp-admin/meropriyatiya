@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:19+01:00",
+ "updated": "2026-12-16T16:22+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 2",
@@ -9,9 +9,9 @@
   "ngo-pl": "ok: 22",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
-  "ngo-fundusze": "ok: 14",
+  "ngo-fundusze": "ошибка, оставлено прошлых: 9",
   "hfpc": "ok: 0",
-  "fundusz-obywatelski": "ok: 0",
+  "fundusz-obywatelski": "ошибка, оставлено прошлых: 0",
   "viora": "ok: 0",
   "fds": "ошибка, оставлено прошлых: 0"
  },
@@ -783,78 +783,6 @@
    "source": "manual"
   },
   {
-   "id": "ngo-praca-2026-12-03-poszukujemy-nauczycieli-lektor",
-   "org": "other",
-   "title": "Poszukujemy nauczycieli, lektorów i korepetytorów",
-   "start": "2026-12-03",
-   "end": "2027-01-02",
-   "time": "",
-   "place": "Варшава",
-   "host": "Mazowiecki Oddział Okręgowy Polskiego Czerwonego Krzyża",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/548750-poszukujemy-nauczycieli-lektorow-i-korepetytorow.html",
-   "note": "Mazowiecki Oddział Okręgowy Polskiego Czerwonego Krzyża poszukuje nauczycieli, lektorów i korepetytorów W związku z uruchomieniem w Warszawie Centrum Integracji PCK poszukujemy osób zainteresowanych prowadzeniem zajęć…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-03-terapeuta-pedagogiczny-k-m",
-   "org": "other",
-   "title": "Terapeuta pedagogiczny (k/m)",
-   "start": "2026-12-03",
-   "end": "2027-01-02",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/550443-terapeuta-pedagogiczny-k-m.html",
-   "note": "Wizją Stowarzyszenia SOS Wioski Dziecięce w Polsce jest aby „każde dziecko należało do rodziny i wzrastało w miłości, szacunku i poczuciu bezpieczeństwa”.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-03-specjalistka-specjalista-ds-ob",
-   "org": "other",
-   "title": "Specjalistka/Specjalista ds. obsługi klienta",
-   "start": "2026-12-03",
-   "end": "2027-01-03",
-   "time": "",
-   "place": "Варшава",
-   "host": "Akademia Leona Koźmińskiego",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554302-specjalistka-specjalista-ds-obslugi-klienta-554302.html",
-   "note": "Akademia Leona Koźmińskiego jest samodzielną, niezależną finansowo uczelnią wyższą o pełnych prawach akademickich, założoną w 1993 roku i zlokalizowaną w sercu Europy. Oferta uczelni obejmuje różnorodne programy studiów…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-03-caritas-polska-portier-pracown",
-   "org": "other",
-   "title": "Caritas Polska: Portier/Pracownik ochrony – Portierka/Pracowniczka ochrony",
-   "start": "2026-12-03",
-   "end": "2027-01-03",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554278-portier-pracownik-ochrony-portierka-pracowniczka-ochrony.html",
-   "note": "Zakres obowiązków: · Kontrola wjazdów i wyjazdów pojazdów oraz ich ewidencja; · Ewidencja i wydawanie kluczy; · Obsługa systemów bezpieczeństwa (CCTV); · Obsługa bramy wjazdowej oraz rampy; · Kontrola i zamykanie bram,…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "irc-2026-12-03-запрошу-мо-на-веб-нар",
    "org": "irc",
    "title": "Запрошуємо на вебінар:",
@@ -978,24 +906,6 @@
    ],
    "url": "https://ogloszenia.ngo.pl/554393-pracownik-socjalny-w-ops-zoliborz-554393.html",
    "note": "Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Żoliborz m.st. Warszawy ul.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-04-specjalista-pracy-z-rodziną",
-   "org": "other",
-   "title": "Specjalista pracy z rodziną",
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Ośrodek Pomocy Społecznej Dzielnicy Włochy",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554392-specjalista-pracy-z-rodzina-554392.html",
-   "note": "Ośrodek Pomocy Społecznej Dzielnicy Włochy poszukuje Specjalisty pracy z rodziną.",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1581,6 +1491,25 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2026-12-14-pkd-2025-aktualizacja-krs-i-do",
+   "org": "ngopl",
+   "title": "PKD 2025 – aktualizacja KRS i dokumentów NGO",
+   "start": "2026-12-14",
+   "end": "2026-12-28",
+   "time": "10:30",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/552069-pkd-2025-aktualizacja-ceidg-krs-i-dokumentow.html",
+   "note": "Bezpłatny webinar dla fundacji i stowarzyszeń prowadzących działalność gospodarczą. Okres przejściowy PKD 2025 kończy się 31 grudnia 2026 r.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "ngo-praca-2026-12-14-osoba-z-uprawnieniami-radcy-pr",
    "org": "other",
    "title": "Osoba z uprawnieniami radcy prawnego",
@@ -1688,24 +1617,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-15-specjalista-ds-finansów-i-rozl",
-   "org": "other",
-   "title": "Specjalista ds. finansów i rozliczeń",
-   "start": "2026-12-15",
-   "end": "2027-01-14",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/359639-specjalista-ds-finansow-i-rozliczen-359639.html",
-   "note": "Caritas Polska to największa i najbardziej rozpoznawalna polska organizacja charytatywna. Od 30 lat pomagamy potrzebującym realizując projekty humanitarne na pięciu kontynentach. Troska o środowisko i nasz wspólny dom…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "ngo-praca-2026-12-15-fachowiec-złota-rączka",
    "org": "other",
    "title": "Fachowiec \"złota rączka\"",
@@ -1778,59 +1689,94 @@
    "kind": "job"
   },
   {
-   "id": "ngo-pl-2026-12-16-mobbing-po-nowelizacji-kodeksu",
-   "org": "ngopl",
-   "title": "Mobbing po nowelizacji Kodeksu pracy",
+   "id": "ngo-praca-2026-12-16-zapytanie-ofertowe-obsługa-org",
+   "org": "other",
+   "title": "Zapytanie ofertowe – obsługa organizacyjna i rozwój instytucjonalny Fundacji Sztuka Teatru",
    "start": "2026-12-16",
-   "end": "",
+   "end": "2026-12-23",
    "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja Sztuka Teatru",
    "tags": [
-    "НКО",
-    "онлайн"
+    "вакансия"
    ],
-   "url": "https://wydarzenia.ngo.pl/554245-mobbing-po-nowelizacji-kodeksu-pracy.html",
-   "note": "Nowe przepisy antymobbingowe obowiązujące od 5 listopada 2026 r. zmieniają definicję mobbingu, zakres obowiązków pracodawców oraz zasady ich odpowiedzialności.",
+   "url": "https://ogloszenia.ngo.pl/555329-zapytanie-ofertowe-obsluga-organizacyjna-i-rozwoj-instytucjonalny-fundacji-sztuka-teatru.html",
+   "note": "Fundacja Sztuka Teatru, prowadząca Teatr Tej Ziemi w Nowym Sączu, zaprasza do składania ofert na świadczenie usług wspierających rozwój instytucjonalny i obsługę organizacyjną Fundacji w 2027 roku.",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-pl-2026-12-16-bezpłatne-webinarium-dotyczące",
-   "org": "ngopl",
-   "title": "Bezpłatne webinarium dotyczące konkursu regrantingowego „Wartości Unii” w ramach Programu CERV!",
+   "id": "ngo-praca-2026-12-16-główny-ekspert-główna-ekspertk",
+   "org": "other",
+   "title": "Główny ekspert/ Główna ekspertka ds. badań i analiz",
    "start": "2026-12-16",
-   "end": "",
+   "end": "2027-01-16",
    "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "place": "Вся Польша / удалённо",
+   "host": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy",
    "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
+    "вакансия"
    ],
-   "url": "https://wydarzenia.ngo.pl/555108-bezplatne-webinarium-dotyczace-konkursu-regrantingowego-wartosci-unii-w-ramach-programu-cerv.html",
-   "note": "Serdecznie zapraszamy do udziału w bezpłatnym webinarium informacyjnym poświęconym konkursowi regrantingowemu „Wartości Unii” (CERV-2026-CITIZENS-VALUES) w ramach Programu „Obywatele, Równość, Prawa i Wartości” (CERV).",
+   "url": "https://ogloszenia.ngo.pl/555317-glowny-ekspert-glowna-ekspertka-ds-badan-i-analiz-555317.html",
+   "note": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy (IBE PIB) jest placówką badawczą prowadzącą interdyscyplinarne badania naukowe oraz projekty wdrożeniowe dotyczące funkcjonowania i efektywności systemu edukacji…",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
-   "id": "ngo-pl-2026-12-16-questy-pomysł-na-angażującą-na",
-   "org": "ngopl",
-   "title": "Questy - Pomysł na angażującą naukę w terenie! Webinar dla nauczycieli i edukatorów!",
+   "id": "ngo-praca-2026-12-16-edukator-edukatorka-kompetencj",
+   "org": "other",
+   "title": "Edukator/Edukatorka kompetencji cyfrowych - woj. mazowieckie - powiat pruszkowski i nowodworski",
    "start": "2026-12-16",
-   "end": "",
+   "end": "2027-01-16",
    "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja Age Hub",
    "tags": [
-    "НКО",
-    "онлайн"
+    "вакансия"
    ],
-   "url": "https://wydarzenia.ngo.pl/554445-questy-pomysl-na-angazujaca-nauke-w-terenie-webinar-dla-nauczycieli-i-edukatorow.html",
-   "note": "Questy to świetne narzędzie edukacyjne, które można wykorzystać na wiele sposobów. Pomagają przełamywać rutynę, wzmacniają zaangażowanie uczniów, rozwijają kreatywność, uczą współdziałania i pokazują, że nauka nie musi…",
+   "url": "https://ogloszenia.ngo.pl/555295-edukator-edukatorka-kompetencji-cyfrowych-woj-mazowieckie-powiat-pruszkowski-i-nowodworski.html",
+   "note": "Fundacja Age Hub poszukuje osoby na stanowisko Edukatora/Edukatorki Klubu Rozwoju Cyfrowego, która będzie wspierać osoby dorosłe (18+) w rozwijaniu kompetencji cyfrowych, zdobywaniu nowych umiejętności i przełamywaniu…",
    "ok": true,
-   "source": "ngo-pl"
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-16-psycholog-psycholożka-lub-psyc",
+   "org": "other",
+   "title": "Psycholog/psycholożka lub psychoterapeuta/tka – koordynacja programów dla dzieci, młodzieży i rodzin",
+   "start": "2026-12-16",
+   "end": "2027-01-16",
+   "time": "",
+   "place": "Варшава",
+   "host": "Fundacja Pomocy Psychologicznej i Edukacji Społecznej Razem rozwija programy p",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555292-psycholog-psycholozka-lub-psychoterapeuta-tka-koordynacja-programow-dla-dzieci-mlodziezy-i-rodzin.html",
+   "note": "Pomagaj młodym ludziom. Współtwórz ofertę wsparcia dla całych rodzin.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-16-caritas-polska-specjalista-spe",
+   "org": "other",
+   "title": "Caritas Polska - Specjalista /Specjalistka ds. programów społecznych",
+   "start": "2026-12-16",
+   "end": "2027-01-16",
+   "time": "",
+   "place": "Варшава",
+   "host": "Domów pomocy społecznej",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555283-caritas-polska-specjalista-specjalistka-ds-programow-spolecznych.html",
+   "note": "Zakres obowiązków * planowanie i realizacja działań rozwojowych dla placówek opieki długoterminowej i hospicyjnej w sieci Caritas Diecezjalnych oraz zakonnych w Polsce (wsparcie Hospicjów, Domów pomocy społecznej,…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
    "id": "ngo-fundusze-2026-12-16-fundusz-młodzieżowy-nabór-w-ra",
@@ -2166,6 +2112,25 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2026-12-18-bezpłatny-webinar-jak-sztuczne",
+   "org": "ngopl",
+   "title": "Bezpłatny webinar \"Jak sztuczne światło wpływa na przyrodę i jak badać ten problem z dziećmi?\"",
+   "start": "2026-12-18",
+   "end": "",
+   "time": "",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/553280-bezplatny-webinar-jak-sztuczne-swiatlo-wplywa-na-przyrode-i-jak-badac-ten-problem-z-dziecmi-553280.html",
+   "note": "Fundacja PVE Dobra Energia zaprasza na ostatni w tym roku bezpłatny webinar z przyrodnikiem i popularyzatorem nauki Adamem Zbyrytem skierowany do bibliotekarzy, nauczycieli i edukatorów przyrodniczych.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "cpk-2026-12-22-cotygodniowa-joga-8211-twoja-c",
    "org": "cpk",
    "title": "Cotygodniowa Joga – Twoja chwila wytchnienia// Warszawa",
@@ -2395,6 +2360,24 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2027-02-15-fundraiser-jako-lider-jezuicka",
+   "org": "ngopl",
+   "title": "Fundraiser jako lider. Jezuicka Szkoła Fundraisingu - II stopień",
+   "start": "2027-02-15",
+   "end": "",
+   "time": "15:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн"
+   ],
+   "url": "https://wydarzenia.ngo.pl/554777-fundraiser-jako-lider-jezuicka-szkola-fundraisingu-ii-stopien.html",
+   "note": "Uczestników I stopnia Jezuickiej Szkoły Fundraisingu oraz osoby, które gdzie indziej ukończyły szkolenie z podstaw fundraisingu pozagrantowego, zapraszamy na II stopień Jezuickiej Szkoły Fundraisingu.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "ngo-pl-2027-03-10-social-finance-vibe-przyszłość",
    "org": "ngopl",
    "title": "Social Finance Vibe. Przyszłość mikrofinansowania w Europie, fundusze UE i sztuczna inteligencja",
@@ -2434,6 +2417,18 @@
   {
    "date": "16 декабря",
    "iso": "2026-12-16",
+   "title": "RPO pozytywnie o zmianach dotyczących rad seniorów. Potrzebne dodatkowe rozwiązania",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-uwagi-do-projektu-dot-rad-seniorow"
+  },
+  {
+   "date": "16 декабря",
+   "iso": "2026-12-16",
+   "title": "RPO o projekcie ustawy o wspieranym podejmowaniu decyzji – uwagi do Sejmu",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-uwagi-projekt-ustawy-o-wspieranym-podejmowaniu-decyzji"
+  },
+  {
+   "date": "16 декабря",
+   "iso": "2026-12-16",
    "title": "16 grudnia Biuro Pełnomocnika Terenowego RPO we Wrocławiu będzie zamknięte",
    "url": "https://bip.brpo.gov.pl/pl/content/bpt-wroclaw-zamkniete-16-12-2026"
   },
@@ -2454,18 +2449,6 @@
    "iso": "2026-12-15",
    "title": "RPO na V Zlocie Obrończyń i Obrońców Praw Człowieka w Warszawie",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-v-zlot-obronczyn-i-obroncow-praw-czlowieka"
-  },
-  {
-   "date": "15 декабря",
-   "iso": "2026-12-15",
-   "title": "Gdański Pełnomocnik Terenowy RPO przekazał Nagrodę Specjalną RPO. Gala Nagród Bursztynowego Mieczyka",
-   "url": "https://bip.brpo.gov.pl/pl/content/gdanski-pelnomocnik-terenowy-rpo-przekazal-nagrode-specjalna-rpo"
-  },
-  {
-   "date": "15 декабря",
-   "iso": "2026-12-15",
-   "title": "Sprawa pacjentki z Miechowa. Wyjaśnienia Prokuratury dla RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/sprawa-pacjentki-z-miechowa-wyjasnienia-prokuratury"
   }
  ]
 }
