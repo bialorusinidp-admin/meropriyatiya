@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T16:22+01:00",
+ "updated": "2026-12-17T11:56+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 2",
-  "rpo-patronaty": "ok: 11",
+  "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
-  "batory": "ok: 10",
-  "ngo-pl": "ok: 22",
+  "batory": "ok: 11",
+  "ngo-pl": "ok: 21",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
   "ngo-fundusze": "ошибка, оставлено прошлых: 9",
@@ -857,60 +857,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-04-osoba-ds-projektów-i-analiz",
-   "org": "other",
-   "title": "Osoba ds. Projektów i Analiz",
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554426-osoba-ds-projektow-i-analiz.html",
-   "note": "📌 Wynagrodzenie całkowite brutto: 6.600 – 7.500 / mies.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-04-osoba-ds-finansowych",
-   "org": "other",
-   "title": "Osoba ds. Finansowych",
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554418-osoba-ds-finansowych.html",
-   "note": "📌 Wynagrodzenie całkowite brutto: 7.000 – 7.500 / mies.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-04-pracownik-socjalny-w-ops-żolib",
-   "org": "other",
-   "title": "Pracownik socjalny w OPS Żoliborz",
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554393-pracownik-socjalny-w-ops-zoliborz-554393.html",
-   "note": "Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Żoliborz m.st. Warszawy ul.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "ngo-praca-2026-12-05-konsultant-ds-współpracy-ze-śr",
    "org": "other",
    "title": "Konsultant ds. współpracy ze środowiskiem lokalnym (K/M) - OPS Włochy, Warszawa",
@@ -1439,23 +1385,6 @@
    "kind": "job"
   },
   {
-   "id": "rpo-patronaty-2026-12-14-biuletyn-informacji-publicznej",
-   "org": "rpo",
-   "title": "Biuletyn Informacji Publicznej RPO",
-   "start": "2026-12-14",
-   "end": "",
-   "time": "",
-   "place": "Место уточните по ссылке",
-   "host": "Патронат RPO",
-   "tags": [
-    "права человека"
-   ],
-   "url": "https://bip.brpo.gov.pl/pl/content/patronaty-rpo-2026-konferencja-wyniki-badania-nikt-nie-pyta-jak-dajemy-rade",
-   "note": "",
-   "ok": true,
-   "source": "rpo-patronaty"
-  },
-  {
    "id": "batory-2026-12-14-jakiej-unii-potrzebuje-polska-",
    "org": "batory",
    "title": "Jakiej Unii potrzebuje Polska? - Fundacja im. Stefana Batorego",
@@ -1979,43 +1908,6 @@
    "source": "ngo-pl"
   },
   {
-   "id": "ngo-pl-2026-12-17-faktura-paragon-czy-ewidencja-",
-   "org": "ngopl",
-   "title": "Faktura, paragon czy ewidencja? Jak udokumentować sprzedaż w fundacji i stowarzyszeniu",
-   "start": "2026-12-17",
-   "end": "",
-   "time": "",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн"
-   ],
-   "url": "https://wydarzenia.ngo.pl/554551-faktura-paragon-czy-ewidencja-jak-udokumentowac-sprzedaz-w-fundacji-i-stowarzyszeniu.html",
-   "note": "Rodzic płaci przelewem, inna organizacja prosi o fakturę, gmina przysyła własny wzór umowy. Każda z tych wpłat wymaga innego dokumentu.",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
-   "id": "ngo-pl-2026-12-17-szkolenie-od-pomysłu-do-działa",
-   "org": "ngopl",
-   "title": "Szkolenie „Od pomysłu do działania – jak przygotować i zrealizować projekt w Programie CERV?”",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "time": "10:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/553879-szkolenie-od-pomyslu-do-dzialania-jak-przygotowac-i-zrealizowac-projekt-w-programie-cerv.html",
-   "note": "Już w grudniu organizujemy dla Was dwudniowe, bezpłatne szkolenie „Od pomysłu do działania – jak przygotować i zrealizować projekt w Programie CERV?”.",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
    "id": "ngo-pl-2026-12-17-bezpłatne-warsztaty-online-dla",
    "org": "ngopl",
    "title": "Bezpłatne warsztaty online dla osób z sektora NGO",
@@ -2052,6 +1944,60 @@
    "note": "Zapraszamy bezpłatną serię dwóch warsztatów, podczas których przyjrzymy się różnym sposobom rozumienia i tworzenia filmu etnograficznego.",
    "ok": true,
    "source": "ngo-pl"
+  },
+  {
+   "id": "ngo-praca-2026-12-17-country-ta-panama-city-panama-",
+   "org": "other",
+   "title": "Country TA - Panama City, Panama (Regional Office)",
+   "start": "2026-12-17",
+   "end": "2027-01-07",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555375-country-ta-panama-city-panama-regional-office.html",
+   "note": "Job Description: In order to facilitate and to maximise the impact of the humanitarian operations financed by the European Union in the Caribbean, the expert will be appointed as Technical Assistant, by the European…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-17-technical-assistant-beirut-leb",
+   "org": "other",
+   "title": "Technical Assistant - Beirut, LEBANON (Country Office)",
+   "start": "2026-12-17",
+   "end": "2027-01-07",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555371-technical-assistant.html",
+   "note": "Job Description: In order to facilitate and to maximise the impact of the humanitarian operations financed by the European Union in Lebanon, MENA Region, the expert will be appointed as Technical Assistant, by the…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-17-trener-ka-akrobatyki",
+   "org": "other",
+   "title": "trener/ka akrobatyki",
+   "start": "2026-12-17",
+   "end": "2026-12-31",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555362-trener-ka-akrobatyki.html",
+   "note": "do wymagającej grupy dzieci starszych w wieku szkolnym (klasy 4-8) szukam doświadczonej/doświadczonego trenerki/trenera akrobatyki. Ważne: wymagane doświadczenie i dobre podejście do młodzieży. zajęcia prowadzone są w…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
    "id": "irc-2026-12-17-як-банк-насправд-дивиться-на-в",
@@ -2217,6 +2163,23 @@
    "source": "rpo-patronaty"
   },
   {
+   "id": "batory-2027-01-08-książki-znaczące-bilans-idei-2",
+   "org": "batory",
+   "title": "Książki znaczące. Bilans idei 2026 - Fundacja im. Stefana Batorego",
+   "start": "2027-01-08",
+   "end": "",
+   "time": "16:00",
+   "place": "Место уточните по ссылке",
+   "host": "Fundacja Batorego",
+   "tags": [
+    "права человека"
+   ],
+   "url": "https://www.batory.org.pl/wydarzenia/ksiazki-znaczace-bilans-idei-2026/",
+   "note": "Wspieramy demokrację w Polsce",
+   "ok": true,
+   "source": "batory"
+  },
+  {
    "id": "ngo-pl-2027-01-14-pisanie-projektów-miękkich-onl",
    "org": "ngopl",
    "title": "Pisanie projektów miękkich online",
@@ -2271,6 +2234,24 @@
    "kind": "course"
   },
   {
+   "id": "ngo-pl-2027-01-16-poczucie-krzywdy-jak-odzyskać-",
+   "org": "ngopl",
+   "title": "Poczucie krzywdy – jak odzyskać wewnętrzną wolność? - warsztat",
+   "start": "2027-01-16",
+   "end": "",
+   "time": "14:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555338-poczucie-krzywdy-jak-odzyskac-wewnetrzna-wolnosc-warsztat.html",
+   "note": "Warsztat psychologiczno - rozwojowy podczas którego przyjrzymy się mechanizmom powstawania poczucia krzywdy, emocjom, które mu towarzyszą, oraz sposobom radzenia sobie z jego konsekwencjami.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
    "id": "ngo-pl-2027-01-21-zrównoważony-rozwój-eko-wioski",
    "org": "ngopl",
    "title": "Zrównoważony rozwój, eko-wioski i Erasmus+ - co mają ze sobą wspólnego?",
@@ -2288,6 +2269,23 @@
    "note": "Bezpłatne spotkanie online podsumowujące projekt SAGE, poświęcone edukacji na rzecz zrównoważonego rozwoju, ramom GreenComp, praktykom ekowiosek i społeczności intencjonalnych oraz możliwościom programu Erasmus+ dla…",
    "ok": true,
    "source": "ngo-pl"
+  },
+  {
+   "id": "rpo-patronaty-2027-01-28-biuletyn-informacji-publicznej",
+   "org": "rpo",
+   "title": "Biuletyn Informacji Publicznej RPO",
+   "start": "2027-01-28",
+   "end": "",
+   "time": "",
+   "place": "Место уточните по ссылке",
+   "host": "Патронат RPO",
+   "tags": [
+    "права человека"
+   ],
+   "url": "https://bip.brpo.gov.pl/pl/content/patronaty-rpo-2026-konferencja-dylematy-wokol-standardow-ochrony-praw-czlowieka",
+   "note": "",
+   "ok": true,
+   "source": "rpo-patronaty"
   },
   {
    "id": "rpo-patronaty-2027-01-29-biuletyn-informacji-publicznej",
@@ -2378,6 +2376,23 @@
    "source": "ngo-pl"
   },
   {
+   "id": "rpo-patronaty-2027-03-05-biuletyn-informacji-publicznej",
+   "org": "rpo",
+   "title": "Biuletyn Informacji Publicznej RPO",
+   "start": "2027-03-05",
+   "end": "2027-03-06",
+   "time": "",
+   "place": "Место уточните по ссылке",
+   "host": "Патронат RPO",
+   "tags": [
+    "права человека"
+   ],
+   "url": "https://bip.brpo.gov.pl/pl/content/patronaty-rpo-2026-kongres-polskich-studentow",
+   "note": "",
+   "ok": true,
+   "source": "rpo-patronaty"
+  },
+  {
    "id": "ngo-pl-2027-03-10-social-finance-vibe-przyszłość",
    "org": "ngopl",
    "title": "Social Finance Vibe. Przyszłość mikrofinansowania w Europie, fundusze UE i sztuczna inteligencja",
@@ -2415,6 +2430,18 @@
  ],
  "rpo_news": [
   {
+   "date": "17 декабря",
+   "iso": "2026-12-17",
+   "title": "Przedstawicielka BRPO na Forum Rozwiązań Pomocowych dla Osób Pokrzywdzonych Przestępstwem",
+   "url": "https://bip.brpo.gov.pl/pl/content/brpo-udzial-forum-pomoc-pokrzywdzeni-przestepstwem"
+  },
+  {
+   "date": "17 декабря",
+   "iso": "2026-12-17",
+   "title": "Seksualne deepfake’i a ochrona przed przemocą. RPO zgłasza uwagi do projektu",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-uwagi-do-projektu-nowelizacji-kodeksu-karnego-przeciw-przemocy-cyfrowej"
+  },
+  {
    "date": "16 декабря",
    "iso": "2026-12-16",
    "title": "RPO pozytywnie o zmianach dotyczących rad seniorów. Potrzebne dodatkowe rozwiązania",
@@ -2437,18 +2464,6 @@
    "iso": "2026-12-15",
    "title": "Osoby głuche mają trudniej na rynku pracy. RPO pyta o możliwe zmiany",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-mrpips-rynek-pracy-soby-gluche"
-  },
-  {
-   "date": "15 декабря",
-   "iso": "2026-12-15",
-   "title": "Opinia RPO ws. projektu dotyczącego trybów konsensualnych w procesie karnym",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-prawo-karne-tryby-konsensualne-opinia-ms"
-  },
-  {
-   "date": "15 декабря",
-   "iso": "2026-12-15",
-   "title": "RPO na V Zlocie Obrończyń i Obrońców Praw Człowieka w Warszawie",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-v-zlot-obronczyn-i-obroncow-praw-czlowieka"
   }
  ]
 }
