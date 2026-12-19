@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T11:30+01:00",
+ "updated": "2026-12-19T10:59+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 2",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
   "batory": "ok: 11",
-  "ngo-pl": "ok: 17",
+  "ngo-pl": "ok: 16",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
   "ngo-fundusze": "ok: 14",
@@ -434,24 +434,6 @@
    "source": "manual"
   },
   {
-   "id": "ngo-praca-2026-11-18-główna-księgowa-główny-księgow",
-   "org": "other",
-   "title": "Główna księgowa / Główny księgowy (K/M)",
-   "start": "2026-11-18",
-   "end": "2026-12-19",
-   "time": "",
-   "place": "Варшава",
-   "host": "Fundacja Ośrodka KARTA | Warszawa Za każdą ocaloną historią stoją ludzie",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/552663-glowna-ksiegowa-glowny-ksiegowy-k-m.html",
-   "note": "Fundacja Ośrodka KARTA | Warszawa Za każdą ocaloną historią stoją ludzie. Za skuteczną realizacją misji — także odpowiedzialne finanse. Fundacja Ośrodka KARTA jest niezależną organizacją pozarządową, która chroni i…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "fdds-light",
    "org": "fdds",
    "title": "Подсветка зданий красным — финал кампании «Dzieciństwo bez Przemocy»",
@@ -857,24 +839,6 @@
    "source": "manual"
   },
   {
-   "id": "ngo-praca-2026-12-04-rekrutujemy-na-stanowisko-ds-o",
-   "org": "other",
-   "title": "Rekrutujemy na stanowisko ds. organizacji pożytku publicznego w NIW-CRSO - dołącz do naszego zespołu",
-   "start": "2026-12-04",
-   "end": "2026-12-18",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554385-rekrutujemy-na-stanowisko-ds-organizacji-pozytku-publicznego-w-niw-crso-dolacz-do-naszego-zespolu-554385.html",
-   "note": "Dyrektor Narodowego Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego ogłasza nabór na stanowisko: główna specjalistka/główny specjalista/starsza specjalistka/starszy…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "batory-2026-12-08-widzieć-rozumieć-reagować-prak",
    "org": "batory",
    "title": "Widzieć, rozumieć, reagować. Praktyczny warsztat o przeciwdziałaniu dyskryminacji - Fundacja im. Stefana Batorego",
@@ -1021,78 +985,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-10-kierownik-działu-pomocy-środow",
-   "org": "other",
-   "title": "Kierownik Działu Pomocy Środowiskowej w OPS Żoliborz",
-   "start": "2026-12-10",
-   "end": "2026-12-24",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554820-kierownik-dzialu-pomocy-srodowiskowej-w-ops-zoliborz-554820.html",
-   "note": "Ogłoszenie o naborze na kierownicze stanowisko urzędnicze 26/2026 Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Żoliborz m.st.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-10-pedagog-szkolny-hybrydowo-k-m",
-   "org": "other",
-   "title": "Pedagog szkolny (hybrydowo) K/M",
-   "start": "2026-12-10",
-   "end": "2027-01-10",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554787-pedagog-szkolny-hybrydowo-k-m.html",
-   "note": "Praca w formie hybrydowej (lokalizacja: ul.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-10-trener-trenerka-pracy-w-centru",
-   "org": "other",
-   "title": "Trener / Trenerka pracy w Centrum DZWONI w Warszawie",
-   "start": "2026-12-10",
-   "end": "2026-12-31",
-   "time": "",
-   "place": "Варшава",
-   "host": "Centrum DZWONI w Warszawie Warszawa 10 grudnia 2026 10",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554778-trener-trenerka-pracy-w-centrum-dzwoni-w-warszawie-554778.html",
-   "note": "Chcesz mieć realny wpływ na to, aby osoby z niepełnosprawnością mogły podejmować i utrzymywać zatrudnienie? Lubisz pracę z ludźmi, jesteś otwarta/otwarty na nowe wyzwania i cenisz indywidualne podejście? Dołącz do…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-10-pracownik-socjalny-st-pracowni",
-   "org": "other",
-   "title": "pracownik socjalny / st. pracownik socjalny / specjalista pracy socjalnej",
-   "start": "2026-12-10",
-   "end": "2026-12-31",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Ośrodek Pomocy Społecznej Dzielnicy Ursynów m",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554769-pracownik-socjalny-st-pracownik-socjalny-specjalista-pracy-socjalnej-554769.html",
-   "note": "Ośrodek Pomocy Społecznej Dzielnicy Ursynów m.st. Warszawy ogłasza nabór kandydatów na stanowisko pomocnicze i obsługi na jednym z n/w stanowisk w ramach pełnego etatu w Dziale Pomocy Środowiskowej: pracownik socjalny /…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "irc-2026-12-10-вам-дуже-сподобався-цей-формат",
    "org": "irc",
    "title": "Вам дуже сподобався цей формат- тому повторюємо!",
@@ -1125,24 +1017,6 @@
    ],
    "url": "https://ogloszenia.ngo.pl/554939-mlodsza-specjalistka-mlodszy-specjalista-ds-realizacji-projektow.html",
    "note": "Stowarzyszenie Cyfrowy Dialog | Warszawa | pełny etat | umowa o pracę | od 1 lutego 2027 r.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-11-radca-prawny",
-   "org": "other",
-   "title": "Radca prawny",
-   "start": "2026-12-11",
-   "end": "2026-12-25",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554862-radca-prawny-554862.html",
-   "note": "DYREKTOR OŚRODKA POMOCY SPOŁECZNEJ DZIELNICY PRAGA-POŁUDNIE m. st. WARSZAWY ul. Wiatraczna 11, 04-366 Warszawa ogłasza nabór kandydatek i kandydatów na wolne stanowisko urzędnicze RADCY PRAWNEGO 0,5 etatu Do głównych…",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1564,25 +1438,6 @@
    "source": "ngo-pl"
   },
   {
-   "id": "ngo-pl-2026-12-17-bezpłatne-warsztaty-online-dla",
-   "org": "ngopl",
-   "title": "Bezpłatne warsztaty online dla osób z sektora NGO",
-   "start": "2026-12-17",
-   "end": "2026-12-18",
-   "time": "17:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/554849-bezplatne-warsztaty-online-dla-osob-z-sektora-ngo-554849.html",
-   "note": "Stowarzyszenie Wspierania w Rozwoju - Poza Horyzont i Breath & Way Academy zapraszają na bezpłatne warsztaty online „Oddech dla Lidera. Jak zatrzymać wyczerpanie i odnaleźć siebie?” To zaproszenie do zatrzymania się,…",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
    "id": "ngo-praca-2026-12-17-konsultant-konsultantka-centru",
    "org": "other",
    "title": "Konsultant / Konsultantka Centrum Wsparcia",
@@ -1784,10 +1639,100 @@
    "source": "irc"
   },
   {
-   "id": "ngo-fundusze-2026-12-18-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-praca-2026-12-18-starszy-a-specjalista-ka-ds-ko",
+   "org": "other",
+   "title": "Starszy/a specjalista/ka ds. komunikacji | Warszawa i okolice",
+   "start": "2026-12-18",
+   "end": "2027-01-08",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555510-starszy-a-specjalista-ka-ds-komunikacji-warszawa-i-okolice.html",
+   "note": "Opis stanowiska W Fundacji Teach for Poland marzymy o Polsce, w której o sukcesie dziecka decyduje ono samo, a nie miejsce urodzenia. Wierzymy, że taką Polskę budują ludzie, a nie same reformy.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-18-praca-dla-samodzielnej-księgow",
+   "org": "other",
+   "title": "Praca dla samodzielnej księgowej/samodzielnego księgowego w Stowarzyszeniu",
+   "start": "2026-12-18",
+   "end": "2026-12-25",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Stowarzyszenie Wschodnioeuropejskie Centrum Demokratyczne nawiąże współpracę z samod",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555561-praca-dla-samodzielnej-ksiegowej-samodzielnego-ksiegowego-w-stowarzyszeniu.html",
+   "note": "Stowarzyszenie Wschodnioeuropejskie Centrum Demokratyczne nawiąże współpracę z samodzielną księgową / samodzielnym księgowym Wschodnioeuropejskie Centrum Demokratyczne, niezależna organizacja pozarządowa, od 2001 roku…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-18-pracownik-pracowniczka-ds-kadr",
+   "org": "other",
+   "title": "PRACOWNIK / PRACOWNICZKA DS. KADR I PŁAC w Stowarzyszeniu",
+   "start": "2026-12-18",
+   "end": "2026-12-25",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555542-pracownik-pracowniczka-ds-kadr-i-plac-w-stowarzyszeniu.html",
+   "note": "STOWARZYSZENIE POMOCY I INTERWENCJI SPOŁECZNEJ jest organizacją pozarządową działającą od 1991 roku na terenie Warszawy na rzecz osób w różnorodnych kryzysach życiowych. Codziennie rozwijamy nasze działania w oparciu o…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-18-sekretarka-k-m",
+   "org": "other",
+   "title": "Sekretarka (k/m)",
+   "start": "2026-12-18",
+   "end": "2027-01-08",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555532-sekretarka-k-m.html",
+   "note": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie ogłasza nabór na wolne stanowisko: Sekretarka (k/m) – 1,0 etat do Specjalistycznej Poradni Psychologicznej Praga – Południe, ul Dwernickiego 22, Warszawa Do…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-19-ekspert-ekspertka-ds-cyberbezp",
+   "org": "other",
+   "title": "Ekspert / ekspertka ds. cyberbezpieczeństwa — szkolenia i ćwiczenia, współpraca projektowa",
+   "start": "2026-12-19",
+   "end": "2027-01-19",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja Impact Heroes z Sopotu",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555571-ekspert-ekspertka-ds-cyberbezpieczenstwa-szkolenia-i-cwiczenia-wspolpraca-projektowa.html",
+   "note": "Fundacja Impact Heroes z Sopotu zaprasza do współpracy eksperta lub ekspertkę ds. cyberbezpieczeństwa z praktyką w ochronie organizacji i doświadczeniem w szkoleniu dorosłych. Pracujemy z samorządami, urzędami,…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-19-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-18",
+   "start": "2026-12-19",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1802,55 +1747,109 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-18-otwarty-konkurs-ofert-na-reali",
+   "id": "ngo-fundusze-2026-12-19-otwarty-konkurs-ofert-na-reali",
    "org": "other",
-   "title": "OTWARTY KONKURS OFERT NA REALIZACJĘ ZADAŃ POWIATU POZNAŃSKIEGO (WSPARCIE) W ROKU 2027 W ZAKRESIE: POMOC...",
-   "start": "2026-12-18",
-   "end": "",
+   "title": "Otwarty konkurs ofert na realizację zadań publicznych z zakresu działalności na rzecz organizacji pozarządowych",
+   "start": "2026-12-19",
+   "end": "2026-12-20",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/553571-otwarty-konkurs-ofert-na-realizacje-zadan-powiatu-poznanskiego-wsparcie-w-roku-2027-w-zakresie-pomoc-spoleczna.html",
-   "note": "бюджет 376 tys. PLN",
+   "url": "https://fundusze.ngo.pl/553617-otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-z-zakresu-dzialalnosci-na-rzecz-organizacji-pozarzadowych-553617.html",
+   "note": "бюджет 9 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-18-prowadzenie-w-latach-2027-2029",
+   "id": "ngo-fundusze-2026-12-19-świadczenie-usług-rehabilitacy",
    "org": "other",
-   "title": "Prowadzenie w latach 2027-2029 placówki wsparcia dziennego w formie specjalistycznej realizującej zajęcia socjoterapeutyczne dla dzieci...",
-   "start": "2026-12-18",
-   "end": "2027-01-18",
+   "title": "Świadczenie usług rehabilitacyjnych na rzecz chorych, starszych i niepełnosprawnych mieszkańców Gminy Kuźnia Raciborska",
+   "start": "2026-12-19",
+   "end": "2027-01-12",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/551829-kopia-prowadzenie-w-latach-2025-2026-placowki-wsparcia-dziennego-w-formie-specjalistycznej-realizujacej-zajecia-socjoterapeutyczne-dla-dzieci-z-rodzin-z-problemem-alkoholowym.html",
-   "note": "бюджет 450 tys. PLN",
+   "url": "https://fundusze.ngo.pl/555522-swiadczenie-uslug-rehabilitacyjnych-na-rzecz-chorych-starszych-i-niepelnosprawnych-mieszkancow-gminy-kuznia-raciborska-555522.html",
+   "note": "бюджет 100 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-18-wspieranie-organizacji-wydarze",
+   "id": "ngo-fundusze-2026-12-19-rozwój-sportu-amatorskiego-na-",
    "org": "other",
-   "title": "Wspieranie organizacji wydarzeń sportowych o zasięgu co najmniej woj. w tym m.in. imprez mistrzowskich oraz...",
-   "start": "2026-12-18",
-   "end": "2027-01-08",
+   "title": "Rozwój sportu amatorskiego na terenie Gminy Kuźnia Raciborska",
+   "start": "2026-12-19",
+   "end": "2027-01-12",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/553887-wspieranie-organizacji-wydarzen-sportowych-o-zasiegu-co-najmniej-woj-w-tym-m-in-imprez-mistrzowskich-oraz-miedzynarodowych-realizacja-seminariow-konferencji-i-warsztatow-w-ramach-wspolpracy-w-zakresie.html",
-   "note": "бюджет 600 tys. PLN",
+   "url": "https://fundusze.ngo.pl/555549-rozwoj-sportu-amatorskiego-na-terenie-gminy-kuznia-raciborska.html",
+   "note": "бюджет 103 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-19-profilaktyka-i-rozwiązywanie-p",
+   "org": "other",
+   "title": "Profilaktyka i rozwiązywanie problemów alkoholowych mieszkańców Gminy Kuźnia Raciborska poprzez upowszechnianie wśród dzieci i młodzieży...",
+   "start": "2026-12-19",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555553-profilaktyka-i-rozwiazywanie-problemow-alkoholowych-mieszkancow-gminy-kuznia-raciborska-poprzez-upowszechnianie-wsrod-dzieci-i-mlodziezy-kultury-fizycznej-oraz-systematyczny-udzial-w-rywalizacji-sport-555553.html",
+   "note": "бюджет 130 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-19-prowadzenie-placówki-wsparcia-",
+   "org": "other",
+   "title": "Prowadzenie Placówki wsparcia dziennego w formie połączonej: opiekuńczej, w tym kół zainteresowań, świetlic, klubów i...",
+   "start": "2026-12-19",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555539-prowadzenie-placowki-wsparcia-dziennego-w-formie-polaczonej-opiekunczej-w-tym-kol-zainteresowan-swietlic-klubow-i-ognisk-wychowawczych-oraz-pracy-podworkowej-realizowanej-przez-wychowawce-555539.html",
+   "note": "бюджет 65 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-19-2027-zadanie-nr-3-ochrona-i-pr",
+   "org": "other",
+   "title": "2027 - Zadanie nr 3 - Ochrona i promocja zdrowia - Działalność na rzecz osób...",
+   "start": "2026-12-19",
+   "end": "2027-01-11",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555456-2027-zadanie-nr-3-ochrona-i-promocja-zdrowia-dzialalnosc-na-rzecz-osob-niepelnosprawnych-dzialalnosc-na-rzecz-osob-w-wieku-emerytalnym.html",
+   "note": "бюджет 150 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -2211,6 +2210,30 @@
   {
    "date": "18 декабря",
    "iso": "2026-12-18",
+   "title": "WSA nakazał transkrypcję zagranicznego aktu urodzenia dziecka pary jednopłciowej. Sprawa ze skargi RPO",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-transkrypcja-akt-urodzenia-dzieci-pary-jednoplciowe-tsue-nsa-wyrok-wsa"
+  },
+  {
+   "date": "18 декабря",
+   "iso": "2026-12-18",
+   "title": "Transkrypcja zagranicznych aktów małżeństw jednopłciowych. Spotkanie w Biurze RPO",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-suscrp-spotkanie-transkrypcja-zagranicznych-aktow-malzenstw-jednoplciowych"
+  },
+  {
+   "date": "18 декабря",
+   "iso": "2026-12-18",
+   "title": "Betlejemskie Światło Pokoju w Biurze RPO",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-betlejemskie-swiatlo-pokoju-2026"
+  },
+  {
+   "date": "18 декабря",
+   "iso": "2026-12-18",
+   "title": "RPO Sylwia Gregorczyk-Abram na ślubowaniu aplikantek i aplikantów adwokackich",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-slubowanie-aplikanci-adwokaccy-grudzien-2026"
+  },
+  {
+   "date": "18 декабря",
+   "iso": "2026-12-18",
    "title": "RPO: potrzebne skuteczniejsze przepisy chroniące przed przemocą seksualną i domową",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-ms-zmiany-przepisow-ochrona-przed-przemoca-seksualna"
   },
@@ -2219,30 +2242,6 @@
    "iso": "2026-12-17",
    "title": "Sprawa dostępu do informacji publicznej dot. przekształceń własnościowych w okresie transformacji ustrojowej. Korzystny wyrok NSA",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-informacja-publiczna-wsa-bezczynnosc-wyrok-nsa"
-  },
-  {
-   "date": "17 декабря",
-   "iso": "2026-12-17",
-   "title": "Koncert z okazji Międzynarodowego Dnia Praw Człowieka z udziałem RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-koncert-miedzynarodowy-dzien-praw-czlowieka"
-  },
-  {
-   "date": "17 декабря",
-   "iso": "2026-12-17",
-   "title": "Przedstawicielka BRPO na Forum Rozwiązań Pomocowych dla Osób Pokrzywdzonych Przestępstwem",
-   "url": "https://bip.brpo.gov.pl/pl/content/brpo-udzial-forum-pomoc-pokrzywdzeni-przestepstwem"
-  },
-  {
-   "date": "17 декабря",
-   "iso": "2026-12-17",
-   "title": "Seksualne deepfake’i a ochrona przed przemocą. RPO zgłasza uwagi do projektu",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-uwagi-do-projektu-nowelizacji-kodeksu-karnego-przeciw-przemocy-cyfrowej"
-  },
-  {
-   "date": "16 декабря",
-   "iso": "2026-12-16",
-   "title": "RPO pozytywnie o zmianach dotyczących rad seniorów. Potrzebne dodatkowe rozwiązania",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-uwagi-do-projektu-dot-rad-seniorow"
   }
  ]
 }
