@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T10:59+01:00",
+ "updated": "2026-12-20T11:06+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 2",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
   "batory": "ok: 11",
-  "ngo-pl": "ok: 16",
+  "ngo-pl": "ok: 15",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
   "ngo-fundusze": "ok: 14",
@@ -1419,25 +1419,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-pl-2026-12-17-warsztaty-kontekst-kamera-akcj",
-   "org": "ngopl",
-   "title": "Warsztaty: KONTEKST, KAMERA, AKCJA! Porozmawiajmy o filmie etnograficznym",
-   "start": "2026-12-17",
-   "end": "2026-12-19",
-   "time": "18:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/555192-warsztaty-kontekst-kamera-akcja-porozmawiajmy-o-filmie-etnograficznym.html",
-   "note": "Zapraszamy bezpłatną serię dwóch warsztatów, podczas których przyjrzymy się różnym sposobom rozumienia i tworzenia filmu etnograficznego.",
-   "ok": true,
-   "source": "ngo-pl"
-  },
-  {
    "id": "ngo-praca-2026-12-17-konsultant-konsultantka-centru",
    "org": "other",
    "title": "Konsultant / Konsultantka Centrum Wsparcia",
@@ -1729,10 +1710,10 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-19-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-fundusze-2026-12-20-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1747,11 +1728,11 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-19-otwarty-konkurs-ofert-na-reali",
+   "id": "ngo-fundusze-2026-12-20-otwarty-konkurs-ofert-na-reali",
    "org": "other",
    "title": "Otwarty konkurs ofert na realizację zadań publicznych z zakresu działalności na rzecz organizacji pozarządowych",
-   "start": "2026-12-19",
-   "end": "2026-12-20",
+   "start": "2026-12-20",
+   "end": "",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
@@ -1765,10 +1746,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-19-świadczenie-usług-rehabilitacy",
+   "id": "ngo-fundusze-2026-12-20-świadczenie-usług-rehabilitacy",
    "org": "other",
    "title": "Świadczenie usług rehabilitacyjnych na rzecz chorych, starszych i niepełnosprawnych mieszkańców Gminy Kuźnia Raciborska",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1783,10 +1764,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-19-rozwój-sportu-amatorskiego-na-",
+   "id": "ngo-fundusze-2026-12-20-rozwój-sportu-amatorskiego-na-",
    "org": "other",
    "title": "Rozwój sportu amatorskiego na terenie Gminy Kuźnia Raciborska",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1801,10 +1782,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-19-profilaktyka-i-rozwiązywanie-p",
+   "id": "ngo-fundusze-2026-12-20-profilaktyka-i-rozwiązywanie-p",
    "org": "other",
    "title": "Profilaktyka i rozwiązywanie problemów alkoholowych mieszkańców Gminy Kuźnia Raciborska poprzez upowszechnianie wśród dzieci i młodzieży...",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1819,10 +1800,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-19-prowadzenie-placówki-wsparcia-",
+   "id": "ngo-fundusze-2026-12-20-prowadzenie-placówki-wsparcia-",
    "org": "other",
    "title": "Prowadzenie Placówki wsparcia dziennego w formie połączonej: opiekuńczej, w tym kół zainteresowań, świetlic, klubów i...",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1837,10 +1818,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-19-2027-zadanie-nr-3-ochrona-i-pr",
+   "id": "ngo-fundusze-2026-12-20-2027-zadanie-nr-3-ochrona-i-pr",
    "org": "other",
    "title": "2027 - Zadanie nr 3 - Ochrona i promocja zdrowia - Działalność na rzecz osób...",
-   "start": "2026-12-19",
+   "start": "2026-12-20",
    "end": "2027-01-11",
    "time": "",
    "place": "Польша",
