@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21T12:45+01:00",
+ "updated": "2026-12-22T12:30+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 0",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
-  "batory": "ok: 11",
+  "batory": "ok: 10",
   "ngo-pl": "ok: 15",
   "ngo-praca": "ok: 45",
-  "irc": "ok: 13",
+  "irc": "ok: 14",
   "ngo-fundusze": "ok: 15",
   "hfpc": "ok: 0",
   "fundusz-obywatelski": "ok: 0",
@@ -87,23 +87,6 @@
    "note": "Представили отчёт об отношении поляков к насилию над детьми.",
    "ok": true,
    "source": "manual"
-  },
-  {
-   "id": "batory-2026-10-22-prawa-osób-z-niepełnosprawnośc",
-   "org": "batory",
-   "title": "Prawa osób z niepełnosprawnościami jako sprawdzian demokracji. Jak budować sojusze i czego uczy nas ruch osób z niepełnosprawnościami? - Fundacja im. Stefana Batorego",
-   "start": "2026-10-22",
-   "end": "",
-   "time": "14:00",
-   "place": "Место уточните по ссылке",
-   "host": "Fundacja Batorego",
-   "tags": [
-    "права человека"
-   ],
-   "url": "https://www.batory.org.pl/wydarzenia/prawa-osob-z-niepelnosprawnosciami-jako-sprawdzian-demokracji-jak-budowac-sojusze-i-czego-uczy-nas-ruch-osob-z-niepelnosprawnosciami/",
-   "note": "Wspieramy demokrację w Polsce",
-   "ok": true,
-   "source": "batory"
   },
   {
    "id": "batory-igrzyska",
@@ -1181,78 +1164,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-15-fachowiec-złota-rączka",
-   "org": "other",
-   "title": "Fachowiec \"złota rączka\"",
-   "start": "2026-12-15",
-   "end": "2026-12-22",
-   "time": "",
-   "place": "Варшава",
-   "host": "Dom Samopomocy",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555191-fachowiec-zlota-raczka-555191.html",
-   "note": "Srodowiskowy Dom Samopomocy poszukuje fachowca do drobnych napraw, głównie hydraulicznych. Współpraca na zlecenie lub B2B.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-15-edukator-edukatorka-kompetencj",
-   "org": "other",
-   "title": "Edukator/Edukatorka kompetencji cyfrowych - woj. mazowieckie - powiat miński i otwocki",
-   "start": "2026-12-15",
-   "end": "2027-01-15",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Fundacja Age Hub",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555182-edukator-eduaktorka-kompetencji-cyfrowych-woj-mazowieckie-powiat-minski-i-otwocki.html",
-   "note": "Fundacja Age Hub poszukuje osoby na stanowisko Edukatora/Edukatorki Klubu Rozwoju Cyfrowego, która będzie wspierać osoby dorosłe (18+) w rozwijaniu kompetencji cyfrowych, zdobywaniu nowych umiejętności i przełamywaniu…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-15-prawnik-prawniczka",
-   "org": "other",
-   "title": "Prawnik /Prawniczka",
-   "start": "2026-12-15",
-   "end": "2027-01-05",
-   "time": "",
-   "place": "Варшава",
-   "host": "Polska Akcja Humanitarna",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554526-prawnik-prawniczka-554526.html",
-   "note": "Polska Akcja Humanitarna jest organizacją pozarządową zapewniającą pomoc humanitarną i rozwojową na świecie od 1992 roku. Do tej pory pomogliśmy w 52 różnych krajach, działając w obszarach m.in. dostępu do wody i…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-15-logopeda-dziecięcy-logopedka-d",
-   "org": "other",
-   "title": "Logopeda dziecięcy / Logopedka dziecięca",
-   "start": "2026-12-15",
-   "end": "2027-01-05",
-   "time": "",
-   "place": "Варшава",
-   "host": "Fundacja Avalon",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555163-logopeda-dzieciecy-logopedka-dziecieca-555163.html",
-   "note": "Szukasz interesującej i twórczej pracy w organizacji pozarządowej? To może być praca właśnie dla Ciebie! Fundacja Avalon, której wizją jest świat bez barier, w którym osoby z niepełnosprawnością są aktywne i mają równe…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "ngo-praca-2026-12-16-zapytanie-ofertowe-obsługa-org",
    "org": "other",
    "title": "Zapytanie ofertowe – obsługa organizacyjna i rozwój instytucjonalny Fundacji Sztuka Teatru",
@@ -1670,6 +1581,114 @@
    "kind": "job"
   },
   {
+   "id": "ngo-praca-2026-12-21-szukamy-koordynator-ka-ds-fina",
+   "org": "other",
+   "title": "Szukamy koordynator/ka ds. finansów i administracji do Zespołu IFF",
+   "start": "2026-12-21",
+   "end": "2027-01-21",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja Instytut Fotografii Fort",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555699-szukamy-koordynator-ka-ds-finansow-i-administracji-do-zespolu-iff.html",
+   "note": "Fundacja Instytut Fotografii Fort poszukuje osoby, która będzie odpowiadać za bieżącą koordynację spraw finansowych Fundacji, współpracę z zewnętrznym biurem księgowym oraz obsługę finansową realizowanych projektów i…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-21-lekarka-lekarz-psychiatra-w-ra",
+   "org": "other",
+   "title": "LEKARKA / LEKARZ PSYCHIATRA w ramach pracy środowiskowej",
+   "start": "2026-12-21",
+   "end": "2026-12-28",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555697-lekarka-lekarz-psychiatra-w-ramach-pracy-srodowiskowej.html",
+   "note": "STOWARZYSZENIE POMOCY I INTERWENCJI SPOŁECZNEJ jest organizacją pozarządową działającą od 1991 roku na terenie Warszawy na rzecz osób w różnorodnych kryzysach życiowych. Codziennie rozwijamy nasze działania w oparciu o…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-21-stała-współpraca-obsługa-stron",
+   "org": "other",
+   "title": "Stała współpraca – obsługa stron internetowych i poczty służbowej",
+   "start": "2026-12-21",
+   "end": "2027-01-21",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja CISZUM",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555692-stala-wspolpraca-obsluga-stron-internetowych-i-poczty-sluzbowej.html",
+   "note": "Fundacja CISZUM poszukuje osoby do stałej współpracy w zakresie obsługi stron internetowych oraz wsparcia technicznego poczty służbowej. Planujemy również budowę nowej strony internetowej Fundacji, której wykonanie…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-21-fundacja-studencka-młodzi-młod",
+   "org": "other",
+   "title": "Fundacja Studencka „Młodzi – Młodym” poszukuje Specjalisty / Specjalistki ds. PR i Dotacji!",
+   "start": "2026-12-21",
+   "end": "2026-12-28",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja Studencka „Młodzi – Młodym”",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555685-fundacja-studencka-mlodzi-mlodym-poszukuje-specjalisty-specjalistki-ds-pr-i-dotacji.html",
+   "note": "Szukamy osoby, która wesprze nas w budowaniu wizerunku Fundacji, kontaktach z mediami i partnerami oraz pozyskiwaniu dotacji i grantów. Oczekujemy: Doświadczenia w PR lub fundraisingu. Umiejętności przygotowywania…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-21-specjalistka-specjalista-ds-mi",
+   "org": "other",
+   "title": "Specjalistka / Specjalista ds. miękkiego HR i komunikacji wewnętrznej",
+   "start": "2026-12-21",
+   "end": "2027-01-11",
+   "time": "",
+   "place": "Варшава",
+   "host": "Fundacja Centrum Edukacji Obywatelskiej to największa edukacyjna organizacja p",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555675-specjalistka-specjalista-ds-miekkiego-hr-i-komunikacji-wewnetrznej-555675.html",
+   "note": "7000–8500 zł brutto (dla pełnego etatu, w zależności od doświadczenia). Fundacja Centrum Edukacji Obywatelskiej to największa edukacyjna organizacja pozarządowa w Polsce. Wspieramy ponad 40 000 nauczycielek i…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-21-poszukujemy-osoby-do-pracy-z-s",
+   "org": "other",
+   "title": "Poszukujemy osoby do pracy z seniorami",
+   "start": "2026-12-21",
+   "end": "2027-01-11",
+   "time": "",
+   "place": "Варшава",
+   "host": "Ośrodek Wsparcia dla Seniorów na Bemowie w Warszawie",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555652-poszukujemy-osoby-do-pracy-z-seniorami.html",
+   "note": "POSZUKUJEMY OSOBY DO PRACY Z SENIORAMI! Terapeuta / Instruktor terapii zajęciowej / Instruktor ds.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
    "id": "ngo-praca-2026-12-21-instruktor-instruktorka-terapi",
    "org": "other",
    "title": "Instruktor/Instruktorka Terapii Zajęciowej do pracowni stolarskiej w WTZ Fundacji Leonardo w Skale",
@@ -1688,24 +1707,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-21-specjalista-specjalistka-ds-ad",
-   "org": "other",
-   "title": "Specjalista/ Specjalistka ds. Administracji",
-   "start": "2026-12-21",
-   "end": "2027-01-21",
-   "time": "",
-   "place": "Варшава",
-   "host": "Centrum Sztuki Współczesnej Zamek Ujazdowski w Warszawie",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555641-specjalista-specjalistka-ds-administracji-555641.html",
-   "note": "Centrum Sztuki Współczesnej Zamek Ujazdowski w Warszawie jest narodową instytucją kultury.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "ngo-praca-2026-12-21-caritas-polska-koordynator-mer",
    "org": "other",
    "title": "Caritas Polska - Koordynator merytoryczny/ Koordynatorka merytoryczna projektu",
@@ -1718,7 +1719,7 @@
     "вакансия"
    ],
    "url": "https://ogloszenia.ngo.pl/555634-koordynator-merytoryczny-koordynatorka-merytoryczna-projektu-fers-pomoc.html",
-   "note": "Osoba wybrana na powyższe stanowisko pracy, będzie zaangażowana w realizację projektu FERS.04.18-IP.06-0007/25 - POMOC. Osoba na tym stanowisku będzie odpowiedzialna za koordynację prac merytorycznych związanych z…",
+   "note": "Osoba wybrana na powyższe stanowisko pracy, będzie zaangażowana w realizację projektu FERS.04.18-IP.06-0007/25 - POMOC, jako Program Opracowania Modelu Ochrony Cudzoziemców zagrożonych wykluczeniem.",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1742,10 +1743,29 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-21-konkurs-grantowo-pl-2027-dotac",
+   "id": "irc-2026-12-22-сп-вбес-да-пройшла-добре-а-роб",
+   "org": "irc",
+   "title": "Співбесіда пройшла добре… а роботи так і немає? 🤔",
+   "start": "2026-12-22",
+   "end": "",
+   "time": "17:00",
+   "place": "Онлайн",
+   "host": "International Rescue Committee Polska",
+   "tags": [
+    "миграция",
+    "поддержка",
+    "онлайн"
+   ],
+   "url": "https://t.me/IRCPoland/756",
+   "note": "Останній вебінар цього року, і одразу 2 в 1 💛 22 грудня, 17:00–19:00 Онлайн у Microsoft Teams, українською Частина 1. Робота в Польщі легально Юрист FIPP Julian Hofman розповість, які документи потрібні для роботи, чим…",
+   "ok": true,
+   "source": "irc"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-22-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-21",
+   "start": "2026-12-22",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1760,10 +1780,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-21-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-fundusze-2026-12-22-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-21",
+   "start": "2026-12-22",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1778,10 +1798,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-21-bwop-kk-2027-039-realizacja-us",
+   "id": "ngo-fundusze-2026-12-22-pomoc-osobom-starszym-samotnym",
    "org": "other",
-   "title": "BWOP/KK/2027/039 Realizacja usług poradnictwa specjalistycznego dla mieszkanek i mieszkańców Szczecina",
-   "start": "2026-12-21",
+   "title": "Pomoc osobom starszym, samotnym w codziennym funkcjonowaniu, poprzez włączenie do tych działań wolontariuszy",
+   "start": "2026-12-22",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1789,17 +1809,17 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/550456-realizacja-uslug-poradnictwa-specjalistycznego-dla-mieszkanek-i-mieszkancow-szczecina-550456.html",
-   "note": "бюджет 451 tys. PLN",
+   "url": "https://fundusze.ngo.pl/553640-pomoc-osobom-starszym-samotnym-w-codziennym-funkcjonowaniu-poprzez-wlaczenie-do-tych-dzialan-wolontariuszy-553640.html",
+   "note": "бюджет 65 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-21-bwop-psp-2027-040-siła-wieku-p",
+   "id": "ngo-fundusze-2026-12-22-otwarty-konkurs-ofert-w-zakres",
    "org": "other",
-   "title": "BWOP/PSP/2027/040 „Siła Wieku – program rozwoju seniora”",
-   "start": "2026-12-21",
+   "title": "Otwarty konkurs ofert w zakresie wspierania rodziny i systemu pieczy zastępczej",
+   "start": "2026-12-22",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1807,44 +1827,98 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/550455-bwop-wea-2026-003-sila-wieku-program-rozwoju-seniora.html",
-   "note": "бюджет 157,872 tys. PLN",
+   "url": "https://fundusze.ngo.pl/553922-otwarty-konkurs-ofert-w-zakresie-wspierania-rodziny-i-systemu-pieczy-zastepczej-553922.html",
+   "note": "бюджет 618,815 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-21-prowadzenie-lubelskiego-centru",
+   "id": "ngo-fundusze-2026-12-22-upowszechnianie-kultury-fizycz",
    "org": "other",
-   "title": "Prowadzenie Lubelskiego Centrum Organizacji Sportowych 2027",
-   "start": "2026-12-21",
-   "end": "",
+   "title": "Upowszechnianie kultury fizycznej wśród dzieci i młodzieży do 16 - go roku życia na terenie...",
+   "start": "2026-12-22",
+   "end": "2027-01-13",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/553511-prowadzenie-lubelskiego-centrum-organizacji-sportowych-2027.html",
-   "note": "бюджет 200 tys. PLN",
+   "url": "https://fundusze.ngo.pl/554764-upowszechnianie-kultury-fizycznej-wsrod-dzieci-i-mlodziezy-do-16-r-z-na-terenie-gminy-gryfice-w-2027-roku.html",
+   "note": "бюджет 400 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-21-otwarty-konkurs-ofert-nr-1-202",
+   "id": "ngo-fundusze-2026-12-22-zadanie-nr-2-kultura-sztuka-oc",
    "org": "other",
-   "title": "Otwarty konkurs ofert nr 1/2027 na realizację w okresie od 01.01.2027 r. do 31.12.2027 r...",
-   "start": "2026-12-21",
-   "end": "2027-01-11",
+   "title": "Zadanie nr 2: Kultura, sztuka, ochrona dóbr kultury i dziedzictwa narodowego (2027)",
+   "start": "2026-12-22",
+   "end": "2027-01-12",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555638-otwarty-konkurs-ofert-nr-1-2027-na-realizacje-w-okresie-od-01-01-2027-r-do-31-12-2027-r-zadania-publicznego-w-zakresie-nauki-szkolnictwa-wyzszego-edukacji-oswiaty-i-wychowania-wspieranie-zadan-oswiato.html",
-   "note": "бюджет 290,3 tys. PLN",
+   "url": "https://fundusze.ngo.pl/555679-zadanie-nr-2-kultura-sztuka-ochrona-dobr-kultury-i-dziedzictwa-narodowego-2027.html",
+   "note": "бюджет 97,65 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-22-zadanie-nr-3-turystyka-krajozn",
+   "org": "other",
+   "title": "Zadanie nr 3: Turystyka, krajoznawstwo oraz wypoczynek dzieci i młodzieży (2027)",
+   "start": "2026-12-22",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555682-zadanie-nr-3-turystyka-krajoznawstwo-oraz-wypoczynek-dzieci-i-mlodziezy-2027.html",
+   "note": "бюджет 17,425 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-22-zadanie-nr-4-nauka-szkolnictwo",
+   "org": "other",
+   "title": "Zadanie nr 4: Nauka, szkolnictwo wyższe, edukacja, oświata i wychowanie (2027)",
+   "start": "2026-12-22",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555683-zadanie-nr-4-nauka-szkolnictwo-wyzsze-edukacja-oswiata-i-wychowanie-2027.html",
+   "note": "бюджет 20,5 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-22-pomoc-w-integracji-ze-środowis",
+   "org": "other",
+   "title": "Pomoc w integracji ze środowiskiem osób mających trudności w przystosowaniu się do życia",
+   "start": "2026-12-22",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554686-pomoc-w-integracji-ze-srodowiskiem-osob-majacych-trudnosci-w-przystosowaniu-sie-do-zycia-554686.html",
+   "note": "бюджет 160 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -2202,6 +2276,24 @@
  ],
  "rpo_news": [
   {
+   "date": "22 декабря",
+   "iso": "2026-12-22",
+   "title": "Wystąpienie RPO do MRPiPS dotyczące przepisów ustawy o ochronie sygnalistów",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-mrpips-przepisy-ustawy-o-ochronie-sygnalistow-grudzien"
+  },
+  {
+   "date": "22 декабря",
+   "iso": "2026-12-22",
+   "title": "Spotkanie RPO Sylwii Gregorczyk-Abram z prof. Ireną Lipowicz, Rzecznik Praw Obywatelskich VI kadencji",
+   "url": "https://bip.brpo.gov.pl/pl/content/spotkanie-sylwia-gregorczyk-abram-irena-lipowicz"
+  },
+  {
+   "date": "21 декабря",
+   "iso": "2026-12-21",
+   "title": "Udział przedstawiciela RPO w dyskusjach dotyczących uregulowania zawodu psychoterapeuty",
+   "url": "https://bip.brpo.gov.pl/pl/content/udzial-przedstawiciela-rpo-w-dyskusjach-dotyczacych-uregulowania-zawodu-psychoterapeuty"
+  },
+  {
    "date": "21 декабря",
    "iso": "2026-12-21",
    "title": "Rada Osób z Niepełnosprawnościami planuje działania na lata 2027–2028",
@@ -2218,24 +2310,6 @@
    "iso": "2026-12-21",
    "title": "Coraz więcej osób nietrzeźwych trafia na Policję. RPO apeluje o zmiany",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-mz-ws-osob-nietrzezwych-apel-o-zmiany"
-  },
-  {
-   "date": "18 декабря",
-   "iso": "2026-12-18",
-   "title": "WSA nakazał transkrypcję zagranicznego aktu urodzenia dziecka pary jednopłciowej. Sprawa ze skargi RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-transkrypcja-akt-urodzenia-dzieci-pary-jednoplciowe-tsue-nsa-wyrok-wsa"
-  },
-  {
-   "date": "18 декабря",
-   "iso": "2026-12-18",
-   "title": "Transkrypcja zagranicznych aktów małżeństw jednopłciowych. Spotkanie w Biurze RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-suscrp-spotkanie-transkrypcja-zagranicznych-aktow-malzenstw-jednoplciowych"
-  },
-  {
-   "date": "18 декабря",
-   "iso": "2026-12-18",
-   "title": "Betlejemskie Światło Pokoju w Biurze RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-betlejemskie-swiatlo-pokoju-2026"
   }
  ]
 }
