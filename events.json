@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-23T12:27+01:00",
+ "updated": "2026-12-24T12:26+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 0",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
   "batory": "ok: 9",
-  "ngo-pl": "ok: 15",
+  "ngo-pl": "ok: 16",
   "ngo-praca": "ok: 45",
-  "irc": "ok: 14",
+  "irc": "ok: 13",
   "ngo-fundusze": "ok: 15",
   "hfpc": "ok: 0",
   "fundusz-obywatelski": "ok: 0",
@@ -559,26 +559,6 @@
    "source": "manual"
   },
   {
-   "id": "irc-2026-11-24-тв-й-досв-д-ма-ц-нн-сть-покаж-",
-   "org": "irc",
-   "title": "Твій досвід має цінність. Покажімо це разом!",
-   "start": "2026-11-24",
-   "end": "",
-   "time": "",
-   "place": "Онлайн",
-   "host": "International Rescue Committee Polska",
-   "tags": [
-    "миграция",
-    "поддержка",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://t.me/IRCPoland/735",
-   "note": "За твоїми плечима робота, освіта, навички, мови. Роботодавці шукають саме таких людей, і багато з них роблять це в LinkedIn. Залишається тільки показати себе так, щоб тебе помітили. Вівторок, 24 листопада, під час…",
-   "ok": true,
-   "source": "irc"
-  },
-  {
    "id": "irc-2026-11-24-запитання-про-документи-чи-роб",
    "org": "irc",
    "title": "Є запитання про документи чи роботу в Польщі? Постав його фахівцеві!",
@@ -1090,60 +1070,6 @@
    "note": "",
    "ok": true,
    "source": "manual"
-  },
-  {
-   "id": "ngo-praca-2026-12-16-zapytanie-ofertowe-obsługa-org",
-   "org": "other",
-   "title": "Zapytanie ofertowe – obsługa organizacyjna i rozwój instytucjonalny Fundacji Sztuka Teatru",
-   "start": "2026-12-16",
-   "end": "2026-12-23",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Fundacja Sztuka Teatru",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555329-zapytanie-ofertowe-obsluga-organizacyjna-i-rozwoj-instytucjonalny-fundacji-sztuka-teatru.html",
-   "note": "Fundacja Sztuka Teatru, prowadząca Teatr Tej Ziemi w Nowym Sączu, zaprasza do składania ofert na świadczenie usług wspierających rozwój instytucjonalny i obsługę organizacyjną Fundacji w 2027 roku.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-16-główny-ekspert-główna-ekspertk",
-   "org": "other",
-   "title": "Główny ekspert/ Główna ekspertka ds. badań i analiz",
-   "start": "2026-12-16",
-   "end": "2027-01-16",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555317-glowny-ekspert-glowna-ekspertka-ds-badan-i-analiz-555317.html",
-   "note": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy (IBE PIB) jest placówką badawczą prowadzącą interdyscyplinarne badania naukowe oraz projekty wdrożeniowe dotyczące funkcjonowania i efektywności systemu edukacji…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-16-edukator-edukatorka-kompetencj",
-   "org": "other",
-   "title": "Edukator/Edukatorka kompetencji cyfrowych - woj. mazowieckie - powiat pruszkowski i nowodworski",
-   "start": "2026-12-16",
-   "end": "2027-01-16",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Fundacja Age Hub",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555295-edukator-edukatorka-kompetencji-cyfrowych-woj-mazowieckie-powiat-pruszkowski-i-nowodworski.html",
-   "note": "Fundacja Age Hub poszukuje osoby na stanowisko Edukatora/Edukatorki Klubu Rozwoju Cyfrowego, która będzie wspierać osoby dorosłe (18+) w rozwijaniu kompetencji cyfrowych, zdobywaniu nowych umiejętności i przełamywaniu…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
   },
   {
    "id": "ngo-praca-2026-12-17-konsultant-konsultantka-centru",
@@ -1690,10 +1616,82 @@
    "source": "irc"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-konkurs-grantowo-pl-2027-dotac",
+   "id": "ngo-praca-2026-12-23-specjalistka-a-ds-pozyskiwania",
+   "org": "other",
+   "title": "Specjalistka_a ds. pozyskiwania funduszy (fundraiser_ka)",
+   "start": "2026-12-23",
+   "end": "2027-01-06",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja „W Człowieku Widzieć Brata”",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555899-specjalistka-a-ds-pozyskiwania-funduszy-fundraiser-ka-555899.html",
+   "note": "Fundacja „W Człowieku Widzieć Brata” zatrudni osobę, której zadaniem będzie nawiązywanie i utrzymywanie relacji z darczyńcami indywidualnymi i biznesowymi. Rezultatem prowadzonych działań ma być nawiązanie kontaktów…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-23-asystent-rodziny-w-ops-żolibor",
+   "org": "other",
+   "title": "Asystent rodziny w OPS Żoliborz",
+   "start": "2026-12-23",
+   "end": "2027-01-13",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555881-asystent-rodziny-w-ops-zoliborz-555881.html",
+   "note": "Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Żoliborz m.st. Warszawy ul.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-23-pracownik-socjalny-w-ops-żolib",
+   "org": "other",
+   "title": "Pracownik socjalny w OPS Żoliborz",
+   "start": "2026-12-23",
+   "end": "2027-01-13",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555880-pracownik-socjalny-w-ops-zoliborz-555880.html",
+   "note": "Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Żoliborz m.st. Warszawy ul.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-23-menedżer-ka-ds-współpracy-międ",
+   "org": "other",
+   "title": "Menedżer/-ka ds. współpracy międzysektorowej i rzecznictwa – Mapuj Pomoc",
+   "start": "2026-12-23",
+   "end": "2027-01-06",
+   "time": "",
+   "place": "Варшава",
+   "host": "Fundacja To Proste",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555862-menedzer-ka-ds-wspolpracy-miedzysektorowej-i-rzecznictwa-mapuj-pomoc.html",
+   "note": "Fundacja To Proste poszukuje osoby, która dołączy do zespołu Mapuj Pomoc i będzie odpowiedzialna za rozwijanie dialogu międzysektorowego, budowanie partnerstw oraz prowadzenie działań rzeczniczych Sieci Mapuj Pomoc.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-24-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1708,10 +1706,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-fundusze-2026-12-24-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-23",
+   "start": "2026-12-24",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1726,64 +1724,100 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-prowadzenie-przeglądów-obsługi",
+   "id": "ngo-fundusze-2026-12-24-małe-granty-2026",
    "org": "other",
-   "title": "Prowadzenie przeglądów, obsługi oraz szkoleń z zakresu działania automatycznych defibrylatorów zewnętrznych znajdujących się na terenie...",
-   "start": "2026-12-23",
-   "end": "",
+   "title": "Małe granty 2026",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/554032-prowadzenie-przegladow-obslugi-oraz-szkolen-z-zakresu-dzialania-automatycznych-defibrylatorow-zewnetrznych-znajdujacych-sie-na-terenie-gminy-sandomierz-554032.html",
-   "note": "бюджет 2 tys. PLN",
+   "url": "https://fundusze.ngo.pl/540887-male-granty-2026-540887.html",
+   "note": "бюджет 69,8 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-szkolenie-młodzieży-i-dorosłyc",
+   "id": "ngo-fundusze-2026-12-24-zapewnienie-opieki-bezdomnym-z",
    "org": "other",
-   "title": "Szkolenie młodzieży i dorosłych zawodników sekcji sportów siłowych i sylwetkowych oraz ich udział w rywalizacji...",
-   "start": "2026-12-23",
-   "end": "",
+   "title": "Zapewnienie opieki bezdomnym zwierzętom oraz promowanie i wspieranie działań w zakresie sterylizacji zwierząt jako najskuteczniejszego...",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/554020-szkolenie-mlodziezy-i-doroslych-zawodnikow-sekcji-sportow-silowych-i-sylwetkowych-oraz-ich-udzial-w-rywalizacji-sportowej.html",
-   "note": "бюджет 20 tys. PLN",
+   "url": "https://fundusze.ngo.pl/554346-apewnienie-opieki-bezdomnym-zwierzetom-oraz-promowanie-i-wspieranie-dzialan-w-zakresie-sterylizacji-zwierzat-jako-najskuteczniejszego-sposobu-ograniczenia-zwierzat-bezdomnych-oraz-leczenia-kotow-wolno.html",
+   "note": "бюджет 300 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-04-2027-wd-dekid-zawody-sporto",
+   "id": "ngo-fundusze-2026-12-24-ogłoszenie-nr-2-burmistrza-dzi",
    "org": "other",
-   "title": "04/2027/WD/DEKiD Zawody Sportowo-Obronne",
-   "start": "2026-12-23",
-   "end": "2027-01-22",
+   "title": "Ogłoszenie nr 2 Burmistrza Dzierżoniowa o konkursie na realizację zadań publicznych z zakresu wspierania i...",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555844-04-2027-wd-dekid-zawody-sportowo-obronne-w-tym-centralne-finaly-mistrzostwa-i-turnieje-klas-wojskowych.html",
-   "note": "бюджет 900 tys. PLN",
+   "url": "https://fundusze.ngo.pl/554404-ogloszenie-nr-2-burmistrza-dzierzoniowa-o-konkursie-na-realizacje-zadan-publicznych-z-zakresu-wspierania-i-upowszechniania-kultury-fizycznej-554404.html",
+   "note": "бюджет 629,1 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-otwarty-konkurs-ofert-na-wspar",
+   "id": "ngo-fundusze-2026-12-24-konkurs-priorytet-i-asy-2027-2",
    "org": "other",
-   "title": "Otwarty konkurs ofert na wsparcie realizacji zadań publicznych w 2027 r. z zakresu wspierania i...",
-   "start": "2026-12-23",
+   "title": "Konkurs Priorytet I - ASY 2027-2028",
+   "start": "2026-12-24",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555695-konkurs-priorytet-i-asy-2027-2028.html",
+   "note": "бюджет 10 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-24-trwa-nabór-wniosków-o-dofinans",
+   "org": "other",
+   "title": "Trwa nabór wniosków o dofinansowanie w programie EtnoPolska. Edycja 2027",
+   "start": "2026-12-24",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554933-nabor-wnioskow-o-dofinansowanie-w-programie-etnopolska-edycja-2027.html",
+   "note": "бюджет 3 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-24-program-mkidn-edukacja-kultura",
+   "org": "other",
+   "title": "Program MKiDN: Edukacja kulturalna 2027",
+   "start": "2026-12-24",
    "end": "2027-01-18",
    "time": "",
    "place": "Польша",
@@ -1791,53 +1825,35 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555709-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadan-publicznych-w-2027-r-z-zakresu-wspierania-i-upowszechniania-kultury-fizycznej-oraz-turystyki-i-krajoznawstwa.html",
-   "note": "бюджет 120 tys. PLN",
+   "url": "https://fundusze.ngo.pl/555898-program-mkidn-edukacja-kulturalna-2027.html",
+   "note": "бюджет 21 mln PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-03-2027-wd-dekid-specjalistycz",
+   "id": "ngo-fundusze-2026-12-24-otwarty-konkurs-ofert-na-reali",
    "org": "other",
-   "title": "03/2027/WD/DEKiD Specjalistyczne Szkolenia Proobronne 2027",
-   "start": "2026-12-23",
-   "end": "2027-01-22",
+   "title": "Otwarty konkurs ofert na realizacje zadań publicznych Gminy Krzywiń w zakresie wspierania i upowszechniania kultury...",
+   "start": "2026-12-24",
+   "end": "2027-01-13",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555481-06-2027-wd-dekid-specjalistyczne-szkolenia-proobronne-2027.html",
-   "note": "бюджет 1,5 mln PLN",
+   "url": "https://fundusze.ngo.pl/555897-otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-gminy-krzywin-w-zakresie-wspierania-i-upowszechniania-kultury-sztuki-ochrony-dobr-kultury-i-dziedzictwa-narodowego.html",
+   "note": "бюджет 60 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-23-01-2027-wd-dekid-historia-i-tr",
+   "id": "ngo-fundusze-2026-12-24-organizacja-procesu-szkolenia-",
    "org": "other",
-   "title": "01/2027/WD/DEKiD Historia i tradycje oręża polskiego – 2027",
-   "start": "2026-12-23",
-   "end": "2027-01-22",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/555752-01-2027-wd-dekid-historia-i-tradycje-oreza-polskiego-2027.html",
-   "note": "бюджет 2,07 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-23-miasto-chełmża-konkurs-w-zakre",
-   "org": "other",
-   "title": "Miasto Chełmża - konkurs w zakresie kultury, sztuki, ochrony dóbr kultury i dziedzictwa narodowego",
-   "start": "2026-12-23",
+   "title": "Organizacja procesu szkolenia i współzawodnictwo sportowe dzieci i młodzieży w zakresie karate na terenie Miasta...",
+   "start": "2026-12-24",
    "end": "2027-01-15",
    "time": "",
    "place": "Польша",
@@ -1845,8 +1861,8 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555623-miasto-chelmza-konkurs-w-zakresie-kultury-sztuki-ochrony-dobr-kultury-i-dziedzictwa-narodowego.html",
-   "note": "бюджет 95 tys. PLN",
+   "url": "https://fundusze.ngo.pl/555819-organizacja-procesu-szkolenia-i-wspolzawodnictwo-sportowe-dzieci-i-mlodziezy-w-zakresie-karate-na-terenie-miasta-i-gminy-gryfino.html",
+   "note": "бюджет 18 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -1886,6 +1902,25 @@
    "note": "",
    "ok": true,
    "source": "rpo-patronaty"
+  },
+  {
+   "id": "ngo-pl-2027-01-07-potencjał-wielopokoleniowego-z",
+   "org": "ngopl",
+   "title": "Potencjał wielopokoleniowego zespołu – jak wykorzystać go w praktyce? - bezpłatne webinarium",
+   "start": "2027-01-07",
+   "end": "",
+   "time": "14:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555905-no-name-555905.html",
+   "note": "Fundacja Akademia Organizacji Obywatelskich (FAOO) zaprasza na bezpłatne webinarium poświęcone zarządzaniu zespołem wielopokoleniowym.",
+   "ok": true,
+   "source": "ngo-pl"
   },
   {
    "id": "ngo-pl-2027-01-07-dlaczego-warto-założyć-fundacj",
