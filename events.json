@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:26+01:00",
+ "updated": "2026-12-25T12:29+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 0",
@@ -927,42 +927,6 @@
    "source": "manual"
   },
   {
-   "id": "ngo-praca-2026-12-10-specjalistka-specjalista-ds-ko",
-   "org": "other",
-   "title": "Specjalistka / specjalista ds. komunikacji i PR",
-   "start": "2026-12-10",
-   "end": "2026-12-31",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Stowarzyszenie Cyfrowy Dialog | Warszawa | pełny etat | praca hybrydowa | umowa na z",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554838-specjalistka-specjalista-ds-komunikacji-i-pr.html",
-   "note": "Stowarzyszenie Cyfrowy Dialog | Warszawa | pełny etat | praca hybrydowa | umowa na zastępstwo Stowarzyszenie Cyfrowy Dialog od 10 lat realizuje projekty, organizuje szkolenia i konferencje, tworzy materiały edukacyjne,…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-10-edukator-edukatorka-kompetencj",
-   "org": "other",
-   "title": "Edukator / edukatorka kompetencji cyfrowych – Klub Rozwoju Cyfrowego (obszar toruński)",
-   "start": "2026-12-10",
-   "end": "2027-01-10",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Stowarzyszenie Cyfrowy Dialog | Toruń i powiat toruński Umowa o pracę | 0",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/554835-edukator-edukatorka-kompetencji-cyfrowych-klub-rozwoju-cyfrowego-obszar-torunski.html",
-   "note": "Stowarzyszenie Cyfrowy Dialog | Toruń i powiat toruński Umowa o pracę | 0,5–1 etatu | przeciętnie 37-godzinny tydzień pracy przy pełnym etacie | zatrudnienie od lutego 2027 r. do 30 stycznia 2029 r.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "irc-2026-12-10-вам-дуже-сподобався-цей-формат",
    "org": "irc",
    "title": "Вам дуже сподобався цей формат- тому повторюємо!",
@@ -1070,6 +1034,42 @@
    "note": "",
    "ok": true,
    "source": "manual"
+  },
+  {
+   "id": "ngo-praca-2026-12-16-główny-ekspert-główna-ekspertk",
+   "org": "other",
+   "title": "Główny ekspert/ Główna ekspertka ds. badań i analiz",
+   "start": "2026-12-16",
+   "end": "2027-01-16",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555317-glowny-ekspert-glowna-ekspertka-ds-badan-i-analiz-555317.html",
+   "note": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy (IBE PIB) jest placówką badawczą prowadzącą interdyscyplinarne badania naukowe oraz projekty wdrożeniowe dotyczące funkcjonowania i efektywności systemu edukacji…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-16-edukator-edukatorka-kompetencj",
+   "org": "other",
+   "title": "Edukator/Edukatorka kompetencji cyfrowych - woj. mazowieckie - powiat pruszkowski i nowodworski",
+   "start": "2026-12-16",
+   "end": "2027-01-16",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja Age Hub",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555295-edukator-edukatorka-kompetencji-cyfrowych-woj-mazowieckie-powiat-pruszkowski-i-nowodworski.html",
+   "note": "Fundacja Age Hub poszukuje osoby na stanowisko Edukatora/Edukatorki Klubu Rozwoju Cyfrowego, która będzie wspierać osoby dorosłe (18+) w rozwijaniu kompetencji cyfrowych, zdobywaniu nowych umiejętności i przełamywaniu…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
   },
   {
    "id": "ngo-praca-2026-12-17-konsultant-konsultantka-centru",
@@ -1688,10 +1688,10 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-konkurs-grantowo-pl-2027-dotac",
+   "id": "ngo-fundusze-2026-12-25-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1706,10 +1706,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-fundusze-2026-12-25-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1724,11 +1724,11 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-małe-granty-2026",
+   "id": "ngo-fundusze-2026-12-25-małe-granty-2026",
    "org": "other",
    "title": "Małe granty 2026",
-   "start": "2026-12-24",
-   "end": "2026-12-25",
+   "start": "2026-12-25",
+   "end": "",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
@@ -1742,10 +1742,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-zapewnienie-opieki-bezdomnym-z",
+   "id": "ngo-fundusze-2026-12-25-zapewnienie-opieki-bezdomnym-z",
    "org": "other",
    "title": "Zapewnienie opieki bezdomnym zwierzętom oraz promowanie i wspieranie działań w zakresie sterylizacji zwierząt jako najskuteczniejszego...",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2026-12-27",
    "time": "",
    "place": "Польша",
@@ -1760,10 +1760,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-ogłoszenie-nr-2-burmistrza-dzi",
+   "id": "ngo-fundusze-2026-12-25-ogłoszenie-nr-2-burmistrza-dzi",
    "org": "other",
    "title": "Ogłoszenie nr 2 Burmistrza Dzierżoniowa o konkursie na realizację zadań publicznych z zakresu wspierania i...",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2026-12-27",
    "time": "",
    "place": "Польша",
@@ -1778,10 +1778,28 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-konkurs-priorytet-i-asy-2027-2",
+   "id": "ngo-fundusze-2026-12-25-otwarty-konkurs-ofert-dla-orga",
+   "org": "other",
+   "title": "Otwarty konkurs ofert dla organizacji pozarządowych oraz podmiotów określonych w art. 3 ust. 3 ustawy...",
+   "start": "2026-12-25",
+   "end": "2027-01-23",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555639-otwarty-konkurs-ofert-dla-organizacji-pozarzadowych-oraz-podmiotow-okreslonych-w-art-3-ust-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie-na-realizacje-zadan-w-2027-roku-w-zakresie-kult-555639.html",
+   "note": "бюджет 75 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-25-konkurs-priorytet-i-asy-2027-2",
    "org": "other",
    "title": "Konkurs Priorytet I - ASY 2027-2028",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1796,10 +1814,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-trwa-nabór-wniosków-o-dofinans",
+   "id": "ngo-fundusze-2026-12-25-trwa-nabór-wniosków-o-dofinans",
    "org": "other",
    "title": "Trwa nabór wniosków o dofinansowanie w programie EtnoPolska. Edycja 2027",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1814,10 +1832,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-24-program-mkidn-edukacja-kultura",
+   "id": "ngo-fundusze-2026-12-25-program-mkidn-edukacja-kultura",
    "org": "other",
    "title": "Program MKiDN: Edukacja kulturalna 2027",
-   "start": "2026-12-24",
+   "start": "2026-12-25",
    "end": "2027-01-18",
    "time": "",
    "place": "Польша",
@@ -1827,42 +1845,6 @@
    ],
    "url": "https://fundusze.ngo.pl/555898-program-mkidn-edukacja-kulturalna-2027.html",
    "note": "бюджет 21 mln PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-24-otwarty-konkurs-ofert-na-reali",
-   "org": "other",
-   "title": "Otwarty konkurs ofert na realizacje zadań publicznych Gminy Krzywiń w zakresie wspierania i upowszechniania kultury...",
-   "start": "2026-12-24",
-   "end": "2027-01-13",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/555897-otwarty-konkurs-ofert-na-realizacje-zadan-publicznych-gminy-krzywin-w-zakresie-wspierania-i-upowszechniania-kultury-sztuki-ochrony-dobr-kultury-i-dziedzictwa-narodowego.html",
-   "note": "бюджет 60 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-24-organizacja-procesu-szkolenia-",
-   "org": "other",
-   "title": "Organizacja procesu szkolenia i współzawodnictwo sportowe dzieci i młodzieży w zakresie karate na terenie Miasta...",
-   "start": "2026-12-24",
-   "end": "2027-01-15",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/555819-organizacja-procesu-szkolenia-i-wspolzawodnictwo-sportowe-dzieci-i-mlodziezy-w-zakresie-karate-na-terenie-miasta-i-gminy-gryfino.html",
-   "note": "бюджет 18 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
