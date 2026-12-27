@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:57+01:00",
+ "updated": "2026-12-27T12:08+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 0",
@@ -1670,10 +1670,10 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-konkurs-grantowo-pl-2027-dotac",
+   "id": "ngo-fundusze-2026-12-27-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1688,10 +1688,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-fundusze-2026-12-27-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1706,11 +1706,11 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-zapewnienie-opieki-bezdomnym-z",
+   "id": "ngo-fundusze-2026-12-27-zapewnienie-opieki-bezdomnym-z",
    "org": "other",
    "title": "Zapewnienie opieki bezdomnym zwierzętom oraz promowanie i wspieranie działań w zakresie sterylizacji zwierząt jako najskuteczniejszego...",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "start": "2026-12-27",
+   "end": "",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
@@ -1724,11 +1724,11 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-ogłoszenie-nr-2-burmistrza-dzi",
+   "id": "ngo-fundusze-2026-12-27-ogłoszenie-nr-2-burmistrza-dzi",
    "org": "other",
    "title": "Ogłoszenie nr 2 Burmistrza Dzierżoniowa o konkursie na realizację zadań publicznych z zakresu wspierania i...",
-   "start": "2026-12-26",
-   "end": "2026-12-27",
+   "start": "2026-12-27",
+   "end": "",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
@@ -1742,10 +1742,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-otwarty-konkurs-ofert-dla-orga",
+   "id": "ngo-fundusze-2026-12-27-otwarty-konkurs-ofert-dla-orga",
    "org": "other",
    "title": "Otwarty konkurs ofert dla organizacji pozarządowych oraz podmiotów określonych w art. 3 ust. 3 ustawy...",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-23",
    "time": "",
    "place": "Польша",
@@ -1760,10 +1760,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-konkurs-priorytet-i-asy-2027-2",
+   "id": "ngo-fundusze-2026-12-27-konkurs-priorytet-i-asy-2027-2",
    "org": "other",
    "title": "Konkurs Priorytet I - ASY 2027-2028",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1778,10 +1778,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-trwa-nabór-wniosków-o-dofinans",
+   "id": "ngo-fundusze-2026-12-27-trwa-nabór-wniosków-o-dofinans",
    "org": "other",
    "title": "Trwa nabór wniosków o dofinansowanie w programie EtnoPolska. Edycja 2027",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-12",
    "time": "",
    "place": "Польша",
@@ -1796,10 +1796,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-26-program-mkidn-edukacja-kultura",
+   "id": "ngo-fundusze-2026-12-27-program-mkidn-edukacja-kultura",
    "org": "other",
    "title": "Program MKiDN: Edukacja kulturalna 2027",
-   "start": "2026-12-26",
+   "start": "2026-12-27",
    "end": "2027-01-18",
    "time": "",
    "place": "Польша",
