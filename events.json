@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T12:08+01:00",
+ "updated": "2026-12-28T14:00+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 0",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
-  "batory": "ok: 9",
-  "ngo-pl": "ok: 16",
+  "batory": "ok: 7",
+  "ngo-pl": "ok: 20",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
   "ngo-fundusze": "ok: 15",
@@ -104,40 +104,6 @@
    "note": "Три дебата: Европа, гражданская устойчивость и зависимость от Big Tech.",
    "ok": true,
    "source": "manual"
-  },
-  {
-   "id": "batory-2026-10-28-gdzie-szukać-sojuszników-wybor",
-   "org": "batory",
-   "title": "Gdzie szukać sojuszników? Wybory Polski - Fundacja im. Stefana Batorego",
-   "start": "2026-10-28",
-   "end": "",
-   "time": "17:30",
-   "place": "Место уточните по ссылке",
-   "host": "Fundacja Batorego",
-   "tags": [
-    "права человека"
-   ],
-   "url": "https://www.batory.org.pl/wydarzenia/gdzie-szukac-sojusznikow-wybory-polski/",
-   "note": "Wspieramy demokrację w Polsce",
-   "ok": true,
-   "source": "batory"
-  },
-  {
-   "id": "batory-2026-10-28-postaw-na-niezależność-nowe-ot",
-   "org": "batory",
-   "title": "Postaw na niezależność. Nowe otwarcie w fundraisingu Twojej organizacji - Fundacja im. Stefana Batorego",
-   "start": "2026-10-28",
-   "end": "",
-   "time": "11:00",
-   "place": "Место уточните по ссылке",
-   "host": "Fundacja Batorego",
-   "tags": [
-    "права человека"
-   ],
-   "url": "https://www.batory.org.pl/wydarzenia/postaw-na-niezaleznosc-nowe-otwarcie-w-fundraisingu-twojej-organizacji/",
-   "note": "Wspieramy demokrację w Polsce",
-   "ok": true,
-   "source": "batory"
   },
   {
    "id": "forum-pl-by",
@@ -1489,24 +1455,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-21-caritas-polska-koordynator-mer",
-   "org": "other",
-   "title": "Caritas Polska - Koordynator merytoryczny/ Koordynatorka merytoryczna projektu",
-   "start": "2026-12-21",
-   "end": "2027-01-21",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555634-koordynator-merytoryczny-koordynatorka-merytoryczna-projektu-fers-pomoc.html",
-   "note": "Osoba wybrana na powyższe stanowisko pracy, będzie zaangażowana w realizację projektu FERS.04.18-IP.06-0007/25 - POMOC, jako Program Opracowania Modelu Ochrony Cudzoziemców zagrożonych wykluczeniem.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "ngo-praca-2026-12-21-pomoc-biurowo-domowa-kreatywny",
    "org": "other",
    "title": "Pomoc biurowo -domowa = Kreatywny asystent / Prawa ręka Twórcy i Gospodarza obiektu Praca Hybrydowa",
@@ -1670,10 +1618,104 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-konkurs-grantowo-pl-2027-dotac",
+   "id": "ngo-pl-2026-12-27-szkolenie-dla-cyberwolontarius",
+   "org": "ngopl",
+   "title": "Szkolenie dla cyberwolontariuszy",
+   "start": "2026-12-27",
+   "end": "2027-03-31",
+   "time": "00:00",
+   "place": "Варшава",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555950-szkolenie-dla-cyberwolontariuszy.html",
+   "note": "Szkolenie dla cyberwolontariuszy: bezpieczna pomoc cyfrowa, reagowanie na oszustwa, weryfikacja informacji, dostępność, odpowiedzialna AI, ochrona danych i współpraca z NGO. 16 modułów z ćwiczeniami oraz końcowy…",
+   "ok": true,
+   "source": "ngo-pl",
+   "kind": "course"
+  },
+  {
+   "id": "ngo-praca-2026-12-27-trener-trenerka-autorskich-war",
+   "org": "other",
+   "title": "Trener / trenerka autorskich warsztatów o reagowaniu na przemoc - cała Polska, 120 zł brutto/h",
+   "start": "2026-12-27",
+   "end": "2027-01-27",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja STOP Znieczulicy buduje społeczeństwo",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555953-trener-trenerka-autorskich-warsztatow-o-reagowaniu-na-przemoc-cala-polska-120-zl-brutto-h.html",
+   "note": "Fundacja STOP Znieczulicy buduje społeczeństwo, w którym reagowanie na przemoc jest normą, a nie aktem odwagi. Prowadzimy autorskie warsztaty o reagowaniu na przemoc, hejt i wykluczenie i szukamy trenerów i trenerek z…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-pl-2026-12-28-zdobądź-kompetencje-których-sz",
+   "org": "ngopl",
+   "title": "Zdobądź kompetencje, których szuka rynek: bezpłatne kursy DataCamp i Google dla osób z Ukrainy",
+   "start": "2026-12-28",
+   "end": "2027-06-30",
+   "time": "00:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555943-zdobadz-kompetencje-ktorych-szuka-rynek-bezplatne-kursy-datacamp-i-google-dla-osob-z-ukrainy.html",
+   "note": "Ucz się analizy danych, programowania, IT i sztucznej inteligencji z kursami DataCamp i Google Career Certificates, a na warsztatach na żywo spotykaj ekspertów i ekspertki. Wszystko online, we własnym tempie i…",
+   "ok": true,
+   "source": "ngo-pl",
+   "kind": "course"
+  },
+  {
+   "id": "ngo-pl-2026-12-28-zacznij-mówić-po-polsku-i-angi",
+   "org": "ngopl",
+   "title": "Zacznij mówić po polsku i angielsku: bezpłatne rozmowy online dla osób z Ukrainy",
+   "start": "2026-12-28",
+   "end": "2027-06-30",
+   "time": "00:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн",
+    "бесплатно"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555941-zacznij-mowic-po-polsku-i-angielsku-bezplatne-rozmowy-online-dla-osob-z-ukrainy.html",
+   "note": "Chcesz mówić po polsku bez wahania? Spotkaj się na wideo z wolontariuszem lub wolontariuszką i ćwicz polski, angielski albo inny język. To Ty wybierasz osobę, temat i termin. Całkowicie bezpłatnie dla dorosłych z…",
+   "ok": true,
+   "source": "ngo-pl",
+   "kind": "course"
+  },
+  {
+   "id": "ngo-praca-2026-12-28-specjalista-specjalistka-ds-po",
+   "org": "other",
+   "title": "Specjalista / Specjalistka ds. pozyskiwania grantów i projektów",
+   "start": "2026-12-28",
+   "end": "2027-01-04",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Fundacja Code for Green rozszerza",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555987-specjalista-specjalistka-ds-pozyskiwania-grantow-i-projektow.html",
+   "note": "Szukamy osoby, która pozyska finansowanie na rozwój edukacji klimatycznej i cyfrowej Fundacja Code for Green rozszerza działalność i rekrutuje na stanowisko: Specjalista / Specjalistka ds. pozyskiwania grantów i…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-28-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-27",
+   "start": "2026-12-28",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1688,10 +1730,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-fundusze-2026-12-28-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-27",
+   "start": "2026-12-28",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1706,10 +1748,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-zapewnienie-opieki-bezdomnym-z",
+   "id": "ngo-fundusze-2026-12-28-realizacja-zajęć-rekreacyjno-s",
    "org": "other",
-   "title": "Zapewnienie opieki bezdomnym zwierzętom oraz promowanie i wspieranie działań w zakresie sterylizacji zwierząt jako najskuteczniejszego...",
-   "start": "2026-12-27",
+   "title": "Realizacja zajęć rekreacyjno-sportowych pn. „Senior – starszy, sprawniejszy” oraz przygotowanie sprawnościowe do rywalizacji w Warszawskiej...",
+   "start": "2026-12-28",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1717,17 +1759,17 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/554346-apewnienie-opieki-bezdomnym-zwierzetom-oraz-promowanie-i-wspieranie-dzialan-w-zakresie-sterylizacji-zwierzat-jako-najskuteczniejszego-sposobu-ograniczenia-zwierzat-bezdomnych-oraz-leczenia-kotow-wolno.html",
-   "note": "бюджет 300 tys. PLN",
+   "url": "https://fundusze.ngo.pl/550038-realizacja-zajec-rekreacyjno-sportowych-pn-senior-starszy-sprawniejszy-oraz-przygotowanie-sprawnosciowe-do-rywalizacji-w-warszawskiej-olimpiadzie-seniora-550038.html",
+   "note": "бюджет 315 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-ogłoszenie-nr-2-burmistrza-dzi",
+   "id": "ngo-fundusze-2026-12-28-sport-i-rekreacja-osób-z-niepe",
    "org": "other",
-   "title": "Ogłoszenie nr 2 Burmistrza Dzierżoniowa o konkursie na realizację zadań publicznych z zakresu wspierania i...",
-   "start": "2026-12-27",
+   "title": "Sport i rekreacja osób z niepełnosprawnościami",
+   "start": "2026-12-28",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1735,80 +1777,80 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/554404-ogloszenie-nr-2-burmistrza-dzierzoniowa-o-konkursie-na-realizacje-zadan-publicznych-z-zakresu-wspierania-i-upowszechniania-kultury-fizycznej-554404.html",
-   "note": "бюджет 629,1 tys. PLN",
+   "url": "https://fundusze.ngo.pl/549797-sport-i-rekreacja-osob-z-niepelnosprawnosciami-549797.html",
+   "note": "бюджет 125 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-otwarty-konkurs-ofert-dla-orga",
+   "id": "ngo-fundusze-2026-12-28-organizacja-warszawskiej-olimp",
    "org": "other",
-   "title": "Otwarty konkurs ofert dla organizacji pozarządowych oraz podmiotów określonych w art. 3 ust. 3 ustawy...",
-   "start": "2026-12-27",
-   "end": "2027-01-23",
+   "title": "Organizacja Warszawskiej Olimpiady Młodzieży na szczeblu dzielnicowym",
+   "start": "2026-12-28",
+   "end": "",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555639-otwarty-konkurs-ofert-dla-organizacji-pozarzadowych-oraz-podmiotow-okreslonych-w-art-3-ust-3-ustawy-o-dzialalnosci-pozytku-publicznego-i-o-wolontariacie-na-realizacje-zadan-w-2027-roku-w-zakresie-kult-555639.html",
-   "note": "бюджет 75 tys. PLN",
+   "url": "https://fundusze.ngo.pl/549803-organizacja-warszawskiej-olimpiady-mlodziezy-na-szczeblu-dzielnicowym-549803.html",
+   "note": "бюджет 215 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-konkurs-priorytet-i-asy-2027-2",
+   "id": "ngo-fundusze-2026-12-28-otwarty-konkursu-ofert-na-wspa",
    "org": "other",
-   "title": "Konkurs Priorytet I - ASY 2027-2028",
-   "start": "2026-12-27",
-   "end": "2027-01-12",
+   "title": "Otwarty konkursu ofert na wsparcie realizacji zadań publicznych w zakresie KULTURY FIZYCZNEJ w 2027 roku",
+   "start": "2026-12-28",
+   "end": "2027-01-19",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555695-konkurs-priorytet-i-asy-2027-2028.html",
-   "note": "бюджет 10 mln PLN",
+   "url": "https://fundusze.ngo.pl/555982-otwarty-konkursu-ofert-na-wsparcie-realizacji-zadan-publicznych-w-zakresie-kultury-fizycznej-w-2027-roku.html",
+   "note": "бюджет 235 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-trwa-nabór-wniosków-o-dofinans",
+   "id": "ngo-fundusze-2026-12-28-wspieranie-i-upowszechnianie-k",
    "org": "other",
-   "title": "Trwa nabór wniosków o dofinansowanie w programie EtnoPolska. Edycja 2027",
-   "start": "2026-12-27",
-   "end": "2027-01-12",
+   "title": "WSPIERANIE I UPOWSZECHNIANIE KULTURY FIZYCZNEJ",
+   "start": "2026-12-28",
+   "end": "2027-01-20",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/554933-nabor-wnioskow-o-dofinansowanie-w-programie-etnopolska-edycja-2027.html",
-   "note": "бюджет 3 mln PLN",
+   "url": "https://fundusze.ngo.pl/555660-wspieranie-i-upowszechnianie-kultury-fizycznej-555660.html",
+   "note": "бюджет 920 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-27-program-mkidn-edukacja-kultura",
+   "id": "ngo-fundusze-2026-12-28-prowadzenie-na-terenie-miasta-",
    "org": "other",
-   "title": "Program MKiDN: Edukacja kulturalna 2027",
-   "start": "2026-12-27",
-   "end": "2027-01-18",
+   "title": "PROWADZENIE NA TERENIE MIASTA I GMINY KĘPNO KLUBU ABSTYNENTA",
+   "start": "2026-12-28",
+   "end": "2027-01-20",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555898-program-mkidn-edukacja-kulturalna-2027.html",
-   "note": "бюджет 21 mln PLN",
+   "url": "https://fundusze.ngo.pl/555967-prowadzenie-na-terenie-miasta-i-gminy-kepno-klubu-abstynenta-555967.html",
+   "note": "бюджет 100 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -2098,6 +2140,24 @@
    "source": "ngo-pl"
   },
   {
+   "id": "ngo-pl-2027-02-08-akademia-fundraisingu",
+   "org": "ngopl",
+   "title": "Akademia Fundraisingu",
+   "start": "2027-02-08",
+   "end": "",
+   "time": "09:00",
+   "place": "Варшава",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО"
+   ],
+   "url": "https://wydarzenia.ngo.pl/555991-akademia-fundraisingu-555991.html",
+   "note": "🔥 Nie pozwól, żeby brak pieniędzy decydował o przyszłości Twojej organizacji! Zamiast czekać na kolejny konkurs grantowy, naucz się skutecznie pozyskiwać środki, zdobywać darczyńców i budować niezależność finansową…",
+   "ok": true,
+   "source": "ngo-pl",
+   "kind": "course"
+  },
+  {
    "id": "rpo-patronaty-2027-02-10-biuletyn-informacji-publicznej",
    "org": "rpo",
    "title": "Biuletyn Informacji Publicznej RPO",
@@ -2203,6 +2263,24 @@
  ],
  "rpo_news": [
   {
+   "date": "28 декабря",
+   "iso": "2026-12-28",
+   "title": "Spotkanie RPO z przedstawicielami Polonii z Wielkiej Brytanii",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-spotkanie-polonia-wlk-brytania"
+  },
+  {
+   "date": "28 декабря",
+   "iso": "2026-12-28",
+   "title": "RPO: podział mandatów do Sejmu wymaga pilnej aktualizacji. Odpowiedź Marszałka Sejmu i kolejne pismo Rzecznika",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-marszalek-sejmu-aktualizacja-podzialu-mandatow"
+  },
+  {
+   "date": "28 декабря",
+   "iso": "2026-12-28",
+   "title": "Skuteczniejsza ochrona osób doświadczających przemocy seksualnej na uczelniach. Spotkanie w Biurze RPO",
+   "url": "https://bip.brpo.gov.pl/pl/content/spotkanie-ochrona-osob-przed-przemoca-seksualna-na-uczelniach"
+  },
+  {
    "date": "22 декабря",
    "iso": "2026-12-22",
    "title": "Pamięć, wspólnota i świąteczne spotkanie. Przedstawiciele środowiska byłych więźniów Mauthausen-Gusen w Biurze RPO",
@@ -2219,24 +2297,6 @@
    "iso": "2026-12-22",
    "title": "Sytuacja osób pozbawionych wolności w Polsce. Podsumowanie wizyty CPT z udziałem RPO",
    "url": "https://bip.brpo.gov.pl/pl/content/podsumowanie-wizyty-cpt-2026"
-  },
-  {
-   "date": "22 декабря",
-   "iso": "2026-12-22",
-   "title": "Wystąpienie RPO do MRPiPS dotyczące przepisów o ochronie przed działaniami odwetowymi",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-mrpips-przepisy-dzialania-odwetowe"
-  },
-  {
-   "date": "22 декабря",
-   "iso": "2026-12-22",
-   "title": "Spotkanie RPO Sylwii Gregorczyk-Abram z prof. Ireną Lipowicz, Rzecznik Praw Obywatelskich VI kadencji",
-   "url": "https://bip.brpo.gov.pl/pl/content/spotkanie-sylwia-gregorczyk-abram-irena-lipowicz"
-  },
-  {
-   "date": "21 декабря",
-   "iso": "2026-12-21",
-   "title": "Udział przedstawiciela RPO w dyskusjach dotyczących uregulowania zawodu psychoterapeuty",
-   "url": "https://bip.brpo.gov.pl/pl/content/udzial-przedstawiciela-rpo-w-dyskusjach-dotyczacych-uregulowania-zawodu-psychoterapeuty"
   }
  ]
 }
