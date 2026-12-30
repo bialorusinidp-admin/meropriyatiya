@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:27+01:00",
+ "updated": "2026-12-30T12:50+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 0",
@@ -1056,60 +1056,6 @@
    "kind": "job"
   },
   {
-   "id": "ngo-praca-2026-12-17-szukam-osoby-do-sprzedaży-szko",
-   "org": "other",
-   "title": "Szukam osoby do sprzedaży szkoleń",
-   "start": "2026-12-17",
-   "end": "2027-01-17",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555421-szukam-osoby-do-sprzedazy-szkolen.html",
-   "note": "Hej, szukam handlowca, który wesprze nas w sprzedaży szkoleń. Jako podmiot wspieramy m.in. 3 sektor w szkoleniach z zakresu: * zarządzania NGO (w tym rozwój, budowanie zespołu, konflikty), * diagnoza i ewaluacja działań…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-17-szukamy-osoby-na-stanowisko-ks",
-   "org": "other",
-   "title": "Szukamy osoby na stanowisko księgowego!",
-   "start": "2026-12-17",
-   "end": "2027-01-16",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Fundacja IB Polska",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/553331-szukamy-osoby-na-stanowisko-ksiegowego-553331.html",
-   "note": "Nasza Fundacja IB Polska szuka osoby do obsługi księgowej. Opis stanowiska Poszukujemy doświadczonej, samodzielnej osoby, która obejmie odpowiedzialność za prowadzenie ksiąg rachunkowych Fundacji i będzie partnerem…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-17-country-ta-panama-city-panama-",
-   "org": "other",
-   "title": "Country TA - Panama City, Panama (Regional Office)",
-   "start": "2026-12-17",
-   "end": "2027-01-07",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555375-country-ta-panama-city-panama-regional-office.html",
-   "note": "Job Description: In order to facilitate and to maximise the impact of the humanitarian operations financed by the European Union in the Caribbean, the expert will be appointed as Technical Assistant, by the European…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
    "id": "irc-2026-12-17-як-банк-насправд-дивиться-на-в",
    "org": "irc",
    "title": "Як банк насправді дивиться на ваш бізнес?",
@@ -1586,6 +1532,60 @@
    "kind": "job"
   },
   {
+   "id": "ngo-praca-2026-12-29-specjalista-specjalistka-ds-za",
+   "org": "other",
+   "title": "Specjalista/ Specjalistka ds. zamówień publicznych",
+   "start": "2026-12-29",
+   "end": "2027-01-29",
+   "time": "",
+   "place": "Варшава",
+   "host": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/556540-specjalista-specjalistka-ds-zamowien-publicznych-556540.html",
+   "note": "Instytut Badań Edukacyjnych - Państwowy Instytut Badawczy (IBE PIB) jest placówką badawczą prowadzącą interdyscyplinarne badania naukowe oraz projekty wdrożeniowe dotyczące funkcjonowania i efektywności systemu edukacji…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-29-terapeuta-k-m",
+   "org": "other",
+   "title": "TERAPEUTA (k/m)",
+   "start": "2026-12-29",
+   "end": "2027-01-12",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/556526-terapeuta-k-m.html",
+   "note": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie ogłasza nabór na stanowisko: TERAPEUTA (k/m) do Centrum Rozwoju Dzieci i Młodzieży, ul.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-29-rzecznik-prasowy-rzeczniczka-p",
+   "org": "other",
+   "title": "Rzecznik Prasowy / Rzeczniczka Prasowa",
+   "start": "2026-12-29",
+   "end": "2027-01-29",
+   "time": "",
+   "place": "Варшава",
+   "host": "Polska Akcja Humanitarna",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/556220-rzecznik-prasowy-rzeczniczka-prasowa.html",
+   "note": "Polska Akcja Humanitarna jest organizacją pozarządową zapewniającą pomoc humanitarną i rozwojową na świecie od 1992 roku. Do tej pory pomogliśmy w 52 różnych krajach, działając w obszarach m.in. dostępu do wody i…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
    "id": "ngo-praca-2026-12-29-praca-dla-asystenta-osoby-z-ni",
    "org": "other",
    "title": "Praca dla asystenta osoby z niepełnosprawnością",
@@ -1676,10 +1676,28 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-29-konkurs-grantowo-pl-2027-dotac",
+   "id": "ngo-praca-2026-12-30-szukamy-koordynatora-programów",
+   "org": "other",
+   "title": "Szukamy Koordynatora Programów Adopcyjnych",
+   "start": "2026-12-30",
+   "end": "2027-01-30",
+   "time": "",
+   "place": "Варшава",
+   "host": "Fundacja Dzieci Afryki",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/556594-szukamy-koordynatora-programow-adopcyjnych.html",
+   "note": "Fundacja Dzieci Afryki, zlokalizowana na Bielanach w Warszawie, szuka osoby, która obejmie koordynację dwóch ważnych programów: Adopcji Serca i Biletu do Świata. Czym będziesz się zajmować? -Koordynacją obu programów i…",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-30-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1694,10 +1712,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-29-study-tours-to-poland-ogłasza-",
+   "id": "ngo-fundusze-2026-12-30-study-tours-to-poland-ogłasza-",
    "org": "other",
    "title": "Study Tours to Poland ogłasza konkurs dla organizatorów wizyt studenckich w 2027 r",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1712,10 +1730,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-29-fundusz-młodzieżowy-nabór-w-ra",
+   "id": "ngo-fundusze-2026-12-30-fundusz-młodzieżowy-nabór-w-ra",
    "org": "other",
    "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-29",
+   "start": "2026-12-30",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1730,10 +1748,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-29-konkurs-2-na-granty-dla-benefi",
+   "id": "ngo-fundusze-2026-12-30-otwarty-konkurs-ofert-na-wspie",
    "org": "other",
-   "title": "Konkurs 2. na granty dla Beneficjentów Programu Regionalnego realizowanego na terenie województwa podkarpackiego",
-   "start": "2026-12-29",
+   "title": "Otwarty konkurs ofert na wspieranie realizacji zadań Gminy Suchy Las w obszarze wspieranie i upowszechnianie...",
+   "start": "2026-12-30",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1741,98 +1759,62 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/551028-konkurs-2-na-granty-dla-beneficjentow-programu-regionalnego-realizowanego-na-terenie-wojewodztwa-podkarpackiego.html",
-   "note": "бюджет 1,538 mln PLN",
+   "url": "https://fundusze.ngo.pl/554367-otwarty-konkurs-ofert-na-wspieranie-realizacji-zadan-gminy-suchy-las-w-obszarze-wspieranie-i-upowszechnianie-kultury-fizycznej-w-2027-roku.html",
+   "note": "бюджет 1,37 mln PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-29-prowadzenie-bezpłatnej-dla-mie",
+   "id": "ngo-fundusze-2026-12-30-realizacja-programów-profilakt",
    "org": "other",
-   "title": "Prowadzenie bezpłatnej dla mieszkańców Gdyni wypożyczalni sprzętu rehabilitacyjnego",
-   "start": "2026-12-29",
-   "end": "2027-01-21",
+   "title": "Realizacja programów profilaktyki uniwersalnej i selektywnej, skierowanych do dzieci i młodzieży z białołęckich placówek oświatowych...",
+   "start": "2026-12-30",
+   "end": "",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/555727-prowadzenie-bezplatnej-dla-mieszkancow-gdyni-wypozyczalni-sprzetu-rehabilitacyjnego-555727.html",
-   "note": "бюджет 120 tys. PLN",
+   "url": "https://fundusze.ngo.pl/553038-realizacja-programow-profilaktyki-uniwersalnej-i-selektywnej-skierowanych-do-dzieci-i-mlodziezy-z-bialoleckich-placowek-oswiatowych-w-2027-roku.html",
+   "note": "бюджет 140 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-29-konkurs-na-wkłady-własne-2026-",
+   "id": "ngo-fundusze-2026-12-30-ogłoszenie-otwartego-konkursu-",
    "org": "other",
-   "title": "Konkurs na wkłady własne 2026-2028 – VIII nabór ofert",
-   "start": "2026-12-29",
-   "end": "2027-01-22",
+   "title": "Ogłoszenie otwartego konkursu ofert na realizację zadań publicznych Gminy Śmigiel w 2027 r. z zakresu...",
+   "start": "2026-12-30",
+   "end": "2027-01-24",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/556140-konkurs-na-wklady-wlasne-2026-2028-viii-nabor-ofert.html",
-   "note": "бюджет 284,605 tys. PLN",
+   "url": "https://fundusze.ngo.pl/556621-ogloszenie-otwartego-konkursu-ofert-na-realizacje-zadan-publicznych-gminy-smigiel-w-2027-r-z-zakresu-ekologii-i-ochrony-zwierzat.html",
+   "note": "бюджет 10 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-29-otwarty-konkurs-ofert-nr-27-na",
+   "id": "ngo-fundusze-2026-12-30-powiat-toruński-2027-konkurs-w",
    "org": "other",
-   "title": "Otwarty konkurs ofert nr 27 na realizację w okresie od 1.02.2027 r. do 31.12.2027 r...",
-   "start": "2026-12-29",
-   "end": "2027-01-19",
+   "title": "Powiat Toruński 2027 - konkurs w zakresie edukacji ekologicznej",
+   "start": "2026-12-30",
+   "end": "2027-01-24",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/556048-otwarty-konkurs-ofert-nr-27-na-realizacje-w-okresie-od-1-02-2027-r-do-31-12-2027-r-zadania-publicznego-w-zakresie-wspierania-i-upowszechniania-kultury-fizycznej-imprezy-sportowe-realizowane-przez-orga.html",
-   "note": "бюджет 498,3 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-29-popularyzacja-piłki-nożnej-w-ś",
-   "org": "other",
-   "title": "Popularyzacja piłki nożnej w środowisku wiejskim",
-   "start": "2026-12-29",
-   "end": "2027-01-19",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/556018-popularyzacja-pilki-noznej-w-srodowisku-wiejskim-556018.html",
-   "note": "бюджет 340 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-29-upowszechnianie-lokalnej-turys",
-   "org": "other",
-   "title": "Upowszechnianie lokalnej turystyki, w tym prowadzenie informacji turystycznej",
-   "start": "2026-12-29",
-   "end": "2027-01-19",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/556031-upowszechnianie-lokalnej-turystyki-w-tym-prowadzenie-informacji-turystycznej-556031.html",
-   "note": "бюджет 45 tys. PLN",
+   "url": "https://fundusze.ngo.pl/556548-powiat-torunski-2027-konkurs-w-zakresie-edukacji-ekologicznej.html",
+   "note": "бюджет 49 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -2248,6 +2230,30 @@
  ],
  "rpo_news": [
   {
+   "date": "30 декабря",
+   "iso": "2026-12-30",
+   "title": "Kierowca autobusu odmówił dostępu do rampy i pojazdu. Interwencja RPO",
+   "url": "https://bip.brpo.gov.pl/pl/content/interwencja-rpo-kierowca-autobusu-odmowil-dostepu-do-rampy-i-pojazdu"
+  },
+  {
+   "date": "30 декабря",
+   "iso": "2026-12-30",
+   "title": "Cyfryzacja postępowania karnego. RPO pozytywnie ocenia projekt zmian w przepisach, ale zgłasza uwagi",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-opinia-kpk-cyfryzacja-ms"
+  },
+  {
+   "date": "29 декабря",
+   "iso": "2026-12-29",
+   "title": "Mieszkańcy Lisiewic Dużych bez dostępu do komunikacji publicznej. Interwencja RPO i odpowiedź starosty",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-wykluczenie-komunikacyjne-lisewice-starosta-lowicki"
+  },
+  {
+   "date": "29 декабря",
+   "iso": "2026-12-29",
+   "title": "Wątpliwości RPO dotyczące składania wniosków do TK przez Pierwszego Prezesa SN",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-watpliwosci-uprawnienie-ppsn-wniosek-tk"
+  },
+  {
    "date": "29 декабря",
    "iso": "2026-12-29",
    "title": "Utrzymujące się złe traktowanie osób zatrzymanych do wytrzeźwienia w Zakładzie Diagnostyczno-Obserwacyjnym Miejskiego Centrum Terapii i Profilaktyki Zdrowotnej w Łodzi",
@@ -2258,30 +2264,6 @@
    "iso": "2026-12-29",
    "title": "RPO ponownie apeluje o wprowadzenie do Kodeksu karnego odrębnego przestępstwa tortur. Ministerstwo odpowiada",
    "url": "https://bip.brpo.gov.pl/pl/content/rpo-ponowny-apel-wprowadzenie-odrebnego-przestepstwa-tortur"
-  },
-  {
-   "date": "28 декабря",
-   "iso": "2026-12-28",
-   "title": "Działania RPO w sprawie niekonkurencyjnego naboru na stanowisko Zastępcy Dyrektora w Powiatowym Urzędzie Pracy",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-interwencja-niekonkurencyjny-nabor-na-stanowisko-zastepcy-dyrektora"
-  },
-  {
-   "date": "28 декабря",
-   "iso": "2026-12-28",
-   "title": "Spotkanie RPO z przedstawicielami Polonii z Wielkiej Brytanii",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-spotkanie-polonia-wlk-brytania"
-  },
-  {
-   "date": "28 декабря",
-   "iso": "2026-12-28",
-   "title": "RPO: podział mandatów do Sejmu wymaga pilnej aktualizacji. Odpowiedź Marszałka Sejmu i kolejne pismo Rzecznika",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-marszalek-sejmu-aktualizacja-podzialu-mandatow"
-  },
-  {
-   "date": "28 декабря",
-   "iso": "2026-12-28",
-   "title": "Skuteczniejsza ochrona osób doświadczających przemocy seksualnej na uczelniach. Spotkanie w Biurze RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/spotkanie-ochrona-osob-przed-przemoca-seksualna-na-uczelniach"
   }
  ]
 }
