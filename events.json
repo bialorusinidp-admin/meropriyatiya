@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T12:50+01:00",
+ "updated": "2026-12-31T13:15+01:00",
  "status": {
   "pfm": "ok: 0",
-  "cpk": "ok: 0",
+  "cpk": "ok: 3",
   "rpo-patronaty": "ok: 10",
   "rpo-news": "ok: 6",
   "batory": "ok: 7",
-  "ngo-pl": "ok: 20",
+  "ngo-pl": "ok: 21",
   "ngo-praca": "ok: 45",
   "irc": "ok: 13",
   "ngo-fundusze": "ok: 16",
@@ -329,23 +329,6 @@
    "source": "manual"
   },
   {
-   "id": "cpk-breath",
-   "org": "cpk",
-   "title": "Breath Design — 4 недели к хорошей дыхательной привычке",
-   "start": "2026-11-16",
-   "end": "",
-   "time": "17:30",
-   "place": "Варшава",
-   "host": "Centrum Praw Kobiet",
-   "tags": [
-    "поддержка"
-   ],
-   "url": "https://cpk.org.pl/wydarzenia/miesiac/",
-   "note": "Цикл занятий 16, 23 и 30 ноября.",
-   "ok": true,
-   "source": "manual"
-  },
-  {
    "id": "seminarium-migracyjne-63",
    "org": "other",
    "title": "63. Seminarium Migracyjne UW",
@@ -395,24 +378,6 @@
    ],
    "url": "https://forummigracyjne.org/en/wydarzenie/open-music-sessions/",
    "note": "Открытые музыкальные встречи.",
-   "ok": true,
-   "source": "manual"
-  },
-  {
-   "id": "cpk-mbct",
-   "org": "cpk",
-   "title": "«Uważność w Życiu» (MBCT-L) — 8-недельный курс",
-   "start": "2026-11-19",
-   "end": "",
-   "time": "18:00",
-   "place": "Онлайн",
-   "host": "Centrum Praw Kobiet",
-   "tags": [
-    "поддержка",
-    "онлайн"
-   ],
-   "url": "https://cpk.org.pl/wydarzenia/miesiac/",
-   "note": "Курс осознанности, встречи по четвергам.",
    "ok": true,
    "source": "manual"
   },
@@ -484,24 +449,6 @@
    ],
    "url": "https://informator-konferencyjny.pl/konferencje-warszawa",
    "note": "Научная конференция о праве и политике в хип-хопе.",
-   "ok": true,
-   "source": "manual"
-  },
-  {
-   "id": "cpk-krag",
-   "org": "cpk",
-   "title": "Krąg Kobiet",
-   "start": "2026-11-22",
-   "end": "",
-   "time": "16:00",
-   "place": "ul. Hoża 57/15",
-   "host": "Centrum Praw Kobiet",
-   "tags": [
-    "поддержка",
-    "бесплатно"
-   ],
-   "url": "https://cpk.org.pl/wydarzenia/miesiac/",
-   "note": "Бесплатный круг поддержки для женщин.",
    "ok": true,
    "source": "manual"
   },
@@ -997,60 +944,6 @@
    ],
    "url": "https://ogloszenia.ngo.pl/555446-konsultant-konsultantka-centrum-wsparcia.html",
    "note": "Dołącz do naszego zespołu i wspieraj osoby doświadczające kryzysów psychicznych. Centrum Wsparcia dla Osób Dorosłych w Kryzysie Psychicznym to ogólnopolski, całodobowy projekt realizowany przez Fundację ITAKA – Centrum…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-17-psycholog-psycholożka-linia-ws",
-   "org": "other",
-   "title": "Psycholog / Psycholożka - Linia Wsparcia dla Służb Mundurowych i Ratownictwa Medycznego",
-   "start": "2026-12-17",
-   "end": "2027-01-17",
-   "time": "",
-   "place": "Варшава",
-   "host": "Fundacja ITAKA – Centrum Poszukiwań Ludzi Zaginionych",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555444-psycholog-psycholozka-linia-wsparcia-dla-sluzb-mundurowych-i-ratownictwa-medycznego.html",
-   "note": "Psycholog / Psycholożka - Linia Wsparcia dla Służb Mundurowych i Ratownictwa Medycznego Wspieraj tych, którzy na co dzień pomagają innym.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-17-ekspert-ekspertka-ds-strategic",
-   "org": "other",
-   "title": "Ekspert/ Ekspertka ds. Strategicznej Współpracy z Samorządami",
-   "start": "2026-12-17",
-   "end": "2027-01-17",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555441-ekspert-ekspertka-ds-strategicznej-wspolpracy-z-samorzadami.html",
-   "note": "UNICEF ratuje życie dzieci, broni ich praw i pomaga im wykorzystać potencjał, jaki posiadają. Nigdy się nie poddajemy! Pracujemy w najtrudniejszych miejscach na świecie, aby dotrzeć do najbardziej pokrzywdzonych dzieci.",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-17-specjalista-specjalistka-ds-an",
-   "org": "other",
-   "title": "Specjalista / Specjalistka ds. Analiz i Narracji Programowych",
-   "start": "2026-12-17",
-   "end": "2027-01-17",
-   "time": "",
-   "place": "Варшава",
-   "host": "",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555439-specjalista-specjalistka-ds-analiz-i-narracji-programowych.html",
-   "note": "UNICEF ratuje życie dzieci, broni ich praw i pomaga im wykorzystać potencjał, jaki posiadają. Nigdy się nie poddajemy! Pracujemy w najtrudniejszych miejscach na świecie, aby dotrzeć do najbardziej pokrzywdzonych dzieci.",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1676,6 +1569,60 @@
    "kind": "job"
   },
   {
+   "id": "ngo-praca-2026-12-30-pomoc-kuchenna-w-ognisku-praga",
+   "org": "other",
+   "title": "Pomoc kuchenna w Ognisku “Praga” (k/m)",
+   "start": "2026-12-30",
+   "end": "2027-01-20",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/553730-pomoc-kuchenna-w-ognisku-praga-k-m.html",
+   "note": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie poszukuje Pomoc kuchenna w Ognisku “Praga” (k/m) ul.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-30-psycholog-k-m-do-ogniska-okęci",
+   "org": "other",
+   "title": "Psycholog (k/m) do Ogniska “Okęcie”",
+   "start": "2026-12-30",
+   "end": "2027-01-13",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/553728-psycholog-k-m-do-ogniska-okecie.html",
+   "note": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie ogłasza nabór na stanowisko: PSYCHOLOG (k/m) – 1 etat do Ogniska „Okęcie”, ul.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-praca-2026-12-30-podinspektor-inspektor-starszy",
+   "org": "other",
+   "title": "Podinspektor,Inspektor, Starszy inspektor, Specjalista ds finansowo-księgowych w OPS Żoliborz",
+   "start": "2026-12-30",
+   "end": "2027-01-20",
+   "time": "",
+   "place": "Варшава",
+   "host": "",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/556634-podinspektor-inspektor-starszy-inspektor-specjalista-ds-finansowo-ksiegowych-w-ops-zoliborz.html",
+   "note": "Ogłoszenie o naborze na stanowisko urzędnicze 29/2026 Dyrektor Ośrodka Pomocy Społecznej Dzielnicy Żoliborz m.st.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
    "id": "ngo-praca-2026-12-30-szukamy-koordynatora-programów",
    "org": "other",
    "title": "Szukamy Koordynatora Programów Adopcyjnych",
@@ -1694,10 +1641,28 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-30-konkurs-grantowo-pl-2027-dotac",
+   "id": "ngo-praca-2026-12-31-młodszy-wychowawca-k-m",
+   "org": "other",
+   "title": "Młodszy wychowawca (k/m)",
+   "start": "2026-12-31",
+   "end": "2027-01-07",
+   "time": "",
+   "place": "Вся Польша / удалённо",
+   "host": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/552476-mlodszy-wychowawca-wychowawca-k-m-552476.html",
+   "note": "Centrum Wspierania Rodzin „Rodzinna Warszawa” w Warszawie ogłasza nabór na stanowisko: MŁODSZY WYCHOWAWCA (k/m) – 1 etat do Ogniska „Okęcie”, ul.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-31-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-30",
+   "start": "2026-12-31",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1712,28 +1677,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-30-study-tours-to-poland-ogłasza-",
+   "id": "ngo-fundusze-2026-12-31-fundusz-młodzieżowy-trwa-nabór",
    "org": "other",
-   "title": "Study Tours to Poland ogłasza konkurs dla organizatorów wizyt studenckich w 2027 r",
-   "start": "2026-12-30",
-   "end": "2027-01-25",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/556072-study-tours-to-poland-oglasza-konkurs-dla-organizatorow-wizyt-studenckich-w-2027-r.html",
-   "note": "",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-30-fundusz-młodzieżowy-nabór-w-ra",
-   "org": "other",
-   "title": "Fundusz Młodzieżowy: nabór w ramach priorytetu 1",
-   "start": "2026-12-30",
+   "title": "Fundusz Młodzieżowy: trwa nabór w ramach priorytetu 1",
+   "start": "2026-12-31",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1748,10 +1695,28 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-30-otwarty-konkurs-ofert-na-wspie",
+   "id": "ngo-fundusze-2026-12-31-study-tours-to-poland-ogłasza-",
    "org": "other",
-   "title": "Otwarty konkurs ofert na wspieranie realizacji zadań Gminy Suchy Las w obszarze wspieranie i upowszechnianie...",
-   "start": "2026-12-30",
+   "title": "Study Tours to Poland ogłasza konkurs dla organizatorów wizyt studenckich w 2027 r",
+   "start": "2026-12-31",
+   "end": "2027-01-25",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/556072-study-tours-to-poland-oglasza-konkurs-dla-organizatorow-wizyt-studenckich-w-2027-r.html",
+   "note": "",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2026-12-31-otwarty-konkurs-ofert-na-wspie",
+   "org": "other",
+   "title": "Otwarty konkurs ofert na wspieranie realizacji zadań Gminy Suchy Las w obszarze kultura, sztuka, ochrona...",
+   "start": "2026-12-31",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1759,17 +1724,17 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/554367-otwarty-konkurs-ofert-na-wspieranie-realizacji-zadan-gminy-suchy-las-w-obszarze-wspieranie-i-upowszechnianie-kultury-fizycznej-w-2027-roku.html",
-   "note": "бюджет 1,37 mln PLN",
+   "url": "https://fundusze.ngo.pl/554779-otwarty-konkurs-ofert-na-wspieranie-realizacji-zadan-gminy-suchy-las-w-obszarze-kultura-sztuka-ochrona-dobr-kultury-i-dziedzictwa-narodowego-w-2027-roku.html",
+   "note": "бюджет 741 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-30-realizacja-programów-profilakt",
+   "id": "ngo-fundusze-2026-12-31-granty-wyjazdowe",
    "org": "other",
-   "title": "Realizacja programów profilaktyki uniwersalnej i selektywnej, skierowanych do dzieci i młodzieży z białołęckich placówek oświatowych...",
-   "start": "2026-12-30",
+   "title": "Granty wyjazdowe",
+   "start": "2026-12-31",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1777,44 +1742,26 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/553038-realizacja-programow-profilaktyki-uniwersalnej-i-selektywnej-skierowanych-do-dzieci-i-mlodziezy-z-bialoleckich-placowek-oswiatowych-w-2027-roku.html",
-   "note": "бюджет 140 tys. PLN",
+   "url": "https://fundusze.ngo.pl/322502-granty-wyjazdowe.html",
+   "note": "бюджет 410 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-30-ogłoszenie-otwartego-konkursu-",
+   "id": "ngo-fundusze-2026-12-31-prowadzenie-orkiestry-reprezen",
    "org": "other",
-   "title": "Ogłoszenie otwartego konkursu ofert na realizację zadań publicznych Gminy Śmigiel w 2027 r. z zakresu...",
-   "start": "2026-12-30",
-   "end": "2027-01-24",
+   "title": "Prowadzenie Orkiestry Reprezentacyjnej Miasta i Gminy Myślenice w roku 2027",
+   "start": "2026-12-31",
+   "end": "2027-01-22",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/556621-ogloszenie-otwartego-konkursu-ofert-na-realizacje-zadan-publicznych-gminy-smigiel-w-2027-r-z-zakresu-ekologii-i-ochrony-zwierzat.html",
-   "note": "бюджет 10 tys. PLN",
-   "ok": true,
-   "source": "ngo-fundusze",
-   "kind": "grant"
-  },
-  {
-   "id": "ngo-fundusze-2026-12-30-powiat-toruński-2027-konkurs-w",
-   "org": "other",
-   "title": "Powiat Toruński 2027 - konkurs w zakresie edukacji ekologicznej",
-   "start": "2026-12-30",
-   "end": "2027-01-24",
-   "time": "",
-   "place": "Польша",
-   "host": "fundusze.ngo.pl",
-   "tags": [
-    "грант"
-   ],
-   "url": "https://fundusze.ngo.pl/556548-powiat-torunski-2027-konkurs-w-zakresie-edukacji-ekologicznej.html",
-   "note": "бюджет 49 tys. PLN",
+   "url": "https://fundusze.ngo.pl/557506-prowadzenie-orkiestry-reprezentacyjnej-miasta-i-gminy-myslenice-w-roku-2027.html",
+   "note": "бюджет 90 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -1852,6 +1799,24 @@
    ],
    "url": "https://wydarzenia.ngo.pl/556046-trzy-webinaria-faoo-na-temat-roznorodnosci-w-zespole.html",
    "note": "Fundacja Akademia Organizacji Obywatelskich zaprasza na bezpłatne spotkania online, podczas których przyjrzymy się wybranym aspektom zarządzania różnorodnością z perspektywy osoby zarządzającej organizacją.",
+   "ok": true,
+   "source": "ngo-pl"
+  },
+  {
+   "id": "ngo-pl-2027-01-07-dlaczego-warto-założyć-fundacj",
+   "org": "ngopl",
+   "title": "Dlaczego warto założyć fundację?",
+   "start": "2027-01-07",
+   "end": "",
+   "time": "09:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн"
+   ],
+   "url": "https://wydarzenia.ngo.pl/553222-dlaczego-warto-zalozyc-fundacje-553222.html",
+   "note": "Masz pomysł, który chcesz w końcu uruchomić, albo działanie, które przestaje mieścić się w nieformalnej formie. Pierwszym krokiem jest zwykle wzór statutu z internetu albo z czatu.",
    "ok": true,
    "source": "ngo-pl"
   },
@@ -1929,6 +1894,23 @@
    "kind": "course"
   },
   {
+   "id": "cpk-2027-01-14-joga-8211-czwartkowa-joga-8211",
+   "org": "cpk",
+   "title": "Joga – czwartkowa joga – czas na oddech, ruch i relaks// Warszawa",
+   "start": "2027-01-14",
+   "end": "",
+   "time": "17:30",
+   "place": "Варшава",
+   "host": "Centrum Praw Kobiet",
+   "tags": [
+    "поддержка"
+   ],
+   "url": "https://cpk.org.pl/wydarzenie/cotygodniowa-joga-wczwartki-14-01-2027/",
+   "note": "Centrum Praw Kobiet serdecznie zaprasza do udziału w warsztacie w ramach #AkademiaMocyKobiet „Joga – czwartkowa joga – czas na oddech, ruch i relaks” Termin: 14,21 i 28.01.2027 w każdy CZWARTEK , godz. 17:30-18:30…",
+   "ok": true,
+   "source": "cpk"
+  },
+  {
    "id": "rpo-patronaty-2027-01-15-biuletyn-informacji-publicznej",
    "org": "rpo",
    "title": "Biuletyn Informacji Publicznej RPO",
@@ -2001,6 +1983,23 @@
    "source": "ngo-pl"
   },
   {
+   "id": "cpk-2027-01-21-joga-8211-czwartkowa-joga-8211",
+   "org": "cpk",
+   "title": "Joga – czwartkowa joga – czas na oddech, ruch i relaks// Warszawa",
+   "start": "2027-01-21",
+   "end": "",
+   "time": "17:30",
+   "place": "Варшава",
+   "host": "Centrum Praw Kobiet",
+   "tags": [
+    "поддержка"
+   ],
+   "url": "https://cpk.org.pl/wydarzenie/cotygodniowa-joga-wczwartki-21-01-2027-2/",
+   "note": "Centrum Praw Kobiet serdecznie zaprasza do udziału w warsztacie w ramach #AkademiaMocyKobiet „Joga – czwartkowa joga – czas na oddech, ruch i relaks” Termin: 14,21 i 28.01.2027 w każdy CZWARTEK , godz. 17:30-18:30…",
+   "ok": true,
+   "source": "cpk"
+  },
+  {
    "id": "ngo-pl-2027-01-21-rok-w-spółdzielni-socjalnej-co",
    "org": "ngopl",
    "title": "Rok w spółdzielni socjalnej. Co musi zrobić zarząd, a czego nie zrobi za niego księgowa?",
@@ -2036,6 +2035,23 @@
    "note": "Bezpłatne spotkanie online podsumowujące projekt SAGE, poświęcone edukacji na rzecz zrównoważonego rozwoju, ramom GreenComp, praktykom ekowiosek i społeczności intencjonalnych oraz możliwościom programu Erasmus+ dla…",
    "ok": true,
    "source": "ngo-pl"
+  },
+  {
+   "id": "cpk-2027-01-28-joga-8211-czwartkowa-joga-8211",
+   "org": "cpk",
+   "title": "Joga – czwartkowa joga – czas na oddech, ruch i relaks// Warszawa",
+   "start": "2027-01-28",
+   "end": "",
+   "time": "17:30",
+   "place": "Варшава",
+   "host": "Centrum Praw Kobiet",
+   "tags": [
+    "поддержка"
+   ],
+   "url": "https://cpk.org.pl/wydarzenie/cotygodniowa-joga-wczwartki-28-01-2027-2-2/",
+   "note": "Centrum Praw Kobiet serdecznie zaprasza do udziału w warsztacie w ramach #AkademiaMocyKobiet „Joga – czwartkowa joga – czas na oddech, ruch i relaks” Termin: 14,21 i 28.01.2027 w każdy CZWARTEK , godz. 17:30-18:30…",
+   "ok": true,
+   "source": "cpk"
   },
   {
    "id": "rpo-patronaty-2027-01-28-biuletyn-informacji-publicznej",
@@ -2230,40 +2246,40 @@
  ],
  "rpo_news": [
   {
-   "date": "30 декабря",
-   "iso": "2026-12-30",
-   "title": "Kierowca autobusu odmówił dostępu do rampy i pojazdu. Interwencja RPO",
-   "url": "https://bip.brpo.gov.pl/pl/content/interwencja-rpo-kierowca-autobusu-odmowil-dostepu-do-rampy-i-pojazdu"
+   "date": "31 декабря",
+   "iso": "2026-12-31",
+   "title": "Badania genetyczne wymagają odpowiednich regulacji prawnych. RPO ponownie apeluje do MZ",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-badania-genetyczne-regulacja-prawna-mz"
+  },
+  {
+   "date": "31 декабря",
+   "iso": "2026-12-31",
+   "title": "Dzieci z niepełnosprawnościami powinny wychowywać się w rodzinach. Przedstawicielka Biura RPO na konferencji o pieczy zastępczej",
+   "url": "https://bip.brpo.gov.pl/pl/content/przedstawicielka-biura-rpo-konferencja-piecza-zastepcza"
+  },
+  {
+   "date": "31 декабря",
+   "iso": "2026-12-31",
+   "title": "RPO do ME: Potrzeba jasnej definicji „szkoły najbliższej” dla uczniów z niepełnosprawnościami. RPD popiera ten postulat",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-me-jasna-definicja-szkoly-najblizszej"
+  },
+  {
+   "date": "31 декабря",
+   "iso": "2026-12-31",
+   "title": "Finansowanie działalności kulturalnej mniejszości narodowych i etnicznych. Wystąpienie RPO do MSWiA",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-mniejszosci-finansowanie-kultura-mswia"
   },
   {
    "date": "30 декабря",
    "iso": "2026-12-30",
-   "title": "Cyfryzacja postępowania karnego. RPO pozytywnie ocenia projekt zmian w przepisach, ale zgłasza uwagi",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-opinia-kpk-cyfryzacja-ms"
+   "title": "RPO ponownie apeluje o przystąpienie Polski do Protokołu nr 12 do EKPC",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-apel-przystapienie-do-protokolu-nr-12-do-ekpc"
   },
   {
-   "date": "29 декабря",
-   "iso": "2026-12-29",
-   "title": "Mieszkańcy Lisiewic Dużych bez dostępu do komunikacji publicznej. Interwencja RPO i odpowiedź starosty",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-wykluczenie-komunikacyjne-lisewice-starosta-lowicki"
-  },
-  {
-   "date": "29 декабря",
-   "iso": "2026-12-29",
-   "title": "Wątpliwości RPO dotyczące składania wniosków do TK przez Pierwszego Prezesa SN",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-watpliwosci-uprawnienie-ppsn-wniosek-tk"
-  },
-  {
-   "date": "29 декабря",
-   "iso": "2026-12-29",
-   "title": "Utrzymujące się złe traktowanie osób zatrzymanych do wytrzeźwienia w Zakładzie Diagnostyczno-Obserwacyjnym Miejskiego Centrum Terapii i Profilaktyki Zdrowotnej w Łodzi",
-   "url": "https://bip.brpo.gov.pl/pl/content/kmpt-wizytacja-raport-przemoc-ponizajace-traktowanie-izba-wytrzezwien-lodz"
-  },
-  {
-   "date": "29 декабря",
-   "iso": "2026-12-29",
-   "title": "RPO ponownie apeluje o wprowadzenie do Kodeksu karnego odrębnego przestępstwa tortur. Ministerstwo odpowiada",
-   "url": "https://bip.brpo.gov.pl/pl/content/rpo-ponowny-apel-wprowadzenie-odrebnego-przestepstwa-tortur"
+   "date": "30 декабря",
+   "iso": "2026-12-30",
+   "title": "RPO w mediach o Trybunale Konstytucyjnym, ochronie zdrowia, izbach wytrzeźwień i okręgach wyborczych",
+   "url": "https://bip.brpo.gov.pl/pl/content/rpo-w-mediach-o-trybunale-konstytucyjnym-ochronie-zdrowia-izbach-wytrzezwien-wyborach"
   }
  ]
 }
