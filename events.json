@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:15+01:00",
+ "updated": "2027-01-01T13:45+01:00",
  "status": {
   "pfm": "ok: 0",
   "cpk": "ok: 3",
@@ -949,6 +949,24 @@
    "kind": "job"
   },
   {
+   "id": "ngo-praca-2026-12-17-psycholog-psycholożka-linia-ws",
+   "org": "other",
+   "title": "Psycholog / Psycholożka - Linia Wsparcia dla Służb Mundurowych i Ratownictwa Medycznego",
+   "start": "2026-12-17",
+   "end": "2027-01-17",
+   "time": "",
+   "place": "Варшава",
+   "host": "Fundacja ITAKA – Centrum Poszukiwań Ludzi Zaginionych",
+   "tags": [
+    "вакансия"
+   ],
+   "url": "https://ogloszenia.ngo.pl/555444-psycholog-psycholozka-linia-wsparcia-dla-sluzb-mundurowych-i-ratownictwa-medycznego.html",
+   "note": "Psycholog / Psycholożka - Linia Wsparcia dla Służb Mundurowych i Ratownictwa Medycznego Wspieraj tych, którzy na co dzień pomagają innym.",
+   "ok": true,
+   "source": "ngo-praca",
+   "kind": "job"
+  },
+  {
    "id": "irc-2026-12-17-як-банк-насправд-дивиться-на-в",
    "org": "irc",
    "title": "Як банк насправді дивиться на ваш бізнес?",
@@ -1091,24 +1109,6 @@
    ],
    "url": "https://ogloszenia.ngo.pl/555699-szukamy-koordynator-ka-ds-finansow-i-administracji-do-zespolu-iff.html",
    "note": "Fundacja Instytut Fotografii Fort poszukuje osoby, która będzie odpowiadać za bieżącą koordynację spraw finansowych Fundacji, współpracę z zewnętrznym biurem księgowym oraz obsługę finansową realizowanych projektów i…",
-   "ok": true,
-   "source": "ngo-praca",
-   "kind": "job"
-  },
-  {
-   "id": "ngo-praca-2026-12-21-stała-współpraca-obsługa-stron",
-   "org": "other",
-   "title": "Stała współpraca – obsługa stron internetowych i poczty służbowej",
-   "start": "2026-12-21",
-   "end": "2027-01-21",
-   "time": "",
-   "place": "Вся Польша / удалённо",
-   "host": "Fundacja CISZUM",
-   "tags": [
-    "вакансия"
-   ],
-   "url": "https://ogloszenia.ngo.pl/555692-stala-wspolpraca-obsluga-stron-internetowych-i-poczty-sluzbowej.html",
-   "note": "Fundacja CISZUM poszukuje osoby do stałej współpracy w zakresie obsługi stron internetowych oraz wsparcia technicznego poczty służbowej. Planujemy również budowę nowej strony internetowej Fundacji, której wykonanie…",
    "ok": true,
    "source": "ngo-praca",
    "kind": "job"
@@ -1364,26 +1364,6 @@
    ],
    "url": "https://wydarzenia.ngo.pl/555943-zdobadz-kompetencje-ktorych-szuka-rynek-bezplatne-kursy-datacamp-i-google-dla-osob-z-ukrainy.html",
    "note": "Ucz się analizy danych, programowania, IT i sztucznej inteligencji z kursami DataCamp i Google Career Certificates, a na warsztatach na żywo spotykaj ekspertów i ekspertki. Wszystko online, we własnym tempie i…",
-   "ok": true,
-   "source": "ngo-pl",
-   "kind": "course"
-  },
-  {
-   "id": "ngo-pl-2026-12-28-zacznij-mówić-po-polsku-i-angi",
-   "org": "ngopl",
-   "title": "Zacznij mówić po polsku i angielsku: bezpłatne rozmowy online dla osób z Ukrainy",
-   "start": "2026-12-28",
-   "end": "2027-06-30",
-   "time": "00:00",
-   "place": "Онлайн",
-   "host": "ngo.pl",
-   "tags": [
-    "НКО",
-    "онлайн",
-    "бесплатно"
-   ],
-   "url": "https://wydarzenia.ngo.pl/555941-zacznij-mowic-po-polsku-i-angielsku-bezplatne-rozmowy-online-dla-osob-z-ukrainy.html",
-   "note": "Chcesz mówić po polsku bez wahania? Spotkaj się na wideo z wolontariuszem lub wolontariuszką i ćwicz polski, angielski albo inny język. To Ty wybierasz osobę, temat i termin. Całkowicie bezpłatnie dla dorosłych z…",
    "ok": true,
    "source": "ngo-pl",
    "kind": "course"
@@ -1659,10 +1639,10 @@
    "kind": "job"
   },
   {
-   "id": "ngo-fundusze-2026-12-31-konkurs-grantowo-pl-2027-dotac",
+   "id": "ngo-fundusze-2027-01-01-konkurs-grantowo-pl-2027-dotac",
    "org": "other",
    "title": "Konkurs grantowo.pl 2027 - dotacja na dowolny projekt społeczny w 2027 nabór grantowy",
-   "start": "2026-12-31",
+   "start": "2027-01-01",
    "end": "2027-01-31",
    "time": "",
    "place": "Польша",
@@ -1677,10 +1657,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-31-fundusz-młodzieżowy-trwa-nabór",
+   "id": "ngo-fundusze-2027-01-01-fundusz-młodzieżowy-trwa-nabór",
    "org": "other",
    "title": "Fundusz Młodzieżowy: trwa nabór w ramach priorytetu 1",
-   "start": "2026-12-31",
+   "start": "2027-01-01",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1695,10 +1675,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-31-study-tours-to-poland-ogłasza-",
+   "id": "ngo-fundusze-2027-01-01-study-tours-to-poland-ogłasza-",
    "org": "other",
    "title": "Study Tours to Poland ogłasza konkurs dla organizatorów wizyt studenckich w 2027 r",
-   "start": "2026-12-31",
+   "start": "2027-01-01",
    "end": "2027-01-25",
    "time": "",
    "place": "Польша",
@@ -1713,10 +1693,10 @@
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-31-otwarty-konkurs-ofert-na-wspie",
+   "id": "ngo-fundusze-2027-01-01-ogłoszenie-nr-vi-2026-oświata-",
    "org": "other",
-   "title": "Otwarty konkurs ofert na wspieranie realizacji zadań Gminy Suchy Las w obszarze kultura, sztuka, ochrona...",
-   "start": "2026-12-31",
+   "title": "Ogłoszenie nr VI/2026 Oświata i wychowanie - Rozwój uzdolnień dzieci poprzez organizację zajęć pozalekcyjnych w...",
+   "start": "2027-01-01",
    "end": "",
    "time": "",
    "place": "Польша",
@@ -1724,35 +1704,89 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/554779-otwarty-konkurs-ofert-na-wspieranie-realizacji-zadan-gminy-suchy-las-w-obszarze-kultura-sztuka-ochrona-dobr-kultury-i-dziedzictwa-narodowego-w-2027-roku.html",
-   "note": "бюджет 741 tys. PLN",
+   "url": "https://fundusze.ngo.pl/554920-ogloszenie-nr-vi-2026-oswiata-i-wychowanie-rozwoj-uzdolnien-dzieci-poprzez-organizacje-zajec-pozalekcyjnych-w-szkolach-i-przedszkolach.html",
+   "note": "бюджет 300 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-31-granty-wyjazdowe",
+   "id": "ngo-fundusze-2027-01-01-ursynowskie-wymianki-sąsiedzki",
    "org": "other",
-   "title": "Granty wyjazdowe",
-   "start": "2026-12-31",
-   "end": "",
+   "title": "Ursynowskie wymianki sąsiedzkie",
+   "start": "2027-01-01",
+   "end": "2027-01-03",
    "time": "",
    "place": "Польша",
    "host": "fundusze.ngo.pl",
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/322502-granty-wyjazdowe.html",
-   "note": "бюджет 410 tys. PLN",
+   "url": "https://fundusze.ngo.pl/553591-ursynowskie-wymianki-sasiedzkie.html",
+   "note": "бюджет 370 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
   },
   {
-   "id": "ngo-fundusze-2026-12-31-prowadzenie-orkiestry-reprezen",
+   "id": "ngo-fundusze-2027-01-01-konkurs-fers-4-13-akademia-zar",
    "org": "other",
-   "title": "Prowadzenie Orkiestry Reprezentacyjnej Miasta i Gminy Myślenice w roku 2027",
-   "start": "2026-12-31",
+   "title": "Konkurs FERS 4.13: Akademia Zarządzania Przedsiębiorstwem Społecznym",
+   "start": "2027-01-01",
+   "end": "2027-02-01",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/553958-konkurs-fers-4-13-akademia-zarzadzania-przedsiebiorstwem-spolecznym.html",
+   "note": "бюджет 10 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2027-01-01-konkurs-wniosków-polsko-litews",
+   "org": "other",
+   "title": "Konkurs wniosków Polsko-Litewskiego Funduszu Wymiany Młodzieży 2027",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/554429-konkurs-wnioskow-polsko-litewskiego-funduszu-wymiany-mlodziezy-2027.html",
+   "note": "",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2027-01-01-msit-nabór-wniosków-do-program",
+   "org": "other",
+   "title": "MSiT: nabór wniosków do Programu Aktywni na lata 2027-2028",
+   "start": "2027-01-01",
+   "end": "2027-01-20",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/555799-msit-nabor-wnioskow-do-programu-aktywni-na-lata-2027-2028.html",
+   "note": "бюджет 90 mln PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2027-01-01-otwarty-konkurs-ofert-na-wspar",
+   "org": "other",
+   "title": "OTWARTY KONKURS OFERT NA WSPARCIE REALIZACJI ZADAŃ PUBLICZNYCH GMINY WYDMINY W 2027 ROKU – Kultura...",
+   "start": "2027-01-01",
    "end": "2027-01-22",
    "time": "",
    "place": "Польша",
@@ -1760,8 +1794,62 @@
    "tags": [
     "грант"
    ],
-   "url": "https://fundusze.ngo.pl/557506-prowadzenie-orkiestry-reprezentacyjnej-miasta-i-gminy-myslenice-w-roku-2027.html",
-   "note": "бюджет 90 tys. PLN",
+   "url": "https://fundusze.ngo.pl/558595-otwarty-konkurs-ofert-na-wsparcie-realizacji-zadan-publicznych-gminy-wydminy-w-2027-roku-kultura-sztuka-ochrona-dobr-kultury-i-dziedzictwa-narodowego.html",
+   "note": "бюджет 121 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2027-01-01-upowszechnianie-kultury-fizycz",
+   "org": "other",
+   "title": "\"Upowszechnianie kultury fizycznej wśród dzieci, młodzieży i dorosłych mieszkańców Gminy Zbuczyn w 2027 roku\"",
+   "start": "2027-01-01",
+   "end": "2027-01-22",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/559468-upowszechnianie-kultury-fizycznej-wsrod-dzieci-mlodziezy-i-doroslych-mieszkancow-gminy-zbuczyn-w-2027-roku.html",
+   "note": "бюджет 69,5 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2027-01-01-organizacja-zajęć-sportowych-d",
+   "org": "other",
+   "title": "Organizacja zajęć sportowych dla dzieci i młodzieży w zakresie pływania",
+   "start": "2027-01-01",
+   "end": "2027-01-25",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/558793-organizacja-zajec-sportowych-dla-dzieci-i-mlodziezy-w-zakresie-plywania-558793.html",
+   "note": "бюджет 15 tys. PLN",
+   "ok": true,
+   "source": "ngo-fundusze",
+   "kind": "grant"
+  },
+  {
+   "id": "ngo-fundusze-2027-01-01-nauka-tańca-oraz-pokazy-tanecz",
+   "org": "other",
+   "title": "Nauka tańca oraz pokazy taneczne",
+   "start": "2027-01-01",
+   "end": "2027-01-25",
+   "time": "",
+   "place": "Польша",
+   "host": "fundusze.ngo.pl",
+   "tags": [
+    "грант"
+   ],
+   "url": "https://fundusze.ngo.pl/558762-nauka-tanca-oraz-pokazy-taneczne-558762.html",
+   "note": "бюджет 40 tys. PLN",
    "ok": true,
    "source": "ngo-fundusze",
    "kind": "grant"
@@ -1788,7 +1876,7 @@
    "org": "ngopl",
    "title": "Trzy webinaria FAOO na temat różnorodności w zespole",
    "start": "2027-01-07",
-   "end": "",
+   "end": "2027-01-21",
    "time": "14:00",
    "place": "Онлайн",
    "host": "ngo.pl",
@@ -1808,7 +1896,7 @@
    "title": "Dlaczego warto założyć fundację?",
    "start": "2027-01-07",
    "end": "",
-   "time": "09:00",
+   "time": "",
    "place": "Онлайн",
    "host": "ngo.pl",
    "tags": [
@@ -1826,7 +1914,7 @@
    "title": "Potencjał wielopokoleniowego zespołu – jak wykorzystać go w praktyce? - bezpłatne webinarium",
    "start": "2027-01-07",
    "end": "",
-   "time": "14:00",
+   "time": "",
    "place": "Онлайн",
    "host": "ngo.pl",
    "tags": [
@@ -1909,6 +1997,24 @@
    "note": "Centrum Praw Kobiet serdecznie zaprasza do udziału w warsztacie w ramach #AkademiaMocyKobiet „Joga – czwartkowa joga – czas na oddech, ruch i relaks” Termin: 14,21 i 28.01.2027 w każdy CZWARTEK , godz. 17:30-18:30…",
    "ok": true,
    "source": "cpk"
+  },
+  {
+   "id": "ngo-pl-2027-01-14-zmiany-w-ustawie-o-pożytku-od-",
+   "org": "ngopl",
+   "title": "Zmiany w ustawie o pożytku: od 1 lutego nowe wzory oferty, umowy i sprawozdania",
+   "start": "2027-01-14",
+   "end": "",
+   "time": "09:00",
+   "place": "Онлайн",
+   "host": "ngo.pl",
+   "tags": [
+    "НКО",
+    "онлайн"
+   ],
+   "url": "https://wydarzenia.ngo.pl/559401-zmiany-w-ustawie-o-pozytku-od-1-lutego-nowe-wzory-oferty-umowy-i-sprawozdania.html",
+   "note": "Fundacje i stowarzyszenia, które otrzymują dotacje z gminy, powiatu lub województwa, od 1 lutego 2027 r. piszą oferty i sprawozdania na nowych wzorach. Oferta wymaga teraz celów i uzasadnienia potrzeby, a sprawozdanie…",
+   "ok": true,
+   "source": "ngo-pl"
   },
   {
    "id": "rpo-patronaty-2027-01-15-biuletyn-informacji-publicznej",
